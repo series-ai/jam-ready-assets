@@ -1,5 +1,86 @@
 [
   {
+    "id": "HV1",
+    "name": "Vanguard Marshal",
+    "faction": "vanguard",
+    "role": "Hero Commander",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/vanguard/HV1-vanguard-marshal-8way.png",
+    "muzzleRel8": {
+      "N": [
+        2,
+        -10
+      ],
+      "NE": [
+        6,
+        -7
+      ],
+      "E": [
+        6,
+        -4
+      ],
+      "SE": [
+        3,
+        -1
+      ],
+      "S": [
+        -2,
+        0
+      ],
+      "SW": [
+        -6,
+        -3
+      ],
+      "W": [
+        -7,
+        -7
+      ],
+      "NW": [
+        -3,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        11,
+        4
+      ],
+      "NE": [
+        15,
+        7
+      ],
+      "E": [
+        15,
+        10
+      ],
+      "SE": [
+        12,
+        13
+      ],
+      "S": [
+        7,
+        14
+      ],
+      "SW": [
+        3,
+        11
+      ],
+      "W": [
+        2,
+        7
+      ],
+      "NW": [
+        6,
+        5
+      ]
+    }
+  },
+  {
     "id": "V01",
     "name": "Rig-Bot",
     "faction": "vanguard",
@@ -1899,6 +1980,87 @@
     }
   },
   {
+    "id": "HK1",
+    "name": "Kraxen Brood-Alpha",
+    "faction": "kraxen",
+    "role": "Hero Commander",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/kraxen/HK1-kraxen-brood-alpha-8way.png",
+    "muzzleRel8": {
+      "N": [
+        1,
+        -10
+      ],
+      "NE": [
+        5,
+        -9
+      ],
+      "E": [
+        6,
+        -6
+      ],
+      "SE": [
+        5,
+        -3
+      ],
+      "S": [
+        1,
+        -2
+      ],
+      "SW": [
+        -4,
+        -3
+      ],
+      "W": [
+        -5,
+        -6
+      ],
+      "NW": [
+        -4,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        10,
+        4
+      ],
+      "NE": [
+        14,
+        5
+      ],
+      "E": [
+        15,
+        8
+      ],
+      "SE": [
+        14,
+        11
+      ],
+      "S": [
+        10,
+        12
+      ],
+      "SW": [
+        5,
+        11
+      ],
+      "W": [
+        4,
+        8
+      ],
+      "NW": [
+        5,
+        5
+      ]
+    }
+  },
+  {
     "id": "K01",
     "name": "Grub-Mite",
     "faction": "kraxen",
@@ -3783,6 +3945,87 @@
       "NW": [
         5,
         2
+      ]
+    }
+  },
+  {
+    "id": "HS1",
+    "name": "Solaris Archon",
+    "faction": "solaris",
+    "role": "Hero Commander",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/solaris/HS1-solaris-archon-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -12
+      ],
+      "NE": [
+        5,
+        -8
+      ],
+      "E": [
+        7,
+        -5
+      ],
+      "SE": [
+        5,
+        -2
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "SW": [
+        -5,
+        -2
+      ],
+      "W": [
+        -7,
+        -5
+      ],
+      "NW": [
+        -5,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        2
+      ],
+      "NE": [
+        14,
+        6
+      ],
+      "E": [
+        16,
+        9
+      ],
+      "SE": [
+        14,
+        12
+      ],
+      "S": [
+        9,
+        14
+      ],
+      "SW": [
+        4,
+        12
+      ],
+      "W": [
+        2,
+        9
+      ],
+      "NW": [
+        4,
+        5
       ]
     }
   },
@@ -6328,6 +6571,171 @@
       "NW": [
         7,
         5
+      ]
+    }
+  },
+  {
+    "id": "HE1",
+    "name": "Hollow Rift-Exorcist",
+    "faction": "eldritch",
+    "role": "Hero Commander",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/eldritch/HE1-hollow-rift-exorcist-8way.png",
+    "muzzleRel8": {
+      "N": [
+        2,
+        -12
+      ],
+      "NE": [
+        6,
+        -8
+      ],
+      "E": [
+        6,
+        -5
+      ],
+      "SE": [
+        4,
+        -2
+      ],
+      "S": [
+        -2,
+        -1
+      ],
+      "SW": [
+        -6,
+        -3
+      ],
+      "W": [
+        -7,
+        -7
+      ],
+      "NW": [
+        -4,
+        -10
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        11,
+        2
+      ],
+      "NE": [
+        15,
+        6
+      ],
+      "E": [
+        15,
+        9
+      ],
+      "SE": [
+        13,
+        12
+      ],
+      "S": [
+        7,
+        13
+      ],
+      "SW": [
+        3,
+        11
+      ],
+      "W": [
+        2,
+        7
+      ],
+      "NW": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "HN1",
+    "name": "Frontier Iron-Warden",
+    "faction": "neutral",
+    "role": "Hero Commander",
+    "layer": "ground",
+    "twoLayer": true,
+    "source": "rig-baked",
+    "cellW": 20,
+    "cellH": 19,
+    "cols": 12,
+    "sheet": "units/neutral/HN1-frontier-iron-warden-8way.png",
+    "hullSheet": "units/neutral/HN1-frontier-iron-warden-hull.png",
+    "turretSheet": "units/neutral/HN1-frontier-iron-warden-turret.png",
+    "shadowSheet": "units/neutral/HN1-frontier-iron-warden-shadow.png",
+    "muzzleRel8": {
+      "N": [
+        4,
+        -12
+      ],
+      "NE": [
+        8,
+        -9
+      ],
+      "E": [
+        8,
+        -4
+      ],
+      "SE": [
+        3,
+        -1
+      ],
+      "S": [
+        -4,
+        -1
+      ],
+      "SW": [
+        -8,
+        -5
+      ],
+      "W": [
+        -8,
+        -9
+      ],
+      "NW": [
+        -3,
+        -12
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        14,
+        3
+      ],
+      "NE": [
+        18,
+        6
+      ],
+      "E": [
+        18,
+        11
+      ],
+      "SE": [
+        13,
+        14
+      ],
+      "S": [
+        6,
+        14
+      ],
+      "SW": [
+        2,
+        10
+      ],
+      "W": [
+        2,
+        6
+      ],
+      "NW": [
+        7,
+        3
       ]
     }
   }

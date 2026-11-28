@@ -502,6 +502,40 @@
     ]
   },
   {
+    "id": "HV1",
+    "archetype": "hitscan_burst",
+    "colorTheme": "kinetic",
+    "burstCount": 3
+  },
+  {
+    "id": "HS1",
+    "archetype": "rail_pierce",
+    "colorTheme": "plasma"
+  },
+  {
+    "id": "HK1",
+    "archetype": "projectile_dot",
+    "colorTheme": "acid",
+    "aoeRadiusPx": 8
+  },
+  {
+    "id": "HN1",
+    "archetype": "explosive_aoe",
+    "colorTheme": "flame",
+    "aoeRadiusPx": 12,
+    "leavesHazard": "scorch"
+  },
+  {
+    "id": "HE1",
+    "archetype": "beam_ramp",
+    "colorTheme": "emp",
+    "rampTiers": [
+      1,
+      1.8,
+      3
+    ]
+  },
+  {
     "id": "N01",
     "archetype": "melee",
     "colorTheme": "earth"
