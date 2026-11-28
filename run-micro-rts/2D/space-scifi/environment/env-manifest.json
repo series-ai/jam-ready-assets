@@ -70,9 +70,10 @@
         "low",
         "depleted"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 16,
+      "cellW": 18,
       "cellH": 14,
       "frames": 4,
       "sheet": "objects/obj-mineral-blue.png"
@@ -89,9 +90,10 @@
         "low",
         "depleted"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 16,
+      "cellW": 18,
       "cellH": 14,
       "frames": 4,
       "sheet": "objects/obj-mineral-gold.png"
@@ -107,9 +109,10 @@
         "plume_1",
         "plume_2"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 16,
+      "cellW": 18,
       "cellH": 14,
       "frames": 3,
       "sheet": "objects/obj-gas-geyser.png"
@@ -125,9 +128,10 @@
         "vent_1",
         "vent_2"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 16,
+      "cellW": 18,
       "cellH": 13,
       "frames": 3,
       "sheet": "objects/obj-magma-vent.png"
@@ -143,9 +147,10 @@
         "cracked",
         "rubble"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 24,
+      "cellW": 26,
       "cellH": 13,
       "frames": 3,
       "sheet": "objects/obj-obstacle-rocks.png"
@@ -161,9 +166,10 @@
         "cracked",
         "rubble"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 24,
+      "cellW": 26,
       "cellH": 12,
       "frames": 3,
       "sheet": "objects/obj-obstacle-barricade.png"
@@ -179,9 +185,10 @@
         "cracked",
         "rubble"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 24,
+      "cellW": 26,
       "cellH": 12,
       "frames": 3,
       "sheet": "objects/obj-obstacle-pillar.png"
@@ -197,9 +204,10 @@
         "cracked",
         "rubble"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 24,
+      "cellW": 26,
       "cellH": 12,
       "frames": 3,
       "sheet": "objects/obj-obstacle-ribwall.png"
@@ -215,10 +223,11 @@
         "scan_C",
         "scan_R"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 16,
-      "cellH": 15,
+      "cellW": 24,
+      "cellH": 17,
       "frames": 3,
       "sheet": "objects/obj-neutral-watchtower.png"
     },
@@ -233,10 +242,11 @@
         "pulse_1",
         "pulse_2"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 14,
+      "cellW": 22,
+      "cellH": 16,
       "frames": 3,
       "sheet": "objects/obj-neutral-shrine.png"
     },
@@ -250,9 +260,10 @@
         "idle",
         "pulse"
       ],
+      "shadowStyle": "flat",
       "blocksMovement": false,
       "blocksVision": false,
-      "cellW": 14,
+      "cellW": 16,
       "cellH": 12,
       "frames": 2,
       "sheet": "objects/obj-neutral-medpad.png"
@@ -266,10 +277,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 13,
-      "cellH": 16,
+      "cellW": 23,
+      "cellH": 18,
       "frames": 1,
       "sheet": "objects/obj-tree-pine.png"
     },
@@ -282,10 +294,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 14,
+      "cellW": 22,
+      "cellH": 16,
       "frames": 1,
       "sheet": "objects/obj-tree-oak.png"
     },
@@ -298,9 +311,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "flat",
       "blocksMovement": false,
       "blocksVision": true,
-      "cellW": 15,
+      "cellW": 17,
       "cellH": 11,
       "frames": 1,
       "sheet": "objects/obj-brush-reeds.png"
@@ -314,9 +328,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
+      "cellW": 16,
       "cellH": 11,
       "frames": 1,
       "sheet": "objects/obj-rock-mossy.png"
@@ -330,9 +345,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 17,
+      "cellW": 19,
       "cellH": 9,
       "frames": 1,
       "sheet": "objects/obj-fallen-log.png"
@@ -346,10 +362,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 13,
-      "cellH": 16,
+      "cellW": 23,
+      "cellH": 18,
       "frames": 1,
       "sheet": "objects/obj-tree-frost-pine.png"
     },
@@ -362,10 +379,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 14,
+      "cellW": 22,
+      "cellH": 16,
       "frames": 1,
       "sheet": "objects/obj-ice-spire.png"
     },
@@ -378,9 +396,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
+      "cellW": 16,
       "cellH": 11,
       "frames": 1,
       "sheet": "objects/obj-rock-frozen.png"
@@ -394,10 +413,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 14,
+      "cellW": 22,
+      "cellH": 16,
       "frames": 1,
       "sheet": "objects/obj-tree-charred.png"
     },
@@ -410,10 +430,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 14,
+      "cellW": 22,
+      "cellH": 16,
       "frames": 1,
       "sheet": "objects/obj-obsidian-spire.png"
     },
@@ -426,9 +447,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "arch",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 16,
+      "cellW": 18,
       "cellH": 11,
       "frames": 1,
       "sheet": "objects/obj-basalt-arch.png"
@@ -442,9 +464,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "flat",
       "blocksMovement": false,
       "blocksVision": false,
-      "cellW": 14,
+      "cellW": 16,
       "cellH": 10,
       "frames": 1,
       "sheet": "objects/obj-ash-crater.png"
@@ -458,10 +481,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 15,
-      "cellH": 14,
+      "cellW": 23,
+      "cellH": 16,
       "frames": 1,
       "sheet": "objects/obj-tree-palm.png"
     },
@@ -474,10 +498,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 14,
+      "cellW": 22,
+      "cellH": 16,
       "frames": 1,
       "sheet": "objects/obj-ruin-obelisk.png"
     },
@@ -490,9 +515,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "arch",
       "blocksMovement": false,
       "blocksVision": false,
-      "cellW": 16,
+      "cellW": 18,
       "cellH": 11,
       "frames": 1,
       "sheet": "objects/obj-ruin-arch.png"
@@ -506,10 +532,11 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "tall",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
-      "cellH": 12,
+      "cellW": 20,
+      "cellH": 14,
       "frames": 1,
       "sheet": "objects/obj-desert-cactus.png"
     },
@@ -522,9 +549,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 18,
+      "cellW": 20,
       "cellH": 13,
       "frames": 1,
       "sheet": "objects/obj-wreck-tank.png"
@@ -538,9 +566,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
+      "cellW": 16,
       "cellH": 12,
       "frames": 1,
       "sheet": "objects/obj-wreck-droppod.png"
@@ -554,9 +583,10 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 14,
+      "cellW": 16,
       "cellH": 12,
       "frames": 1,
       "sheet": "objects/obj-prop-crates.png"
@@ -570,12 +600,291 @@
       "stateLabels": [
         "idle"
       ],
+      "shadowStyle": "low",
       "blocksMovement": true,
       "blocksVision": false,
-      "cellW": 24,
+      "cellW": 26,
       "cellH": 11,
       "frames": 1,
       "sheet": "objects/obj-fossil-leviathan.png"
+    },
+    {
+      "id": "stump-mossy",
+      "name": "Mossy Stump",
+      "category": "flora",
+      "biome": "temperate",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 14,
+      "cellH": 11,
+      "frames": 1,
+      "sheet": "objects/obj-stump-mossy.png"
+    },
+    {
+      "id": "fern-cluster",
+      "name": "Forest Fern Patch",
+      "category": "flora",
+      "biome": "temperate",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "flat",
+      "blocksMovement": false,
+      "blocksVision": true,
+      "cellW": 15,
+      "cellH": 11,
+      "frames": 1,
+      "sheet": "objects/obj-fern-cluster.png"
+    },
+    {
+      "id": "river-boulders",
+      "name": "Riverbank Cobbles",
+      "category": "flora",
+      "biome": "temperate",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 21,
+      "cellH": 10,
+      "frames": 1,
+      "sheet": "objects/obj-river-boulders.png"
+    },
+    {
+      "id": "ruin-wall-moss",
+      "name": "Mossy Ruin Wall",
+      "category": "flora",
+      "biome": "temperate",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 16,
+      "cellH": 11,
+      "frames": 1,
+      "sheet": "objects/obj-ruin-wall-moss.png"
+    },
+    {
+      "id": "snow-drift",
+      "name": "Sculpted Snowbank",
+      "category": "flora",
+      "biome": "tundra",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "flat",
+      "blocksMovement": false,
+      "blocksVision": false,
+      "cellW": 18,
+      "cellH": 10,
+      "frames": 1,
+      "sheet": "objects/obj-snow-drift.png"
+    },
+    {
+      "id": "ice-crystal-cluster",
+      "name": "Frost Crystal Cluster",
+      "category": "flora",
+      "biome": "tundra",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 16,
+      "cellH": 13,
+      "frames": 1,
+      "sheet": "objects/obj-ice-crystal-cluster.png"
+    },
+    {
+      "id": "frozen-stump",
+      "name": "Rimed Stump",
+      "category": "flora",
+      "biome": "tundra",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 14,
+      "cellH": 12,
+      "frames": 1,
+      "sheet": "objects/obj-frozen-stump.png"
+    },
+    {
+      "id": "tundra-cairn",
+      "name": "Waymarker Cairn",
+      "category": "flora",
+      "biome": "tundra",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "tall",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 20,
+      "cellH": 15,
+      "frames": 1,
+      "sheet": "objects/obj-tundra-cairn.png"
+    },
+    {
+      "id": "basalt-columns",
+      "name": "Hex Basalt Columns",
+      "category": "flora",
+      "biome": "volcanic",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "tall",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 23,
+      "cellH": 17,
+      "frames": 1,
+      "sheet": "objects/obj-basalt-columns.png"
+    },
+    {
+      "id": "sulfur-chimney",
+      "name": "Sulfur Fumarole",
+      "category": "flora",
+      "biome": "volcanic",
+      "stateMode": "animated",
+      "stateLabels": [
+        "plume_0",
+        "plume_1",
+        "plume_2"
+      ],
+      "shadowStyle": "tall",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 20,
+      "cellH": 16,
+      "frames": 3,
+      "sheet": "objects/obj-sulfur-chimney.png"
+    },
+    {
+      "id": "lava-pool-crack",
+      "name": "Magma Fissure",
+      "category": "flora",
+      "biome": "volcanic",
+      "stateMode": "animated",
+      "stateLabels": [
+        "glow_0",
+        "glow_1",
+        "glow_2"
+      ],
+      "shadowStyle": "flat",
+      "blocksMovement": false,
+      "blocksVision": false,
+      "cellW": 18,
+      "cellH": 10,
+      "frames": 3,
+      "sheet": "objects/obj-lava-pool-crack.png"
+    },
+    {
+      "id": "scorched-ribs",
+      "name": "Charred Ribcage",
+      "category": "flora",
+      "biome": "volcanic",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 20,
+      "cellH": 11,
+      "frames": 1,
+      "sheet": "objects/obj-scorched-ribs.png"
+    },
+    {
+      "id": "mesa-spire",
+      "name": "Sandstone Mesa Spire",
+      "category": "flora",
+      "biome": "desert",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "tall",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 19,
+      "cellH": 17,
+      "frames": 1,
+      "sheet": "objects/obj-mesa-spire.png"
+    },
+    {
+      "id": "dune-scrub",
+      "name": "Dune Thorn-Scrub",
+      "category": "flora",
+      "biome": "desert",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "flat",
+      "blocksMovement": false,
+      "blocksVision": false,
+      "cellW": 16,
+      "cellH": 11,
+      "frames": 1,
+      "sheet": "objects/obj-dune-scrub.png"
+    },
+    {
+      "id": "sun-brazier",
+      "name": "Ancient Sun Brazier",
+      "category": "flora",
+      "biome": "desert",
+      "stateMode": "animated",
+      "stateLabels": [
+        "flame_0",
+        "flame_1",
+        "flame_2"
+      ],
+      "shadowStyle": "tall",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 18,
+      "cellH": 16,
+      "frames": 3,
+      "sheet": "objects/obj-sun-brazier.png"
+    },
+    {
+      "id": "buried-statue",
+      "name": "Sand-Buried Relic",
+      "category": "flora",
+      "biome": "desert",
+      "stateMode": "static",
+      "stateLabels": [
+        "idle"
+      ],
+      "shadowStyle": "low",
+      "blocksMovement": true,
+      "blocksVision": false,
+      "cellW": 17,
+      "cellH": 13,
+      "frames": 1,
+      "sheet": "objects/obj-buried-statue.png"
     }
   ],
   "neutrals": [
