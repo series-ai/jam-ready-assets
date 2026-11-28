@@ -885,6 +885,25 @@
       "cellH": 13,
       "frames": 1,
       "sheet": "objects/obj-buried-statue.png"
+    },
+    {
+      "id": "risen-husk",
+      "name": "Risen Protocol Husk",
+      "category": "wreckage",
+      "biome": "any",
+      "stateMode": "animated",
+      "stateLabels": [
+        "dormant",
+        "twitch",
+        "rising"
+      ],
+      "shadowStyle": "flat",
+      "blocksMovement": false,
+      "blocksVision": false,
+      "cellW": 16,
+      "cellH": 11,
+      "frames": 3,
+      "sheet": "objects/obj-risen-husk.png"
     }
   ],
   "neutrals": [
