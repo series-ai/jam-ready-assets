@@ -81,6 +81,333 @@
     }
   },
   {
+    "id": "HV2",
+    "name": "Valkyrie Jump-Captain",
+    "faction": "vanguard",
+    "role": "Hero Striker",
+    "layer": "air",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/vanguard/HV2-valkyrie-jump-captain-8way.png",
+    "muzzleRel8": {
+      "N": [
+        -1,
+        -8
+      ],
+      "NE": [
+        4,
+        -7
+      ],
+      "E": [
+        6,
+        -4
+      ],
+      "SE": [
+        4,
+        -1
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "SW": [
+        -4,
+        -1
+      ],
+      "W": [
+        -6,
+        -4
+      ],
+      "NW": [
+        -5,
+        -6
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        8,
+        4
+      ],
+      "NE": [
+        13,
+        5
+      ],
+      "E": [
+        15,
+        8
+      ],
+      "SE": [
+        13,
+        11
+      ],
+      "S": [
+        9,
+        12
+      ],
+      "SW": [
+        5,
+        11
+      ],
+      "W": [
+        3,
+        8
+      ],
+      "NW": [
+        4,
+        6
+      ]
+    }
+  },
+  {
+    "id": "HV3",
+    "name": "Ghost Recon-Sniper",
+    "faction": "vanguard",
+    "role": "Hero Marksman",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 17,
+    "cols": 12,
+    "sheet": "units/vanguard/HV3-ghost-recon-sniper-8way.png",
+    "muzzleRel8": {
+      "N": [
+        2,
+        -9
+      ],
+      "NE": [
+        6,
+        -7
+      ],
+      "E": [
+        6,
+        -4
+      ],
+      "SE": [
+        4,
+        -1
+      ],
+      "S": [
+        -2,
+        0
+      ],
+      "SW": [
+        -6,
+        -2
+      ],
+      "W": [
+        -7,
+        -6
+      ],
+      "NW": [
+        -4,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        11,
+        4
+      ],
+      "NE": [
+        15,
+        6
+      ],
+      "E": [
+        15,
+        9
+      ],
+      "SE": [
+        13,
+        12
+      ],
+      "S": [
+        7,
+        13
+      ],
+      "SW": [
+        3,
+        11
+      ],
+      "W": [
+        2,
+        7
+      ],
+      "NW": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "HV4",
+    "name": "Aegis Dreadnought",
+    "faction": "vanguard",
+    "role": "Hero Juggernaut",
+    "layer": "ground",
+    "twoLayer": true,
+    "source": "rig-baked",
+    "cellW": 20,
+    "cellH": 19,
+    "cols": 12,
+    "sheet": "units/vanguard/HV4-aegis-dreadnought-8way.png",
+    "hullSheet": "units/vanguard/HV4-aegis-dreadnought-hull.png",
+    "turretSheet": "units/vanguard/HV4-aegis-dreadnought-turret.png",
+    "shadowSheet": "units/vanguard/HV4-aegis-dreadnought-shadow.png",
+    "muzzleRel8": {
+      "N": [
+        4,
+        -12
+      ],
+      "NE": [
+        7,
+        -8
+      ],
+      "E": [
+        7,
+        -4
+      ],
+      "SE": [
+        3,
+        -1
+      ],
+      "S": [
+        -4,
+        -1
+      ],
+      "SW": [
+        -8,
+        -5
+      ],
+      "W": [
+        -8,
+        -9
+      ],
+      "NW": [
+        -3,
+        -12
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        14,
+        3
+      ],
+      "NE": [
+        17,
+        7
+      ],
+      "E": [
+        17,
+        11
+      ],
+      "SE": [
+        13,
+        14
+      ],
+      "S": [
+        6,
+        14
+      ],
+      "SW": [
+        2,
+        10
+      ],
+      "W": [
+        2,
+        6
+      ],
+      "NW": [
+        7,
+        3
+      ]
+    }
+  },
+  {
+    "id": "HV5",
+    "name": "Pyro-Medic Chief",
+    "faction": "vanguard",
+    "role": "Hero Support",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/vanguard/HV5-pyro-medic-chief-8way.png",
+    "muzzleRel8": {
+      "N": [
+        2,
+        -10
+      ],
+      "NE": [
+        6,
+        -7
+      ],
+      "E": [
+        6,
+        -3
+      ],
+      "SE": [
+        3,
+        -1
+      ],
+      "S": [
+        -2,
+        0
+      ],
+      "SW": [
+        -6,
+        -2
+      ],
+      "W": [
+        -7,
+        -6
+      ],
+      "NW": [
+        -4,
+        -8
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        11,
+        4
+      ],
+      "NE": [
+        15,
+        7
+      ],
+      "E": [
+        15,
+        11
+      ],
+      "SE": [
+        12,
+        13
+      ],
+      "S": [
+        7,
+        14
+      ],
+      "SW": [
+        3,
+        12
+      ],
+      "W": [
+        2,
+        8
+      ],
+      "NW": [
+        5,
+        6
+      ]
+    }
+  },
+  {
     "id": "V01",
     "name": "Rig-Bot",
     "faction": "vanguard",
@@ -2061,6 +2388,333 @@
     }
   },
   {
+    "id": "HK2",
+    "name": "Venom Matriarch",
+    "faction": "kraxen",
+    "role": "Hero Brood-Queen",
+    "layer": "air",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/kraxen/HK2-venom-matriarch-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -11
+      ],
+      "NE": [
+        5,
+        -8
+      ],
+      "E": [
+        6,
+        -6
+      ],
+      "SE": [
+        5,
+        -3
+      ],
+      "S": [
+        0,
+        -1
+      ],
+      "SW": [
+        -4,
+        -3
+      ],
+      "W": [
+        -5,
+        -6
+      ],
+      "NW": [
+        -4,
+        -8
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        1
+      ],
+      "NE": [
+        14,
+        4
+      ],
+      "E": [
+        15,
+        6
+      ],
+      "SE": [
+        14,
+        9
+      ],
+      "S": [
+        9,
+        11
+      ],
+      "SW": [
+        5,
+        9
+      ],
+      "W": [
+        4,
+        6
+      ],
+      "NW": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "HK3",
+    "name": "Ravager Juggernaut",
+    "faction": "kraxen",
+    "role": "Hero Behemoth",
+    "layer": "ground",
+    "twoLayer": true,
+    "source": "rig-baked",
+    "cellW": 20,
+    "cellH": 19,
+    "cols": 12,
+    "sheet": "units/kraxen/HK3-ravager-juggernaut-8way.png",
+    "hullSheet": "units/kraxen/HK3-ravager-juggernaut-hull.png",
+    "turretSheet": "units/kraxen/HK3-ravager-juggernaut-turret.png",
+    "shadowSheet": "units/kraxen/HK3-ravager-juggernaut-shadow.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -12
+      ],
+      "NE": [
+        4,
+        -11
+      ],
+      "E": [
+        7,
+        -8
+      ],
+      "SE": [
+        5,
+        -5
+      ],
+      "S": [
+        0,
+        -4
+      ],
+      "SW": [
+        -5,
+        -5
+      ],
+      "W": [
+        -6,
+        -8
+      ],
+      "NW": [
+        -5,
+        -11
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        10,
+        3
+      ],
+      "NE": [
+        14,
+        4
+      ],
+      "E": [
+        17,
+        7
+      ],
+      "SE": [
+        15,
+        10
+      ],
+      "S": [
+        10,
+        11
+      ],
+      "SW": [
+        5,
+        10
+      ],
+      "W": [
+        4,
+        7
+      ],
+      "NW": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "HK4",
+    "name": "Spine-Stalker Assassin",
+    "faction": "kraxen",
+    "role": "Hero Ambush",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 17,
+    "cols": 12,
+    "sheet": "units/kraxen/HK4-spine-stalker-assassin-8way.png",
+    "muzzleRel8": {
+      "N": [
+        1,
+        -11
+      ],
+      "NE": [
+        5,
+        -10
+      ],
+      "E": [
+        7,
+        -7
+      ],
+      "SE": [
+        5,
+        -3
+      ],
+      "S": [
+        1,
+        -2
+      ],
+      "SW": [
+        -4,
+        -3
+      ],
+      "W": [
+        -6,
+        -6
+      ],
+      "NW": [
+        -4,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        10,
+        2
+      ],
+      "NE": [
+        14,
+        3
+      ],
+      "E": [
+        16,
+        6
+      ],
+      "SE": [
+        14,
+        10
+      ],
+      "S": [
+        10,
+        11
+      ],
+      "SW": [
+        5,
+        10
+      ],
+      "W": [
+        3,
+        7
+      ],
+      "NW": [
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "HK5",
+    "name": "Spore-Weaver Shaman",
+    "faction": "kraxen",
+    "role": "Hero Bio-Caster",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/kraxen/HK5-spore-weaver-shaman-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        0
+      ],
+      "NE": [
+        5,
+        -8
+      ],
+      "E": [
+        6,
+        -5
+      ],
+      "SE": [
+        4,
+        -3
+      ],
+      "S": [
+        0,
+        -2
+      ],
+      "SW": [
+        -4,
+        -3
+      ],
+      "W": [
+        -6,
+        -6
+      ],
+      "NW": [
+        -5,
+        -8
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        14
+      ],
+      "NE": [
+        14,
+        6
+      ],
+      "E": [
+        15,
+        9
+      ],
+      "SE": [
+        13,
+        11
+      ],
+      "S": [
+        9,
+        12
+      ],
+      "SW": [
+        5,
+        11
+      ],
+      "W": [
+        3,
+        8
+      ],
+      "NW": [
+        4,
+        6
+      ]
+    }
+  },
+  {
     "id": "K01",
     "name": "Grub-Mite",
     "faction": "kraxen",
@@ -4026,6 +4680,333 @@
       "NW": [
         4,
         5
+      ]
+    }
+  },
+  {
+    "id": "HS2",
+    "name": "Sun-Lancer Dragoon",
+    "faction": "solaris",
+    "role": "Hero Siege-Walker",
+    "layer": "ground",
+    "twoLayer": true,
+    "source": "rig-baked",
+    "cellW": 20,
+    "cellH": 19,
+    "cols": 12,
+    "sheet": "units/solaris/HS2-sun-lancer-dragoon-8way.png",
+    "hullSheet": "units/solaris/HS2-sun-lancer-dragoon-hull.png",
+    "turretSheet": "units/solaris/HS2-sun-lancer-dragoon-turret.png",
+    "shadowSheet": "units/solaris/HS2-sun-lancer-dragoon-shadow.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -12
+      ],
+      "NE": [
+        5,
+        -10
+      ],
+      "E": [
+        7,
+        -7
+      ],
+      "SE": [
+        5,
+        -3
+      ],
+      "S": [
+        0,
+        -1
+      ],
+      "SW": [
+        -5,
+        -3
+      ],
+      "W": [
+        -7,
+        -7
+      ],
+      "NW": [
+        -5,
+        -10
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        10,
+        3
+      ],
+      "NE": [
+        15,
+        5
+      ],
+      "E": [
+        17,
+        8
+      ],
+      "SE": [
+        15,
+        12
+      ],
+      "S": [
+        10,
+        14
+      ],
+      "SW": [
+        5,
+        12
+      ],
+      "W": [
+        3,
+        8
+      ],
+      "NW": [
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "id": "HS3",
+    "name": "Eclipse Shadow-Blade",
+    "faction": "solaris",
+    "role": "Hero Assassin",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 17,
+    "cols": 12,
+    "sheet": "units/solaris/HS3-eclipse-shadow-blade-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -10
+      ],
+      "NE": [
+        4,
+        -7
+      ],
+      "E": [
+        6,
+        -4
+      ],
+      "SE": [
+        4,
+        -2
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "SW": [
+        -4,
+        -2
+      ],
+      "W": [
+        -6,
+        -5
+      ],
+      "NW": [
+        -4,
+        -7
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        3
+      ],
+      "NE": [
+        13,
+        6
+      ],
+      "E": [
+        15,
+        9
+      ],
+      "SE": [
+        13,
+        11
+      ],
+      "S": [
+        9,
+        13
+      ],
+      "SW": [
+        5,
+        11
+      ],
+      "W": [
+        3,
+        8
+      ],
+      "NW": [
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "id": "HS4",
+    "name": "Astral Oracle",
+    "faction": "solaris",
+    "role": "Hero Mystic",
+    "layer": "air",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/solaris/HS4-astral-oracle-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        0
+      ],
+      "NE": [
+        4,
+        -7
+      ],
+      "E": [
+        6,
+        -4
+      ],
+      "SE": [
+        4,
+        -1
+      ],
+      "S": [
+        0,
+        0
+      ],
+      "SW": [
+        -4,
+        -1
+      ],
+      "W": [
+        -6,
+        -4
+      ],
+      "NW": [
+        -4,
+        -7
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        12
+      ],
+      "NE": [
+        13,
+        5
+      ],
+      "E": [
+        15,
+        8
+      ],
+      "SE": [
+        13,
+        11
+      ],
+      "S": [
+        9,
+        12
+      ],
+      "SW": [
+        5,
+        11
+      ],
+      "W": [
+        3,
+        8
+      ],
+      "NW": [
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "id": "HS5",
+    "name": "Dawn Bastion",
+    "faction": "solaris",
+    "role": "Hero Bulwark",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/solaris/HS5-dawn-bastion-8way.png",
+    "muzzleRel8": {
+      "N": [
+        3,
+        -10
+      ],
+      "NE": [
+        7,
+        -8
+      ],
+      "E": [
+        7,
+        -4
+      ],
+      "SE": [
+        4,
+        -1
+      ],
+      "S": [
+        -2,
+        -1
+      ],
+      "SW": [
+        -6,
+        -3
+      ],
+      "W": [
+        -6,
+        -7
+      ],
+      "NW": [
+        -3,
+        -10
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        12,
+        4
+      ],
+      "NE": [
+        16,
+        6
+      ],
+      "E": [
+        16,
+        10
+      ],
+      "SE": [
+        13,
+        13
+      ],
+      "S": [
+        7,
+        13
+      ],
+      "SW": [
+        3,
+        11
+      ],
+      "W": [
+        3,
+        7
+      ],
+      "NW": [
+        6,
+        4
       ]
     }
   },
@@ -6656,6 +7637,333 @@
     }
   },
   {
+    "id": "HE2",
+    "name": "Ossuary Sovereign",
+    "faction": "eldritch",
+    "role": "Hero Dread-Lord",
+    "layer": "ground",
+    "twoLayer": true,
+    "source": "rig-baked",
+    "cellW": 20,
+    "cellH": 20,
+    "cols": 12,
+    "sheet": "units/eldritch/HE2-ossuary-sovereign-8way.png",
+    "hullSheet": "units/eldritch/HE2-ossuary-sovereign-hull.png",
+    "turretSheet": "units/eldritch/HE2-ossuary-sovereign-turret.png",
+    "shadowSheet": "units/eldritch/HE2-ossuary-sovereign-shadow.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -12
+      ],
+      "NE": [
+        5,
+        -10
+      ],
+      "E": [
+        7,
+        -7
+      ],
+      "SE": [
+        5,
+        -3
+      ],
+      "S": [
+        0,
+        -1
+      ],
+      "SW": [
+        -6,
+        -3
+      ],
+      "W": [
+        -8,
+        -7
+      ],
+      "NW": [
+        -5,
+        -10
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        10,
+        3
+      ],
+      "NE": [
+        15,
+        5
+      ],
+      "E": [
+        17,
+        8
+      ],
+      "SE": [
+        15,
+        12
+      ],
+      "S": [
+        10,
+        14
+      ],
+      "SW": [
+        4,
+        12
+      ],
+      "W": [
+        2,
+        8
+      ],
+      "NW": [
+        5,
+        5
+      ]
+    }
+  },
+  {
+    "id": "HE3",
+    "name": "Abyssal Seraph",
+    "faction": "eldritch",
+    "role": "Hero Watcher",
+    "layer": "air",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/eldritch/HE3-abyssal-seraph-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -9
+      ],
+      "NE": [
+        4,
+        -9
+      ],
+      "E": [
+        5,
+        -7
+      ],
+      "SE": [
+        4,
+        -4
+      ],
+      "S": [
+        0,
+        -3
+      ],
+      "SW": [
+        -3,
+        -4
+      ],
+      "W": [
+        -4,
+        -6
+      ],
+      "NW": [
+        -3,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        3
+      ],
+      "NE": [
+        13,
+        3
+      ],
+      "E": [
+        14,
+        5
+      ],
+      "SE": [
+        13,
+        8
+      ],
+      "S": [
+        9,
+        9
+      ],
+      "SW": [
+        6,
+        8
+      ],
+      "W": [
+        5,
+        6
+      ],
+      "NW": [
+        6,
+        3
+      ]
+    }
+  },
+  {
+    "id": "HE4",
+    "name": "Plague Cantor",
+    "faction": "eldritch",
+    "role": "Hero Necromancer",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/eldritch/HE4-plague-cantor-8way.png",
+    "muzzleRel8": {
+      "N": [
+        3,
+        -9
+      ],
+      "NE": [
+        6,
+        -6
+      ],
+      "E": [
+        7,
+        -3
+      ],
+      "SE": [
+        3,
+        0
+      ],
+      "S": [
+        -3,
+        0
+      ],
+      "SW": [
+        -7,
+        -2
+      ],
+      "W": [
+        -7,
+        -6
+      ],
+      "NW": [
+        -3,
+        -9
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        12,
+        5
+      ],
+      "NE": [
+        15,
+        8
+      ],
+      "E": [
+        16,
+        11
+      ],
+      "SE": [
+        12,
+        14
+      ],
+      "S": [
+        6,
+        14
+      ],
+      "SW": [
+        2,
+        12
+      ],
+      "W": [
+        2,
+        8
+      ],
+      "NW": [
+        6,
+        5
+      ]
+    }
+  },
+  {
+    "id": "HE5",
+    "name": "Grave-Knight Revenant",
+    "faction": "eldritch",
+    "role": "Hero Champion",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/eldritch/HE5-grave-knight-revenant-8way.png",
+    "muzzleRel8": {
+      "N": [
+        2,
+        -12
+      ],
+      "NE": [
+        7,
+        -9
+      ],
+      "E": [
+        7,
+        -5
+      ],
+      "SE": [
+        5,
+        -2
+      ],
+      "S": [
+        -1,
+        -1
+      ],
+      "SW": [
+        -6,
+        -3
+      ],
+      "W": [
+        -7,
+        -7
+      ],
+      "NW": [
+        -4,
+        -11
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        11,
+        2
+      ],
+      "NE": [
+        16,
+        5
+      ],
+      "E": [
+        16,
+        9
+      ],
+      "SE": [
+        14,
+        12
+      ],
+      "S": [
+        8,
+        13
+      ],
+      "SW": [
+        3,
+        11
+      ],
+      "W": [
+        2,
+        7
+      ],
+      "NW": [
+        5,
+        3
+      ]
+    }
+  },
+  {
     "id": "HN1",
     "name": "Frontier Iron-Warden",
     "faction": "neutral",
@@ -6736,6 +8044,330 @@
       "NW": [
         7,
         3
+      ]
+    }
+  },
+  {
+    "id": "HN2",
+    "name": "Dust-Runner Outlaw",
+    "faction": "neutral",
+    "role": "Hero Outrider",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 17,
+    "cols": 12,
+    "sheet": "units/neutral/HN2-dust-runner-outlaw-8way.png",
+    "muzzleRel8": {
+      "N": [
+        0,
+        -6
+      ],
+      "NE": [
+        6,
+        -5
+      ],
+      "E": [
+        7,
+        -2
+      ],
+      "SE": [
+        6,
+        1
+      ],
+      "S": [
+        0,
+        2
+      ],
+      "SW": [
+        -5,
+        1
+      ],
+      "W": [
+        -6,
+        -2
+      ],
+      "NW": [
+        -5,
+        -5
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        9,
+        7
+      ],
+      "NE": [
+        15,
+        8
+      ],
+      "E": [
+        16,
+        11
+      ],
+      "SE": [
+        15,
+        14
+      ],
+      "S": [
+        9,
+        15
+      ],
+      "SW": [
+        4,
+        14
+      ],
+      "W": [
+        3,
+        11
+      ],
+      "NW": [
+        4,
+        8
+      ]
+    }
+  },
+  {
+    "id": "HN3",
+    "name": "Forge-Hammer Smith",
+    "faction": "neutral",
+    "role": "Hero Brawler",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/neutral/HN3-forge-hammer-smith-8way.png",
+    "muzzleRel8": {
+      "N": [
+        3,
+        -10
+      ],
+      "NE": [
+        6,
+        -8
+      ],
+      "E": [
+        6,
+        -4
+      ],
+      "SE": [
+        3,
+        -1
+      ],
+      "S": [
+        -3,
+        -1
+      ],
+      "SW": [
+        -7,
+        -4
+      ],
+      "W": [
+        -6,
+        -8
+      ],
+      "NW": [
+        -3,
+        -11
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        12,
+        4
+      ],
+      "NE": [
+        15,
+        6
+      ],
+      "E": [
+        15,
+        10
+      ],
+      "SE": [
+        12,
+        13
+      ],
+      "S": [
+        6,
+        13
+      ],
+      "SW": [
+        2,
+        10
+      ],
+      "W": [
+        3,
+        6
+      ],
+      "NW": [
+        6,
+        3
+      ]
+    }
+  },
+  {
+    "id": "HN4",
+    "name": "Chrono-Scrapper Tinker",
+    "faction": "neutral",
+    "role": "Hero Engineer",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 18,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/neutral/HN4-chrono-scrapper-tinker-8way.png",
+    "muzzleRel8": {
+      "N": [
+        2,
+        -9
+      ],
+      "NE": [
+        6,
+        -7
+      ],
+      "E": [
+        6,
+        -3
+      ],
+      "SE": [
+        3,
+        0
+      ],
+      "S": [
+        -2,
+        0
+      ],
+      "SW": [
+        -6,
+        -2
+      ],
+      "W": [
+        -6,
+        -6
+      ],
+      "NW": [
+        -3,
+        -8
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        11,
+        5
+      ],
+      "NE": [
+        15,
+        7
+      ],
+      "E": [
+        15,
+        11
+      ],
+      "SE": [
+        12,
+        14
+      ],
+      "S": [
+        7,
+        14
+      ],
+      "SW": [
+        3,
+        12
+      ],
+      "W": [
+        3,
+        8
+      ],
+      "NW": [
+        6,
+        6
+      ]
+    }
+  },
+  {
+    "id": "HN5",
+    "name": "Canyon Falconer",
+    "faction": "neutral",
+    "role": "Hero Ranger",
+    "layer": "ground",
+    "twoLayer": false,
+    "source": "rig-baked",
+    "cellW": 19,
+    "cellH": 18,
+    "cols": 12,
+    "sheet": "units/neutral/HN5-canyon-falconer-8way.png",
+    "muzzleRel8": {
+      "N": [
+        -1,
+        -10
+      ],
+      "NE": [
+        4,
+        -9
+      ],
+      "E": [
+        7,
+        -6
+      ],
+      "SE": [
+        7,
+        -2
+      ],
+      "S": [
+        2,
+        0
+      ],
+      "SW": [
+        -3,
+        -1
+      ],
+      "W": [
+        -7,
+        -3
+      ],
+      "NW": [
+        -6,
+        -7
+      ]
+    },
+    "muzzleCell8": {
+      "N": [
+        8,
+        4
+      ],
+      "NE": [
+        13,
+        5
+      ],
+      "E": [
+        16,
+        8
+      ],
+      "SE": [
+        16,
+        12
+      ],
+      "S": [
+        11,
+        14
+      ],
+      "SW": [
+        6,
+        13
+      ],
+      "W": [
+        2,
+        11
+      ],
+      "NW": [
+        3,
+        7
       ]
     }
   }
