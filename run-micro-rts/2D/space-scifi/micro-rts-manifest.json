@@ -1,0 +1,37 @@
+{
+  "id": "micro-rts",
+  "name": "RUN Micro-RTS",
+  "version": "0.1.0",
+  "pixelGrid": "8x8",
+  "factions": [
+    "vanguard",
+    "kraxen",
+    "solaris",
+    "eldritch",
+    "neutral"
+  ],
+  "factionInfo": {
+    "eldritch": {
+      "name": "The Hollow Choir",
+      "aiOnly": true
+    }
+  },
+  "counts": {
+    "factionUnits": 105,
+    "factionTwoLayerUnits": 19,
+    "buildings": 28,
+    "biomes": 4,
+    "terrainObjects": 48,
+    "neutralUnits": 12,
+    "neutralTwoLayerUnits": 2,
+    "vfxStrips": 19,
+    "unitAttackProfiles": 117
+  },
+  "manifests": {
+    "units": "units/roster-manifest.json",
+    "buildings": "buildings/buildings-manifest.json",
+    "environment": "environment/env-manifest.json",
+    "vfx": "vfx/vfx-manifest.json",
+    "unitAttacks": "vfx/unit-attacks.json"
+  }
+}

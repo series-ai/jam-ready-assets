@@ -9017,6 +9017,46 @@
       "height": 512,
       "bytes": 35796,
       "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
+    },
+    "run-micro-rts/2D/space-scifi": {
+      "kind": "derived",
+      "licenseEvidence": "run-micro-rts/2D/space-scifi/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/micro-rts",
+      "sourcePath": "scripts/preview-inputs/run-micro-rts--2D--space-scifi.png",
+      "sourceSha256": "b2df06875c55fb718ed42ca102c3ec1239fdc8440518d12715a5d7af95ca9e36",
+      "description": "Square pixel-art preview of RUN Micro-RTS combining a combined-arms battle scene, grounded faction buildings, and 4 planet biome tilesets.",
+      "gallery": [
+        "Samples/battle-scene.png",
+        "Samples/proof-8way-eldritch.png",
+        "Samples/buildings-overview.png",
+        "Samples/environment-biomes.png",
+        "Samples/environment-objects.png",
+        "Samples/combat-vfx.png"
+      ],
+      "outputSha256": "2f4661d027229d3d72dc0f4553d3dbf76c97a9404009f9b58d0bc63c1b4ef19e",
+      "outputSourceSha256": "b2df06875c55fb718ed42ca102c3ec1239fdc8440518d12715a5d7af95ca9e36",
+      "width": 512,
+      "height": 512,
+      "bytes": 87108,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
+    },
+    "run-micro-rts/ui": {
+      "kind": "derived",
+      "licenseEvidence": "run-micro-rts/ui/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/micro-rts",
+      "sourcePath": "scripts/preview-inputs/run-micro-rts--ui.png",
+      "sourceSha256": "4ae2607e319efff49c16b1c6c2f2f82275c604269ecfbec7d27e9968cecff876",
+      "description": "Square pixel-art preview of RUN Micro-RTS UI chrome showing 4x4 perspective selection rings, 8 tactical cursors, 5 world order markers, and 12 HUD icons.",
+      "gallery": [
+        "Samples/ui-chrome-showcase.png",
+        "Samples/ui-chrome-overview.png"
+      ],
+      "outputSha256": "24bb65da18831463a0eeefe50d804602e9be5773d00f9dec66bc444c029ec5c3",
+      "outputSourceSha256": "4ae2607e319efff49c16b1c6c2f2f82275c604269ecfbec7d27e9968cecff876",
+      "width": 512,
+      "height": 512,
+      "bytes": 18570,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
     }
   }
 }
