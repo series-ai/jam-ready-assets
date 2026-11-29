@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "id": "dest_palisade_wall",
+  "pack": "medieval",
+  "glbPath": "props/dest_palisade_wall.glb",
+  "rootBone": "root",
+  "bounds": {
+    "min": [
+      -1.98381,
+      0.0,
+      -0.445
+    ],
+    "max": [
+      1.98381,
+      2.48,
+      0.445
+    ],
+    "size": [
+      3.96762,
+      2.48,
+      0.89
+    ]
+  },
+  "fragmentCount": 16,
+  "fragments": [
+    {
+      "boneIndex": 1,
+      "boneName": "frag_00",
+      "pivot": [
+        -1.43,
+        0.155,
+        0.235
+      ],
+      "aabb": {
+        "min": [
+          -1.9838,
+          0.0,
+          -0.1615
+        ],
+        "max": [
+          -1.0162,
+          0.38,
+          0.445
+        ]
+      },
+      "hp": 240.0,
+      "material": "stone",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 2,
+      "boneName": "frag_01",
+      "pivot": [
+        -0.57,
+        0.155,
+        0.235
+      ],
+      "aabb": {
+        "min": [
+          -0.9838,
+          0.0,
+          -0.1615
+        ],
+        "max": [
+          -0.0162,
+          0.38,
+          0.445
+        ]
+      },
+      "hp": 240.0,
+      "material": "stone",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 3,
+      "boneName": "frag_02",
+      "pivot": [
+        0.57,
+        0.155,
+        0.235
+      ],
+      "aabb": {
+        "min": [
+          0.0162,
+          0.0,
+          -0.1615
+        ],
+        "max": [
+          0.9838,
+          0.38,
+          0.445
+        ]
+      },
+      "hp": 240.0,
+      "material": "stone",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 4,
+      "boneName": "frag_03",
+      "pivot": [
+        1.43,
+        0.155,
+        0.235
+      ],
+      "aabb": {
+        "min": [
+          1.0162,
+          0.0,
+          -0.1615
+        ],
+        "max": [
+          1.9838,
+          0.38,
+          0.445
+        ]
+      },
+      "hp": 240.0,
+      "material": "stone",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 5,
+      "boneName": "frag_04",
+      "pivot": [
+        -1.74,
+        1.5494,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          -1.98,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          -1.5,
+          2.44,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        1
+      ],
+      "navmeshRegionId": "palisade_stake_0_0"
+    },
+    {
+      "boneIndex": 6,
+      "boneName": "frag_05",
+      "pivot": [
+        -1.26,
+        1.5894,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          -1.5,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          -1.02,
+          2.48,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        1
+      ],
+      "navmeshRegionId": "palisade_stake_0_1"
+    },
+    {
+      "boneIndex": 7,
+      "boneName": "frag_06",
+      "pivot": [
+        -0.74,
+        1.5494,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          -0.98,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          -0.5,
+          2.4,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        2
+      ],
+      "navmeshRegionId": "palisade_stake_1_0"
+    },
+    {
+      "boneIndex": 8,
+      "boneName": "frag_07",
+      "pivot": [
+        -0.26,
+        1.5494,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          -0.5,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          -0.02,
+          2.46,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        2
+      ],
+      "navmeshRegionId": "palisade_stake_1_1"
+    },
+    {
+      "boneIndex": 9,
+      "boneName": "frag_08",
+      "pivot": [
+        0.26,
+        1.5244,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          0.02,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          0.5,
+          2.38,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        3
+      ],
+      "navmeshRegionId": "palisade_stake_2_0"
+    },
+    {
+      "boneIndex": 10,
+      "boneName": "frag_09",
+      "pivot": [
+        0.74,
+        1.5644,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          0.5,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          0.98,
+          2.42,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        3
+      ],
+      "navmeshRegionId": "palisade_stake_2_1"
+    },
+    {
+      "boneIndex": 11,
+      "boneName": "frag_10",
+      "pivot": [
+        1.26,
+        1.5569,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          1.02,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          1.5,
+          2.45,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        4
+      ],
+      "navmeshRegionId": "palisade_stake_3_0"
+    },
+    {
+      "boneIndex": 12,
+      "boneName": "frag_11",
+      "pivot": [
+        1.74,
+        1.5144,
+        0.1694
+      ],
+      "aabb": {
+        "min": [
+          1.5,
+          0.22,
+          -0.03
+        ],
+        "max": [
+          1.98,
+          2.36,
+          0.325
+        ]
+      },
+      "hp": 110.0,
+      "material": "timber",
+      "supportedBy": [
+        4
+      ],
+      "navmeshRegionId": "palisade_stake_3_1"
+    },
+    {
+      "boneIndex": 13,
+      "boneName": "frag_12",
+      "pivot": [
+        -1.5,
+        0.4874,
+        -0.2187
+      ],
+      "aabb": {
+        "min": [
+          -1.98,
+          0.0,
+          -0.445
+        ],
+        "max": [
+          -1.02,
+          0.8,
+          -0.005
+        ]
+      },
+      "hp": 95.0,
+      "material": "wood",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 14,
+      "boneName": "frag_13",
+      "pivot": [
+        -0.5,
+        0.4874,
+        -0.2187
+      ],
+      "aabb": {
+        "min": [
+          -0.98,
+          0.0,
+          -0.445
+        ],
+        "max": [
+          -0.02,
+          0.8,
+          -0.005
+        ]
+      },
+      "hp": 95.0,
+      "material": "wood",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 15,
+      "boneName": "frag_14",
+      "pivot": [
+        0.5,
+        0.4874,
+        -0.2187
+      ],
+      "aabb": {
+        "min": [
+          0.02,
+          0.0,
+          -0.445
+        ],
+        "max": [
+          0.98,
+          0.8,
+          -0.005
+        ]
+      },
+      "hp": 95.0,
+      "material": "wood",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 16,
+      "boneName": "frag_15",
+      "pivot": [
+        1.5,
+        0.4874,
+        -0.2187
+      ],
+      "aabb": {
+        "min": [
+          1.02,
+          0.0,
+          -0.445
+        ],
+        "max": [
+          1.98,
+          0.8,
+          -0.005
+        ]
+      },
+      "hp": 95.0,
+      "material": "wood",
+      "supportedBy": []
+    }
+  ]
+}

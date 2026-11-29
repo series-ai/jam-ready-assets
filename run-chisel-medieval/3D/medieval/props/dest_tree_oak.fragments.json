@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "id": "dest_tree_oak",
+  "pack": "medieval",
+  "glbPath": "props/dest_tree_oak.glb",
+  "rootBone": "root",
+  "bounds": {
+    "min": [
+      -1.42063,
+      0.0,
+      -1.39733
+    ],
+    "max": [
+      1.42063,
+      3.64022,
+      1.39733
+    ],
+    "size": [
+      2.84125,
+      3.64022,
+      2.79467
+    ]
+  },
+  "fragmentCount": 14,
+  "fragments": [
+    {
+      "boneIndex": 1,
+      "boneName": "frag_00",
+      "pivot": [
+        0.0737,
+        0.2507,
+        0.0979
+      ],
+      "aabb": {
+        "min": [
+          -0.3755,
+          0.0,
+          -0.3513
+        ],
+        "max": [
+          0.5229,
+          0.74,
+          0.5471
+        ]
+      },
+      "hp": 240.0,
+      "material": "timber",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 2,
+      "boneName": "frag_01",
+      "pivot": [
+        0.0737,
+        1.07,
+        0.0979
+      ],
+      "aabb": {
+        "min": [
+          -0.1163,
+          0.7,
+          -0.0873
+        ],
+        "max": [
+          0.2449,
+          1.44,
+          0.2832
+        ]
+      },
+      "hp": 170.0,
+      "material": "timber",
+      "supportedBy": [
+        1
+      ]
+    },
+    {
+      "boneIndex": 3,
+      "boneName": "frag_02",
+      "pivot": [
+        0.0507,
+        2.2652,
+        0.2429
+      ],
+      "aabb": {
+        "min": [
+          -0.0649,
+          1.4,
+          -0.0621
+        ],
+        "max": [
+          0.2123,
+          2.98,
+          0.8031
+        ]
+      },
+      "hp": 145.0,
+      "material": "timber",
+      "supportedBy": [
+        2
+      ]
+    },
+    {
+      "boneIndex": 4,
+      "boneName": "frag_03",
+      "pivot": [
+        -0.4409,
+        2.2921,
+        0.2993
+      ],
+      "aabb": {
+        "min": [
+          -0.8695,
+          1.6466,
+          0.0145
+        ],
+        "max": [
+          0.1337,
+          2.744,
+          0.4959
+        ]
+      },
+      "hp": 95.0,
+      "material": "timber",
+      "supportedBy": [
+        3
+      ]
+    },
+    {
+      "boneIndex": 5,
+      "boneName": "frag_04",
+      "pivot": [
+        0.592,
+        2.3263,
+        0.2385
+      ],
+      "aabb": {
+        "min": [
+          0.0193,
+          1.6877,
+          0.007
+        ],
+        "max": [
+          0.9997,
+          2.7651,
+          0.393
+        ]
+      },
+      "hp": 95.0,
+      "material": "timber",
+      "supportedBy": [
+        3
+      ]
+    },
+    {
+      "boneIndex": 6,
+      "boneName": "frag_05",
+      "pivot": [
+        0.1086,
+        2.3259,
+        -0.3735
+      ],
+      "aabb": {
+        "min": [
+          -0.0209,
+          1.67,
+          -0.8077
+        ],
+        "max": [
+          0.1799,
+          2.8009,
+          0.1521
+        ]
+      },
+      "hp": 95.0,
+      "material": "timber",
+      "supportedBy": [
+        3
+      ]
+    },
+    {
+      "boneIndex": 7,
+      "boneName": "frag_06",
+      "pivot": [
+        -0.8801,
+        2.4478,
+        0.4815
+      ],
+      "aabb": {
+        "min": [
+          -1.4206,
+          2.0353,
+          -0.0373
+        ],
+        "max": [
+          -0.2899,
+          2.7901,
+          1.0442
+        ]
+      },
+      "hp": 55.0,
+      "material": "foliage",
+      "supportedBy": [
+        4
+      ]
+    },
+    {
+      "boneIndex": 8,
+      "boneName": "frag_07",
+      "pivot": [
+        0.9995,
+        2.5202,
+        0.3574
+      ],
+      "aabb": {
+        "min": [
+          0.604,
+          2.1153,
+          -0.1622
+        ],
+        "max": [
+          1.4206,
+          2.9368,
+          0.8629
+        ]
+      },
+      "hp": 55.0,
+      "material": "foliage",
+      "supportedBy": [
+        5
+      ]
+    },
+    {
+      "boneIndex": 9,
+      "boneName": "frag_08",
+      "pivot": [
+        0.1688,
+        2.5093,
+        -0.8501
+      ],
+      "aabb": {
+        "min": [
+          -0.3167,
+          2.1583,
+          -1.3973
+        ],
+        "max": [
+          0.6578,
+          2.9343,
+          -0.4133
+        ]
+      },
+      "hp": 55.0,
+      "material": "foliage",
+      "supportedBy": [
+        6
+      ]
+    },
+    {
+      "boneIndex": 10,
+      "boneName": "frag_09",
+      "pivot": [
+        -0.0226,
+        2.4842,
+        0.8866
+      ],
+      "aabb": {
+        "min": [
+          -0.5342,
+          2.112,
+          0.4448
+        ],
+        "max": [
+          0.6512,
+          2.8943,
+          1.3973
+        ]
+      },
+      "hp": 55.0,
+      "material": "foliage",
+      "supportedBy": [
+        3
+      ]
+    },
+    {
+      "boneIndex": 11,
+      "boneName": "frag_10",
+      "pivot": [
+        -0.4889,
+        2.9954,
+        0.2753
+      ],
+      "aabb": {
+        "min": [
+          -1.0709,
+          2.6041,
+          -0.2001
+        ],
+        "max": [
+          0.0629,
+          3.4144,
+          0.7398
+        ]
+      },
+      "hp": 45.0,
+      "material": "foliage",
+      "supportedBy": [
+        4,
+        7
+      ]
+    },
+    {
+      "boneIndex": 12,
+      "boneName": "frag_11",
+      "pivot": [
+        0.6571,
+        3.0432,
+        0.2059
+      ],
+      "aabb": {
+        "min": [
+          0.2256,
+          2.7095,
+          -0.3543
+        ],
+        "max": [
+          1.0586,
+          3.4341,
+          0.7062
+        ]
+      },
+      "hp": 45.0,
+      "material": "foliage",
+      "supportedBy": [
+        5,
+        8
+      ]
+    },
+    {
+      "boneIndex": 13,
+      "boneName": "frag_12",
+      "pivot": [
+        0.1055,
+        3.054,
+        -0.3428
+      ],
+      "aabb": {
+        "min": [
+          -0.4013,
+          2.6632,
+          -0.7894
+        ],
+        "max": [
+          0.6373,
+          3.4189,
+          0.1315
+        ]
+      },
+      "hp": 45.0,
+      "material": "foliage",
+      "supportedBy": [
+        6,
+        9
+      ]
+    },
+    {
+      "boneIndex": 14,
+      "boneName": "frag_13",
+      "pivot": [
+        0.0629,
+        3.3082,
+        0.1538
+      ],
+      "aabb": {
+        "min": [
+          -0.5315,
+          2.9228,
+          -0.3392
+        ],
+        "max": [
+          0.6626,
+          3.6402,
+          0.6263
+        ]
+      },
+      "hp": 45.0,
+      "material": "foliage",
+      "supportedBy": [
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "id": "dest_village_wall_door",
+  "pack": "medieval",
+  "glbPath": "props/dest_village_wall_door.glb",
+  "rootBone": "root",
+  "bounds": {
+    "min": [
+      -2.0,
+      0.0,
+      -0.29
+    ],
+    "max": [
+      2.0,
+      2.4,
+      0.29
+    ],
+    "size": [
+      4.0,
+      2.4,
+      0.58
+    ]
+  },
+  "fragmentCount": 15,
+  "fragments": [
+    {
+      "boneIndex": 1,
+      "boneName": "frag_00",
+      "pivot": [
+        -1.26,
+        0.23,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -1.99,
+          0.0,
+          -0.29
+        ],
+        "max": [
+          -0.53,
+          0.46,
+          0.07
+        ]
+      },
+      "hp": 220.0,
+      "material": "stone",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 2,
+      "boneName": "frag_01",
+      "pivot": [
+        1.26,
+        0.23,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          0.53,
+          0.0,
+          -0.29
+        ],
+        "max": [
+          1.99,
+          0.46,
+          0.07
+        ]
+      },
+      "hp": 220.0,
+      "material": "stone",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 3,
+      "boneName": "frag_02",
+      "pivot": [
+        -1.88,
+        1.34,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -1.99,
+          0.46,
+          -0.28
+        ],
+        "max": [
+          -1.77,
+          2.22,
+          0.06
+        ]
+      },
+      "hp": 150.0,
+      "material": "timber",
+      "supportedBy": [
+        1
+      ]
+    },
+    {
+      "boneIndex": 4,
+      "boneName": "frag_03",
+      "pivot": [
+        -0.6,
+        1.11,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -0.7,
+          0.0,
+          -0.28
+        ],
+        "max": [
+          -0.5,
+          2.22,
+          0.06
+        ]
+      },
+      "hp": 160.0,
+      "material": "timber",
+      "supportedBy": [
+        1
+      ]
+    },
+    {
+      "boneIndex": 5,
+      "boneName": "frag_04",
+      "pivot": [
+        0.6,
+        1.11,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          0.5,
+          0.0,
+          -0.28
+        ],
+        "max": [
+          0.7,
+          2.22,
+          0.06
+        ]
+      },
+      "hp": 160.0,
+      "material": "timber",
+      "supportedBy": [
+        2
+      ]
+    },
+    {
+      "boneIndex": 6,
+      "boneName": "frag_05",
+      "pivot": [
+        1.88,
+        1.34,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          1.77,
+          0.46,
+          -0.28
+        ],
+        "max": [
+          1.99,
+          2.22,
+          0.06
+        ]
+      },
+      "hp": 150.0,
+      "material": "timber",
+      "supportedBy": [
+        2
+      ]
+    },
+    {
+      "boneIndex": 7,
+      "boneName": "frag_06",
+      "pivot": [
+        -1.24,
+        1.168,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -1.81,
+          0.46,
+          -0.26
+        ],
+        "max": [
+          -0.67,
+          1.36,
+          0.04
+        ]
+      },
+      "hp": 85.0,
+      "material": "wood",
+      "supportedBy": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "boneIndex": 8,
+      "boneName": "frag_07",
+      "pivot": [
+        1.24,
+        1.168,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          0.67,
+          0.46,
+          -0.26
+        ],
+        "max": [
+          1.81,
+          1.36,
+          0.04
+        ]
+      },
+      "hp": 85.0,
+      "material": "wood",
+      "supportedBy": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "boneIndex": 9,
+      "boneName": "frag_08",
+      "pivot": [
+        -1.24,
+        1.79,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -1.79,
+          1.36,
+          -0.271
+        ],
+        "max": [
+          -0.69,
+          2.22,
+          0.051
+        ]
+      },
+      "hp": 80.0,
+      "material": "wood",
+      "supportedBy": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "boneIndex": 10,
+      "boneName": "frag_09",
+      "pivot": [
+        1.24,
+        1.79,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          0.69,
+          1.36,
+          -0.271
+        ],
+        "max": [
+          1.79,
+          2.22,
+          0.051
+        ]
+      },
+      "hp": 80.0,
+      "material": "wood",
+      "supportedBy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "boneIndex": 11,
+      "boneName": "frag_10",
+      "pivot": [
+        -0.5,
+        0.52,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -0.51,
+          0.02,
+          -0.18
+        ],
+        "max": [
+          0.51,
+          1.04,
+          -0.03
+        ]
+      },
+      "hp": 75.0,
+      "material": "wood",
+      "supportedBy": [
+        4,
+        5
+      ],
+      "navmeshRegionId": "village_door_lower"
+    },
+    {
+      "boneIndex": 12,
+      "boneName": "frag_11",
+      "pivot": [
+        -0.5,
+        1.56,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -0.51,
+          1.06,
+          -0.18
+        ],
+        "max": [
+          0.51,
+          2.08,
+          -0.025
+        ]
+      },
+      "hp": 75.0,
+      "material": "wood",
+      "supportedBy": [
+        4,
+        5,
+        11
+      ],
+      "navmeshRegionId": "village_door_upper"
+    },
+    {
+      "boneIndex": 13,
+      "boneName": "frag_12",
+      "pivot": [
+        -1.26,
+        2.31,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          -2.0,
+          2.22,
+          -0.29
+        ],
+        "max": [
+          -0.52,
+          2.4,
+          0.07
+        ]
+      },
+      "hp": 140.0,
+      "material": "timber",
+      "supportedBy": [
+        3,
+        4
+      ]
+    },
+    {
+      "boneIndex": 14,
+      "boneName": "frag_13",
+      "pivot": [
+        0.0,
+        2.1875,
+        0.0375
+      ],
+      "aabb": {
+        "min": [
+          -0.66,
+          2.04,
+          -0.29
+        ],
+        "max": [
+          0.66,
+          2.4,
+          0.29
+        ]
+      },
+      "hp": 150.0,
+      "material": "timber",
+      "supportedBy": [
+        4,
+        5
+      ]
+    },
+    {
+      "boneIndex": 15,
+      "boneName": "frag_14",
+      "pivot": [
+        1.26,
+        2.31,
+        -0.11
+      ],
+      "aabb": {
+        "min": [
+          0.52,
+          2.22,
+          -0.29
+        ],
+        "max": [
+          2.0,
+          2.4,
+          0.07
+        ]
+      },
+      "hp": 140.0,
+      "material": "timber",
+      "supportedBy": [
+        5,
+        6
+      ]
+    }
+  ]
+}
