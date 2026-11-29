@@ -8901,8 +8901,10 @@
       },
       "gallery": [
         "Previews/Last Light perimeter.jpg",
+        "Previews/Fortified outpost yard.jpg",
+        "Previews/Modular corner shelter.jpg",
+        "Previews/Highway roadblock.jpg",
         "Previews/Treatment yard decks.jpg",
-        "Previews/Stadium relief perimeter.jpg",
         "Previews/Board overview.jpg"
       ],
       "outputSha256": "0f831f5aeb7695a4a56ef39d52c53bec8db38ac00c737aefbdce35fb2e816346",
@@ -9016,6 +9018,24 @@
       "width": 512,
       "height": 512,
       "bytes": 35796,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
+    },
+    "run-cubix-apocalypse/3D/characters": {
+      "kind": "derived",
+      "licenseEvidence": "run-cubix-apocalypse/3D/characters/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-voxel-characters",
+      "sourcePath": "run-cubix-apocalypse/3D/characters/Previews/Character lineup.jpg",
+      "sourceSha256": "40af9c827e94e0470660c0b34b00192d4cf6863746deba2b7cf7684c2cf39391",
+      "description": "Square contact sheet of RUN Cubix Post-Apocalyptic survivors, raiders, medics, infected, and held gear.",
+      "gallery": [
+        "Previews/Character lineup.jpg",
+        "Previews/Character roster.jpg"
+      ],
+      "outputSha256": "7a620caea1755081734ca19d277d8207533fe82010fd169a261149e23ef27aa9",
+      "outputSourceSha256": "40af9c827e94e0470660c0b34b00192d4cf6863746deba2b7cf7684c2cf39391",
+      "width": 512,
+      "height": 512,
+      "bytes": 16638,
       "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
     }
   }
