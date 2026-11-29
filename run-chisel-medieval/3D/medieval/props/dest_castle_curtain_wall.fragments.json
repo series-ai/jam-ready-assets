@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "id": "dest_castle_curtain_wall",
+  "pack": "medieval",
+  "glbPath": "props/dest_castle_curtain_wall.glb",
+  "rootBone": "root",
+  "bounds": {
+    "min": [
+      -2.0,
+      0.0,
+      -0.49679
+    ],
+    "max": [
+      2.0,
+      3.28,
+      0.49679
+    ],
+    "size": [
+      4.0,
+      3.28,
+      0.99359
+    ]
+  },
+  "fragmentCount": 16,
+  "fragments": [
+    {
+      "boneIndex": 1,
+      "boneName": "frag_00",
+      "pivot": [
+        -1.5,
+        0.4975,
+        0.148
+      ],
+      "aabb": {
+        "min": [
+          -1.99,
+          0.0,
+          -0.4968
+        ],
+        "max": [
+          -1.01,
+          0.84,
+          0.4404
+        ]
+      },
+      "hp": 260.0,
+      "material": "stone",
+      "supportedBy": [],
+      "navmeshRegionId": "curtain_breach_low_0"
+    },
+    {
+      "boneIndex": 2,
+      "boneName": "frag_01",
+      "pivot": [
+        -0.5,
+        0.4975,
+        0.148
+      ],
+      "aabb": {
+        "min": [
+          -0.99,
+          0.0,
+          -0.4968
+        ],
+        "max": [
+          -0.01,
+          0.84,
+          0.4404
+        ]
+      },
+      "hp": 260.0,
+      "material": "stone",
+      "supportedBy": [],
+      "navmeshRegionId": "curtain_breach_low_1"
+    },
+    {
+      "boneIndex": 3,
+      "boneName": "frag_02",
+      "pivot": [
+        0.5,
+        0.4975,
+        0.148
+      ],
+      "aabb": {
+        "min": [
+          0.01,
+          0.0,
+          -0.4968
+        ],
+        "max": [
+          0.99,
+          0.84,
+          0.4404
+        ]
+      },
+      "hp": 260.0,
+      "material": "stone",
+      "supportedBy": [],
+      "navmeshRegionId": "curtain_breach_low_2"
+    },
+    {
+      "boneIndex": 4,
+      "boneName": "frag_03",
+      "pivot": [
+        1.5,
+        0.4975,
+        0.148
+      ],
+      "aabb": {
+        "min": [
+          1.01,
+          0.0,
+          -0.4968
+        ],
+        "max": [
+          1.99,
+          0.84,
+          0.4404
+        ]
+      },
+      "hp": 260.0,
+      "material": "stone",
+      "supportedBy": [],
+      "navmeshRegionId": "curtain_breach_low_3"
+    },
+    {
+      "boneIndex": 5,
+      "boneName": "frag_04",
+      "pivot": [
+        -1.5,
+        1.28,
+        -0.0282
+      ],
+      "aabb": {
+        "min": [
+          -1.99,
+          0.84,
+          -0.4422
+        ],
+        "max": [
+          -1.01,
+          1.72,
+          0.3858
+        ]
+      },
+      "hp": 210.0,
+      "material": "stone",
+      "supportedBy": [
+        1
+      ],
+      "navmeshRegionId": "curtain_breach_mid_0"
+    },
+    {
+      "boneIndex": 6,
+      "boneName": "frag_05",
+      "pivot": [
+        -0.5,
+        1.28,
+        -0.0282
+      ],
+      "aabb": {
+        "min": [
+          -0.99,
+          0.84,
+          -0.4422
+        ],
+        "max": [
+          -0.01,
+          1.72,
+          0.3858
+        ]
+      },
+      "hp": 210.0,
+      "material": "stone",
+      "supportedBy": [
+        2
+      ],
+      "navmeshRegionId": "curtain_breach_mid_1"
+    },
+    {
+      "boneIndex": 7,
+      "boneName": "frag_06",
+      "pivot": [
+        0.5,
+        1.28,
+        -0.0282
+      ],
+      "aabb": {
+        "min": [
+          0.01,
+          0.84,
+          -0.4422
+        ],
+        "max": [
+          0.99,
+          1.72,
+          0.3858
+        ]
+      },
+      "hp": 210.0,
+      "material": "stone",
+      "supportedBy": [
+        3
+      ],
+      "navmeshRegionId": "curtain_breach_mid_2"
+    },
+    {
+      "boneIndex": 8,
+      "boneName": "frag_07",
+      "pivot": [
+        1.5,
+        1.28,
+        -0.0282
+      ],
+      "aabb": {
+        "min": [
+          1.01,
+          0.84,
+          -0.4422
+        ],
+        "max": [
+          1.99,
+          1.72,
+          0.3858
+        ]
+      },
+      "hp": 210.0,
+      "material": "stone",
+      "supportedBy": [
+        4
+      ],
+      "navmeshRegionId": "curtain_breach_mid_3"
+    },
+    {
+      "boneIndex": 9,
+      "boneName": "frag_08",
+      "pivot": [
+        -1.5,
+        2.246,
+        0.2058
+      ],
+      "aabb": {
+        "min": [
+          -2.0,
+          1.72,
+          -0.4582
+        ],
+        "max": [
+          -1.0,
+          2.74,
+          0.4968
+        ]
+      },
+      "hp": 175.0,
+      "material": "stone",
+      "supportedBy": [
+        5
+      ]
+    },
+    {
+      "boneIndex": 10,
+      "boneName": "frag_09",
+      "pivot": [
+        -0.5,
+        2.246,
+        0.2058
+      ],
+      "aabb": {
+        "min": [
+          -1.0,
+          1.72,
+          -0.4582
+        ],
+        "max": [
+          0.0,
+          2.74,
+          0.4968
+        ]
+      },
+      "hp": 175.0,
+      "material": "stone",
+      "supportedBy": [
+        6
+      ]
+    },
+    {
+      "boneIndex": 11,
+      "boneName": "frag_10",
+      "pivot": [
+        0.5,
+        2.246,
+        0.2058
+      ],
+      "aabb": {
+        "min": [
+          0.0,
+          1.72,
+          -0.4582
+        ],
+        "max": [
+          1.0,
+          2.74,
+          0.4968
+        ]
+      },
+      "hp": 175.0,
+      "material": "stone",
+      "supportedBy": [
+        7
+      ]
+    },
+    {
+      "boneIndex": 12,
+      "boneName": "frag_11",
+      "pivot": [
+        1.5,
+        2.246,
+        0.2058
+      ],
+      "aabb": {
+        "min": [
+          1.0,
+          1.72,
+          -0.4582
+        ],
+        "max": [
+          2.0,
+          2.74,
+          0.4968
+        ]
+      },
+      "hp": 175.0,
+      "material": "stone",
+      "supportedBy": [
+        8
+      ]
+    },
+    {
+      "boneIndex": 13,
+      "boneName": "frag_12",
+      "pivot": [
+        -1.5,
+        3.0388,
+        0.1993
+      ],
+      "aabb": {
+        "min": [
+          -1.8302,
+          2.74,
+          0.0078
+        ],
+        "max": [
+          -1.1698,
+          3.28,
+          0.4157
+        ]
+      },
+      "hp": 115.0,
+      "material": "stone",
+      "supportedBy": [
+        9
+      ]
+    },
+    {
+      "boneIndex": 14,
+      "boneName": "frag_13",
+      "pivot": [
+        -0.5,
+        3.0388,
+        0.1993
+      ],
+      "aabb": {
+        "min": [
+          -0.8302,
+          2.74,
+          0.0078
+        ],
+        "max": [
+          -0.1698,
+          3.28,
+          0.4157
+        ]
+      },
+      "hp": 115.0,
+      "material": "stone",
+      "supportedBy": [
+        10
+      ]
+    },
+    {
+      "boneIndex": 15,
+      "boneName": "frag_14",
+      "pivot": [
+        0.5,
+        3.0388,
+        0.1993
+      ],
+      "aabb": {
+        "min": [
+          0.1698,
+          2.74,
+          0.0078
+        ],
+        "max": [
+          0.8302,
+          3.28,
+          0.4157
+        ]
+      },
+      "hp": 115.0,
+      "material": "stone",
+      "supportedBy": [
+        11
+      ]
+    },
+    {
+      "boneIndex": 16,
+      "boneName": "frag_15",
+      "pivot": [
+        1.5,
+        3.0388,
+        0.1993
+      ],
+      "aabb": {
+        "min": [
+          1.1698,
+          2.74,
+          0.0078
+        ],
+        "max": [
+          1.8302,
+          3.28,
+          0.4157
+        ]
+      },
+      "hp": 115.0,
+      "material": "stone",
+      "supportedBy": [
+        12
+      ]
+    }
+  ]
+}
