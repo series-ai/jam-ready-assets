@@ -7545,21 +7545,21 @@
       "licenseEvidence": "run-chisel-medieval/3D/characters/License.txt",
       "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-chisel-packs",
       "sourcePath": "scripts/preview-inputs/run-chisel-medieval--3D--characters.png",
-      "sourceSha256": "f8f4a5975f82bea527ce6eb37fa69709ff870eb2b0529c6038a6f5b4abf6d667",
+      "sourceSha256": "0aac9837b6430d2fb4235b54d3dad2b5b3e0b186f917c732875f6c87ff39143c",
       "description": "Square preview grid of RUN Chisel assets included in this pack, rendered by the showcase thumbnail pipeline.",
       "gallery": [
         "Previews/back_medieval_cloak.jpg",
         "Previews/headwear_ranger_hood.jpg",
         "Previews/legs_medieval_royal_hose.jpg",
         "Previews/torso_medieval_tunic.jpg",
-        "held/Previews/held_halberd.jpg",
-        "held/Previews/held_recurve_bow.jpg"
+        "held/Previews/held_handgonne.jpg",
+        "held/Previews/held_repeating_crossbow.jpg"
       ],
-      "outputSha256": "251b196064f91fd882a9de040fe6c286cb3a0eab0581a0cc3c3285dbba64dc89",
-      "outputSourceSha256": "f8f4a5975f82bea527ce6eb37fa69709ff870eb2b0529c6038a6f5b4abf6d667",
+      "outputSha256": "45bcc31595ad786b6f9f4a61139c2990aef94d4eee4446348c53dc989d067f47",
+      "outputSourceSha256": "0aac9837b6430d2fb4235b54d3dad2b5b3e0b186f917c732875f6c87ff39143c",
       "width": 512,
       "height": 512,
-      "bytes": 10946,
+      "bytes": 10654,
       "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
     },
     "run-chisel-medieval/3D/medieval": {
@@ -7567,21 +7567,21 @@
       "licenseEvidence": "run-chisel-medieval/3D/medieval/License.txt",
       "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-chisel-packs",
       "sourcePath": "scripts/preview-inputs/run-chisel-medieval--3D--medieval.png",
-      "sourceSha256": "53b63ca53e2da23e24b2e590253c4571c2a5692d72169c62fbd8ebf222cb1148",
+      "sourceSha256": "f40590bd1b6e5907d295df5f50c7495282f94654b74265f7fffc757ff405a007",
       "description": "Square preview grid of RUN Chisel assets included in this pack, rendered by the showcase thumbnail pipeline.",
       "gallery": [
         "props/Previews/dest_bridge_parapet.jpg",
-        "props/Previews/prop_medieval_env_breach_wall.jpg",
-        "props/Previews/prop_medieval_env_craft_stake_barricade.jpg",
-        "props/Previews/prop_medieval_env_int_hearth.jpg",
-        "props/Previews/prop_medieval_env_roof_cross.jpg",
-        "props/Previews/prop_medieval_env_village_sign_loaf.jpg"
+        "props/Previews/prop_medieval_env_cart_wall.jpg",
+        "props/Previews/prop_medieval_env_crag_tall.jpg",
+        "props/Previews/prop_medieval_env_keep_court_kerb.jpg",
+        "props/Previews/prop_medieval_env_roofs_steep_hip.jpg",
+        "props/Previews/prop_open_stone_arch.jpg"
       ],
-      "outputSha256": "a1369f62a4f0ccb59c095af0429592eb0ee3561d7a2acc310a10621e29b1fa1e",
-      "outputSourceSha256": "53b63ca53e2da23e24b2e590253c4571c2a5692d72169c62fbd8ebf222cb1148",
+      "outputSha256": "56003a4ca19e0a1a2dc3296b14fd7bd61be31534fdd1134a8d269f0a0bdcfcb5",
+      "outputSourceSha256": "f40590bd1b6e5907d295df5f50c7495282f94654b74265f7fffc757ff405a007",
       "width": 512,
       "height": 512,
-      "bytes": 11860,
+      "bytes": 14660,
       "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
     },
     "run-chisel-monsters/3D/characters": {
@@ -9054,6 +9054,94 @@
         "Colored/Natural.png",
         "Colored/no-background/Natural-no-bg.png"
       ]
+    },
+    "run-chisel-space/3D/characters": {
+      "kind": "derived",
+      "licenseEvidence": "run-chisel-space/3D/characters/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-chisel-packs",
+      "sourcePath": "scripts/preview-inputs/run-chisel-space--3D--characters.png",
+      "sourceSha256": "21b2eec3fb4132fff5ce593c0e503a1bdee3de87f12e9b2c2142f6fc5f2d72c2",
+      "description": "Square preview grid of RUN Chisel assets included in this pack, rendered by the showcase thumbnail pipeline.",
+      "gallery": [
+        "Previews/back_space_alien_pods.jpg",
+        "Previews/body_alien_blob_king.jpg",
+        "Previews/headwear_space_bubble_helm.jpg",
+        "Previews/legs_space_astro_boots.jpg",
+        "Previews/torso_space_minion_shell.jpg",
+        "held/Previews/held_space_plasma_blaster.jpg"
+      ],
+      "outputSha256": "ec71bd92b2d87b628e2c2df5cfe6739a4618ee053cceff4d3530db5e35147d1d",
+      "outputSourceSha256": "21b2eec3fb4132fff5ce593c0e503a1bdee3de87f12e9b2c2142f6fc5f2d72c2",
+      "width": 512,
+      "height": 512,
+      "bytes": 12956,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
+    },
+    "run-chisel-space/3D/space": {
+      "kind": "derived",
+      "licenseEvidence": "run-chisel-space/3D/space/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-chisel-packs",
+      "sourcePath": "scripts/preview-inputs/run-chisel-space--3D--space.png",
+      "sourceSha256": "dcd4e2ccb9aac7d3e2c5a6cda6f0ed876c115cf3925661c6d330be56898a0319",
+      "description": "Square preview grid of RUN Chisel assets included in this pack, rendered by the showcase thumbnail pipeline.",
+      "gallery": [
+        "props/Previews/dest_space_dome_pod.jpg",
+        "props/Previews/dest_space_ufo_saucer.jpg",
+        "props/Previews/prop_space_asteroid_cluster.jpg",
+        "props/Previews/prop_space_dome_greenhouse.jpg",
+        "props/Previews/prop_space_mothership_ufo.jpg",
+        "props/Previews/prop_space_rover.jpg"
+      ],
+      "outputSha256": "2ecd3445f376f183ed77fec18a848f58990d3f8c2331b60c1cea19dbf1c680b2",
+      "outputSourceSha256": "dcd4e2ccb9aac7d3e2c5a6cda6f0ed876c115cf3925661c6d330be56898a0319",
+      "width": 512,
+      "height": 512,
+      "bytes": 16108,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
+    },
+    "run-chisel-school/3D/characters": {
+      "kind": "derived",
+      "licenseEvidence": "run-chisel-school/3D/characters/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-chisel-packs",
+      "sourcePath": "scripts/preview-inputs/run-chisel-school--3D--characters.png",
+      "sourceSha256": "6a76f1b47fd5e0ee1a1a5b864807b0b71665d1d8c2b99790b0cca42060e126d0",
+      "description": "Square preview grid of RUN Chisel assets included in this pack, rendered by the showcase thumbnail pipeline.",
+      "gallery": [
+        "Previews/back_school_club_bag.jpg",
+        "Previews/headwear_school_ribbon_bob.jpg",
+        "Previews/legs_school_pleated_skirt.jpg",
+        "Previews/torso_school_cardigan.jpg",
+        "held/Previews/held_school_basketball.jpg",
+        "held/Previews/held_school_chalk_pointer.jpg"
+      ],
+      "outputSha256": "d542ab9afb00bab44de6a37a6ffbf731bcfbcfbb3fd18e0f766eec47aac75e5e",
+      "outputSourceSha256": "6a76f1b47fd5e0ee1a1a5b864807b0b71665d1d8c2b99790b0cca42060e126d0",
+      "width": 512,
+      "height": 512,
+      "bytes": 10828,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
+    },
+    "run-chisel-school/3D/school": {
+      "kind": "derived",
+      "licenseEvidence": "run-chisel-school/3D/school/License.txt",
+      "sourceUrl": "https://github.com/series-ai/run-workshop/tree/main/tools/run-chisel-packs",
+      "sourcePath": "scripts/preview-inputs/run-chisel-school--3D--school.png",
+      "sourceSha256": "62f8a68b75a54ac431630853e5d64cafb9b96ae26249c8a7db20e48f14ac4b9c",
+      "description": "Square preview grid of RUN Chisel assets included in this pack, rendered by the showcase thumbnail pipeline.",
+      "gallery": [
+        "props/Previews/prop_pickup_school_milk_carton.jpg",
+        "props/Previews/prop_school_bookshelf.jpg",
+        "props/Previews/prop_school_gym_mat.jpg",
+        "props/Previews/prop_school_locker_bank.jpg",
+        "props/Previews/prop_school_rooftop_floor.jpg",
+        "props/Previews/prop_school_student_desk_solo.jpg"
+      ],
+      "outputSha256": "82e5e95b4c2f3c79857afcf826005264cd8d85c4b650fa9758515df31ca33c2a",
+      "outputSourceSha256": "62f8a68b75a54ac431630853e5d64cafb9b96ae26249c8a7db20e48f14ac4b9c",
+      "width": 512,
+      "height": 512,
+      "bytes": 19050,
+      "recipe": "sharp-0.34.5-webp-1.6.0-512-fit-inside-q85-75-65-v1-frame0"
     }
   }
 }
