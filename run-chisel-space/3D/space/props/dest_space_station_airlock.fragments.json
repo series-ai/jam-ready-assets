@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "id": "dest_space_station_airlock",
+  "pack": "space",
+  "glbPath": "props/dest_space_station_airlock.glb",
+  "rootBone": "root",
+  "bounds": {
+    "min": [
+      -2.0,
+      0.0,
+      -0.435
+    ],
+    "max": [
+      2.0,
+      3.2,
+      0.435
+    ],
+    "size": [
+      4.0,
+      3.2,
+      0.87
+    ]
+  },
+  "fragmentCount": 16,
+  "fragments": [
+    {
+      "boneIndex": 1,
+      "boneName": "frag_00",
+      "pivot": [
+        -1.56,
+        0.52,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -2.0,
+          0.0,
+          -0.425
+        ],
+        "max": [
+          -1.12,
+          1.04,
+          0.395
+        ]
+      },
+      "hp": 260.0,
+      "material": "metal",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 2,
+      "boneName": "frag_01",
+      "pivot": [
+        -0.86,
+        0.52,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -1.14,
+          0.0,
+          -0.405
+        ],
+        "max": [
+          -0.58,
+          1.04,
+          0.375
+        ]
+      },
+      "hp": 240.0,
+      "material": "metal",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 3,
+      "boneName": "frag_02",
+      "pivot": [
+        0.86,
+        0.52,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          0.58,
+          0.0,
+          -0.405
+        ],
+        "max": [
+          1.14,
+          1.04,
+          0.375
+        ]
+      },
+      "hp": 240.0,
+      "material": "metal",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 4,
+      "boneName": "frag_03",
+      "pivot": [
+        1.56,
+        0.52,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          1.12,
+          0.0,
+          -0.425
+        ],
+        "max": [
+          2.0,
+          1.04,
+          0.395
+        ]
+      },
+      "hp": 260.0,
+      "material": "metal",
+      "supportedBy": []
+    },
+    {
+      "boneIndex": 5,
+      "boneName": "frag_04",
+      "pivot": [
+        -1.56,
+        1.59,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -2.0,
+          1.02,
+          -0.385
+        ],
+        "max": [
+          -1.12,
+          2.16,
+          0.355
+        ]
+      },
+      "hp": 210.0,
+      "material": "metal",
+      "supportedBy": [
+        1
+      ]
+    },
+    {
+      "boneIndex": 6,
+      "boneName": "frag_05",
+      "pivot": [
+        -0.86,
+        1.59,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -1.14,
+          1.02,
+          -0.395
+        ],
+        "max": [
+          -0.58,
+          2.16,
+          0.365
+        ]
+      },
+      "hp": 210.0,
+      "material": "metal",
+      "supportedBy": [
+        2
+      ]
+    },
+    {
+      "boneIndex": 7,
+      "boneName": "frag_06",
+      "pivot": [
+        0.86,
+        1.59,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          0.58,
+          1.02,
+          -0.395
+        ],
+        "max": [
+          1.14,
+          2.16,
+          0.365
+        ]
+      },
+      "hp": 210.0,
+      "material": "metal",
+      "supportedBy": [
+        3
+      ]
+    },
+    {
+      "boneIndex": 8,
+      "boneName": "frag_07",
+      "pivot": [
+        1.56,
+        1.59,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          1.12,
+          1.02,
+          -0.385
+        ],
+        "max": [
+          2.0,
+          2.16,
+          0.355
+        ]
+      },
+      "hp": 210.0,
+      "material": "metal",
+      "supportedBy": [
+        4
+      ]
+    },
+    {
+      "boneIndex": 9,
+      "boneName": "frag_08",
+      "pivot": [
+        -0.56,
+        1.08,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -0.57,
+          0.04,
+          -0.125
+        ],
+        "max": [
+          -0.01,
+          2.12,
+          0.125
+        ]
+      },
+      "hp": 130.0,
+      "material": "metal",
+      "supportedBy": [
+        2,
+        6
+      ],
+      "navmeshRegionId": "airlock_leaf_left"
+    },
+    {
+      "boneIndex": 10,
+      "boneName": "frag_09",
+      "pivot": [
+        0.56,
+        1.08,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          0.01,
+          0.04,
+          -0.125
+        ],
+        "max": [
+          0.57,
+          2.12,
+          0.125
+        ]
+      },
+      "hp": 130.0,
+      "material": "metal",
+      "supportedBy": [
+        3,
+        7
+      ],
+      "navmeshRegionId": "airlock_leaf_right"
+    },
+    {
+      "boneIndex": 11,
+      "boneName": "frag_10",
+      "pivot": [
+        -1.32,
+        2.44,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -2.0,
+          2.14,
+          -0.405
+        ],
+        "max": [
+          -0.64,
+          2.74,
+          0.375
+        ]
+      },
+      "hp": 180.0,
+      "material": "metal",
+      "supportedBy": [
+        5,
+        6
+      ]
+    },
+    {
+      "boneIndex": 12,
+      "boneName": "frag_11",
+      "pivot": [
+        0.0,
+        2.437,
+        0.108
+      ],
+      "aabb": {
+        "min": [
+          -0.66,
+          2.14,
+          -0.425
+        ],
+        "max": [
+          0.66,
+          2.74,
+          0.435
+        ]
+      },
+      "hp": 200.0,
+      "material": "metal",
+      "supportedBy": [
+        6,
+        7
+      ]
+    },
+    {
+      "boneIndex": 13,
+      "boneName": "frag_12",
+      "pivot": [
+        1.32,
+        2.44,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          0.64,
+          2.14,
+          -0.405
+        ],
+        "max": [
+          2.0,
+          2.74,
+          0.375
+        ]
+      },
+      "hp": 180.0,
+      "material": "metal",
+      "supportedBy": [
+        7,
+        8
+      ]
+    },
+    {
+      "boneIndex": 14,
+      "boneName": "frag_13",
+      "pivot": [
+        -1.32,
+        2.96,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -1.96,
+          2.72,
+          -0.435
+        ],
+        "max": [
+          -0.68,
+          3.2,
+          0.405
+        ]
+      },
+      "hp": 130.0,
+      "material": "metal",
+      "supportedBy": [
+        11
+      ]
+    },
+    {
+      "boneIndex": 15,
+      "boneName": "frag_14",
+      "pivot": [
+        0.0,
+        2.96,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          -0.64,
+          2.72,
+          -0.435
+        ],
+        "max": [
+          0.64,
+          3.2,
+          0.405
+        ]
+      },
+      "hp": 130.0,
+      "material": "metal",
+      "supportedBy": [
+        12
+      ]
+    },
+    {
+      "boneIndex": 16,
+      "boneName": "frag_15",
+      "pivot": [
+        1.32,
+        2.96,
+        -0.015
+      ],
+      "aabb": {
+        "min": [
+          0.68,
+          2.72,
+          -0.435
+        ],
+        "max": [
+          1.96,
+          3.2,
+          0.405
+        ]
+      },
+      "hp": 130.0,
+      "material": "metal",
+      "supportedBy": [
+        13
+      ]
+    }
+  ]
+}
