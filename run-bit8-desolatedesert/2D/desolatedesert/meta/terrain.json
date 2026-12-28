@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "desolate-desert",
+      "cliffs": {
+        "faceSheet": "terrain/desolate-desert/desolate-desert-cliffs.png",
+        "rampSheet": "terrain/desolate-desert/desolate-desert-ramps.png",
+        "shadowSheet": "terrain/desolate-desert/desolate-desert-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "desolate-desert",
+      "layers": [
+        {
+          "material": "dune-sand",
+          "ownership": "terrain/desolate-desert/desolate-desert-dune-sand-owner.png",
+          "sheet": "terrain/desolate-desert/desolate-desert-dune-sand.png",
+          "variants": 4
+        },
+        {
+          "material": "sandstone-road",
+          "ownership": "terrain/desolate-desert/desolate-desert-sandstone-road-owner.png",
+          "sheet": "terrain/desolate-desert/desolate-desert-sandstone-road.png",
+          "variants": 4
+        },
+        {
+          "material": "oasis-water",
+          "ownership": "terrain/desolate-desert/desolate-desert-oasis-water-owner.png",
+          "sheet": "terrain/desolate-desert/desolate-desert-oasis-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "dune-sand",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "dune",
+          "walk": true
+        },
+        {
+          "id": "sandstone-road",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "road",
+          "walk": true
+        },
+        {
+          "id": "oasis-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "oasis",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

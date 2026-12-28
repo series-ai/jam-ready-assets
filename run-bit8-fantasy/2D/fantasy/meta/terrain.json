@@ -1,0 +1,74 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "sunlit-meadow",
+      "cliffs": {
+        "faceSheet": "terrain/sunlit-meadow/sunlit-meadow-cliffs.png",
+        "rampSheet": "terrain/sunlit-meadow/sunlit-meadow-ramps.png",
+        "shadowSheet": "terrain/sunlit-meadow/sunlit-meadow-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "sunlit-meadow",
+      "layers": [
+        {
+          "material": "loam",
+          "ownership": "terrain/sunlit-meadow/sunlit-meadow-loam-owner.png",
+          "sheet": "terrain/sunlit-meadow/sunlit-meadow-loam.png",
+          "variants": 4
+        },
+        {
+          "material": "meadow",
+          "ownership": "terrain/sunlit-meadow/sunlit-meadow-meadow-owner.png",
+          "sheet": "terrain/sunlit-meadow/sunlit-meadow-meadow.png",
+          "variants": 4
+        },
+        {
+          "material": "cobble",
+          "ownership": "terrain/sunlit-meadow/sunlit-meadow-cobble-owner.png",
+          "sheet": "terrain/sunlit-meadow/sunlit-meadow-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "water",
+          "ownership": "terrain/sunlit-meadow/sunlit-meadow-water-owner.png",
+          "sheet": "terrain/sunlit-meadow/sunlit-meadow-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "loam",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "loam",
+          "walk": true
+        },
+        {
+          "id": "meadow",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "meadow",
+          "walk": true
+        },
+        {
+          "id": "cobble",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "cobble",
+          "walk": true
+        },
+        {
+          "id": "water",
+          "materialCode": 4,
+          "order": 3,
+          "ramp": "water",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

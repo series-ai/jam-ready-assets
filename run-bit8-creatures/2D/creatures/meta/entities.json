@@ -1,0 +1,5968 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "flap"
+            },
+            {
+              "frame": 3,
+              "name": "flap"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "bite"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 3,
+        "w": 6
+      },
+      "id": "bat",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/bat/bat-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/bat/bat-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/bat/bat-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/bat/bat-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "hop"
+            },
+            {
+              "frame": 3,
+              "name": "hop"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slam"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 7
+      },
+      "id": "blue-slime",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/blue-slime/blue-slime-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/blue-slime/blue-slime-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/blue-slime/blue-slime-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/blue-slime/blue-slime-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "thrust"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 11
+      },
+      "id": "centaur",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/centaur/centaur-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/centaur/centaur-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/centaur/centaur-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/centaur/centaur-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slam"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 11
+      },
+      "id": "cyclops",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/cyclops/cyclops-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/cyclops/cyclops-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/cyclops/cyclops-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/cyclops/cyclops-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -6
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -6
+                ],
+                [
+                  7,
+                  -6
+                ],
+                [
+                  7,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -8
+                ],
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -7
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -4
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  5,
+                  -4
+                ],
+                [
+                  5,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -5,
+                  -5
+                ],
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -4
+                ]
+              ],
+              [
+                [
+                  7,
+                  -6
+                ],
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -9
+                ],
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -8
+                ]
+              ]
+            ]
+          },
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  7,
+                  -5
+                ],
+                [
+                  4,
+                  -10
+                ],
+                [
+                  5,
+                  -11
+                ],
+                [
+                  5,
+                  -6
+                ]
+              ],
+              [
+                [
+                  5,
+                  -4
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  5,
+                  -8
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  5,
+                  -10
+                ],
+                [
+                  6,
+                  -3
+                ],
+                [
+                  5,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -5
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -10
+                ],
+                [
+                  -6,
+                  -3
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  7,
+                  -7
+                ],
+                [
+                  5,
+                  -9
+                ],
+                [
+                  7,
+                  -9
+                ],
+                [
+                  7,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -7
+                ],
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -5
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -6,
+                  -3
+                ],
+                [
+                  -6,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -4
+                ],
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  8,
+                  -8
+                ],
+                [
+                  8,
+                  -6
+                ],
+                [
+                  7,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -3
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -6,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  8,
+                  -7
+                ],
+                [
+                  8,
+                  -4
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 7
+      },
+      "id": "dwarf",
+      "marginPx": 2,
+      "mounts": {
+        "weapon": {
+          "accepts": "axe",
+          "bodyDirForAim": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            0
+          ],
+          "socket": "hand",
+          "strafeOctantSlack": 1,
+          "zByAim": [
+            6,
+            6,
+            6,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            6,
+            6
+          ]
+        }
+      },
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/dwarf/dwarf-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/dwarf/dwarf-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/dwarf/dwarf-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/dwarf/dwarf-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -6
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -8
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -7
+                ]
+              ],
+              [
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -4
+                ],
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -3
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  5,
+                  -4
+                ],
+                [
+                  5,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -5,
+                  -5
+                ],
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -4
+                ]
+              ],
+              [
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -9
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -8
+                ]
+              ]
+            ]
+          },
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "fire"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -5
+                ],
+                [
+                  3,
+                  -9
+                ],
+                [
+                  5,
+                  -9
+                ],
+                [
+                  4,
+                  -6
+                ]
+              ],
+              [
+                [
+                  4,
+                  -4
+                ],
+                [
+                  5,
+                  -10
+                ],
+                [
+                  3,
+                  -11
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -3
+                ],
+                [
+                  5,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  5,
+                  -6
+                ],
+                [
+                  4,
+                  -9
+                ],
+                [
+                  4,
+                  -10
+                ],
+                [
+                  6,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -7
+                ],
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -5
+                ]
+              ],
+              [
+                [
+                  2,
+                  -3
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -4
+                ],
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  7,
+                  -8
+                ],
+                [
+                  7,
+                  -6
+                ],
+                [
+                  6,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -3
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  -2
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -4
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "elf",
+      "marginPx": 2,
+      "mounts": {
+        "weapon": {
+          "accepts": "shortbow",
+          "bodyDirForAim": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            0
+          ],
+          "socket": "hand",
+          "strafeOctantSlack": 1,
+          "zByAim": [
+            6,
+            6,
+            6,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            6,
+            6
+          ]
+        }
+      },
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/elf/elf-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/elf/elf-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/elf/elf-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/elf/elf-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "hop"
+            },
+            {
+              "frame": 3,
+              "name": "hop"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slam"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 7
+      },
+      "id": "green-slime",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/green-slime/green-slime-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/green-slime/green-slime-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/green-slime/green-slime-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/green-slime/green-slime-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -6
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -8
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -7
+                ]
+              ],
+              [
+                [
+                  3,
+                  -1
+                ],
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -4
+                ],
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  -3
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  5,
+                  -4
+                ],
+                [
+                  5,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -5,
+                  -5
+                ],
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -4
+                ]
+              ],
+              [
+                [
+                  6,
+                  -6
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -9
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  6,
+                  -8
+                ]
+              ]
+            ]
+          },
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  6,
+                  -5
+                ],
+                [
+                  3,
+                  -10
+                ],
+                [
+                  4,
+                  -11
+                ],
+                [
+                  4,
+                  -6
+                ]
+              ],
+              [
+                [
+                  4,
+                  -4
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  5,
+                  -8
+                ],
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  5,
+                  -10
+                ],
+                [
+                  5,
+                  -3
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -4
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -5
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -10
+                ],
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  6,
+                  -7
+                ],
+                [
+                  4,
+                  -9
+                ],
+                [
+                  6,
+                  -9
+                ],
+                [
+                  6,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -7
+                ],
+                [
+                  4,
+                  -5
+                ],
+                [
+                  4,
+                  -5
+                ]
+              ],
+              [
+                [
+                  2,
+                  -3
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -4
+                ],
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  7,
+                  -8
+                ],
+                [
+                  7,
+                  -6
+                ],
+                [
+                  6,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  4,
+                  -6
+                ],
+                [
+                  4,
+                  -3
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  2,
+                  -2
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -4
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "halfling",
+      "marginPx": 2,
+      "mounts": {
+        "weapon": {
+          "accepts": "dagger",
+          "bodyDirForAim": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            0
+          ],
+          "socket": "hand",
+          "strafeOctantSlack": 1,
+          "zByAim": [
+            6,
+            6,
+            6,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            6,
+            6
+          ]
+        }
+      },
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/halfling/halfling-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/halfling/halfling-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/halfling/halfling-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/halfling/halfling-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 11
+      },
+      "id": "minotaur",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/minotaur/minotaur-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/minotaur/minotaur-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/minotaur/minotaur-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/minotaur/minotaur-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "hop"
+            },
+            {
+              "frame": 3,
+              "name": "hop"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slam"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 12
+      },
+      "id": "mother-slime",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/mother-slime/mother-slime-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/mother-slime/mother-slime-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/mother-slime/mother-slime-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/mother-slime/mother-slime-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -6
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -6
+                ],
+                [
+                  7,
+                  -6
+                ],
+                [
+                  7,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -8
+                ],
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -7
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -4
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  5,
+                  -4
+                ],
+                [
+                  5,
+                  -2
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  -3
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -5,
+                  -5
+                ],
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -4
+                ]
+              ],
+              [
+                [
+                  7,
+                  -6
+                ],
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -9
+                ],
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -7
+                ],
+                [
+                  7,
+                  -8
+                ]
+              ]
+            ]
+          },
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  7,
+                  -5
+                ],
+                [
+                  4,
+                  -10
+                ],
+                [
+                  5,
+                  -11
+                ],
+                [
+                  5,
+                  -6
+                ]
+              ],
+              [
+                [
+                  5,
+                  -4
+                ],
+                [
+                  6,
+                  -7
+                ],
+                [
+                  5,
+                  -8
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  5,
+                  -10
+                ],
+                [
+                  6,
+                  -3
+                ],
+                [
+                  5,
+                  -1
+                ],
+                [
+                  4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -4
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -6,
+                  -4
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -5
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -3,
+                  -1
+                ],
+                [
+                  -5,
+                  -2
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -10
+                ],
+                [
+                  -6,
+                  -3
+                ],
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -4,
+                  -3
+                ]
+              ],
+              [
+                [
+                  7,
+                  -7
+                ],
+                [
+                  5,
+                  -9
+                ],
+                [
+                  7,
+                  -9
+                ],
+                [
+                  7,
+                  -7
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -7
+                ],
+                [
+                  5,
+                  -5
+                ],
+                [
+                  5,
+                  -5
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -3
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -6,
+                  -3
+                ],
+                [
+                  -6,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -3
+                ],
+                [
+                  -5,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -3
+                ],
+                [
+                  -4,
+                  -1
+                ],
+                [
+                  -5,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -4
+                ],
+                [
+                  -3,
+                  -2
+                ],
+                [
+                  -4,
+                  -2
+                ]
+              ],
+              [
+                [
+                  8,
+                  -8
+                ],
+                [
+                  8,
+                  -6
+                ],
+                [
+                  7,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "sockets": {
+            "hand": [
+              [
+                [
+                  5,
+                  -6
+                ],
+                [
+                  5,
+                  -3
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  3,
+                  -2
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -6,
+                  -2
+                ],
+                [
+                  -6,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -5,
+                  -2
+                ],
+                [
+                  -5,
+                  0
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -4,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  8,
+                  -7
+                ],
+                [
+                  8,
+                  -4
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 7
+      },
+      "id": "orc",
+      "marginPx": 2,
+      "mounts": {
+        "weapon": {
+          "accepts": "blade",
+          "bodyDirForAim": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            0
+          ],
+          "socket": "hand",
+          "strafeOctantSlack": 1,
+          "zByAim": [
+            6,
+            6,
+            6,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            6,
+            6
+          ]
+        }
+      },
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/orc/orc-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/orc/orc-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/orc/orc-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/orc/orc-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "skeleton",
+      "marginPx": 2,
+      "remains": {
+        "decal": "remains"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/skeleton/skeleton-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/skeleton/skeleton-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/skeleton/skeleton-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/skeleton/skeleton-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slam"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 11
+      },
+      "id": "troll",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/troll/troll-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/troll/troll-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/troll/troll-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/troll/troll-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "bite"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 10
+      },
+      "id": "warg",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/warg/warg-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/warg/warg-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/warg/warg-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/warg/warg-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "flutter"
+            },
+            {
+              "frame": 3,
+              "name": "flutter"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "fire"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": false,
+        "h": 3,
+        "w": 6
+      },
+      "id": "wildfire",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/wildfire/wildfire-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/wildfire/wildfire-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/wildfire/wildfire-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/wildfire/wildfire-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "bite"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "wolf",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/wolf/wolf-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/wolf/wolf-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/wolf/wolf-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/wolf/wolf-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 19
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            12,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            5,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            7,
+            18
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "zombie",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/zombie/zombie-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/zombie/zombie-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/zombie/zombie-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/zombie/zombie-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

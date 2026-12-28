@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "icy-wilderness",
+      "cliffs": {
+        "faceSheet": "terrain/icy-wilderness/icy-wilderness-cliffs.png",
+        "rampSheet": "terrain/icy-wilderness/icy-wilderness-ramps.png",
+        "shadowSheet": "terrain/icy-wilderness/icy-wilderness-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "icy-wilderness",
+      "layers": [
+        {
+          "material": "packed-snow",
+          "ownership": "terrain/icy-wilderness/icy-wilderness-packed-snow-owner.png",
+          "sheet": "terrain/icy-wilderness/icy-wilderness-packed-snow.png",
+          "variants": 4
+        },
+        {
+          "material": "frosted-path",
+          "ownership": "terrain/icy-wilderness/icy-wilderness-frosted-path-owner.png",
+          "sheet": "terrain/icy-wilderness/icy-wilderness-frosted-path.png",
+          "variants": 4
+        },
+        {
+          "material": "glacial-water",
+          "ownership": "terrain/icy-wilderness/icy-wilderness-glacial-water-owner.png",
+          "sheet": "terrain/icy-wilderness/icy-wilderness-glacial-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "packed-snow",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "snow",
+          "walk": true
+        },
+        {
+          "id": "frosted-path",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "path",
+          "walk": true
+        },
+        {
+          "id": "glacial-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "water",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

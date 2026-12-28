@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "dungeon-depths",
+      "cliffs": {
+        "faceSheet": "terrain/dungeon-depths/dungeon-depths-cliffs.png",
+        "rampSheet": "terrain/dungeon-depths/dungeon-depths-ramps.png",
+        "shadowSheet": "terrain/dungeon-depths/dungeon-depths-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "dungeon-depths",
+      "layers": [
+        {
+          "material": "flagstone",
+          "ownership": "terrain/dungeon-depths/dungeon-depths-flagstone-owner.png",
+          "sheet": "terrain/dungeon-depths/dungeon-depths-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "mossy-stone",
+          "ownership": "terrain/dungeon-depths/dungeon-depths-mossy-stone-owner.png",
+          "sheet": "terrain/dungeon-depths/dungeon-depths-mossy-stone.png",
+          "variants": 4
+        },
+        {
+          "material": "chasm-pit",
+          "ownership": "terrain/dungeon-depths/dungeon-depths-chasm-pit-owner.png",
+          "sheet": "terrain/dungeon-depths/dungeon-depths-chasm-pit.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "flagstone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "flagstone",
+          "walk": true
+        },
+        {
+          "id": "mossy-stone",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "mossyStone",
+          "walk": true
+        },
+        {
+          "id": "chasm-pit",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "chasm",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

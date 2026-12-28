@@ -1,0 +1,74 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "frontier-basalt",
+      "cliffs": {
+        "faceSheet": "terrain/frontier-basalt/frontier-basalt-cliffs.png",
+        "rampSheet": "terrain/frontier-basalt/frontier-basalt-ramps.png",
+        "shadowSheet": "terrain/frontier-basalt/frontier-basalt-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "frontier-basalt",
+      "layers": [
+        {
+          "material": "regolith",
+          "ownership": "terrain/frontier-basalt/frontier-basalt-regolith-owner.png",
+          "sheet": "terrain/frontier-basalt/frontier-basalt-regolith.png",
+          "variants": 4
+        },
+        {
+          "material": "slag-ash",
+          "ownership": "terrain/frontier-basalt/frontier-basalt-slag-ash-owner.png",
+          "sheet": "terrain/frontier-basalt/frontier-basalt-slag-ash.png",
+          "variants": 4
+        },
+        {
+          "material": "deck-plate",
+          "ownership": "terrain/frontier-basalt/frontier-basalt-deck-plate-owner.png",
+          "sheet": "terrain/frontier-basalt/frontier-basalt-deck-plate.png",
+          "variants": 4
+        },
+        {
+          "material": "water",
+          "ownership": "terrain/frontier-basalt/frontier-basalt-water-owner.png",
+          "sheet": "terrain/frontier-basalt/frontier-basalt-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "regolith",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "regolith",
+          "walk": true
+        },
+        {
+          "id": "slag-ash",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "slagAsh",
+          "walk": true
+        },
+        {
+          "id": "deck-plate",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "deckPlate",
+          "walk": true
+        },
+        {
+          "id": "water",
+          "materialCode": 4,
+          "order": 3,
+          "ramp": "water",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

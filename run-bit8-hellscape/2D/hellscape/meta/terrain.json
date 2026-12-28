@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "hellscape-wastes",
+      "cliffs": {
+        "faceSheet": "terrain/hellscape-wastes/hellscape-wastes-cliffs.png",
+        "rampSheet": "terrain/hellscape-wastes/hellscape-wastes-ramps.png",
+        "shadowSheet": "terrain/hellscape-wastes/hellscape-wastes-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "hellscape-wastes",
+      "layers": [
+        {
+          "material": "obsidian-rock",
+          "ownership": "terrain/hellscape-wastes/hellscape-wastes-obsidian-rock-owner.png",
+          "sheet": "terrain/hellscape-wastes/hellscape-wastes-obsidian-rock.png",
+          "variants": 4
+        },
+        {
+          "material": "brimstone-ash",
+          "ownership": "terrain/hellscape-wastes/hellscape-wastes-brimstone-ash-owner.png",
+          "sheet": "terrain/hellscape-wastes/hellscape-wastes-brimstone-ash.png",
+          "variants": 4
+        },
+        {
+          "material": "molten-lava",
+          "ownership": "terrain/hellscape-wastes/hellscape-wastes-molten-lava-owner.png",
+          "sheet": "terrain/hellscape-wastes/hellscape-wastes-molten-lava.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "obsidian-rock",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "obsidian",
+          "walk": true
+        },
+        {
+          "id": "brimstone-ash",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "brimstone",
+          "walk": true
+        },
+        {
+          "id": "molten-lava",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "lava",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

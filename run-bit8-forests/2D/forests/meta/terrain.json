@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "ancient-forest",
+      "cliffs": {
+        "faceSheet": "terrain/ancient-forest/ancient-forest-cliffs.png",
+        "rampSheet": "terrain/ancient-forest/ancient-forest-ramps.png",
+        "shadowSheet": "terrain/ancient-forest/ancient-forest-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "ancient-forest",
+      "layers": [
+        {
+          "material": "forest-floor",
+          "ownership": "terrain/ancient-forest/ancient-forest-forest-floor-owner.png",
+          "sheet": "terrain/ancient-forest/ancient-forest-forest-floor.png",
+          "variants": 4
+        },
+        {
+          "material": "leaf-litter",
+          "ownership": "terrain/ancient-forest/ancient-forest-leaf-litter-owner.png",
+          "sheet": "terrain/ancient-forest/ancient-forest-leaf-litter.png",
+          "variants": 4
+        },
+        {
+          "material": "stream-water",
+          "ownership": "terrain/ancient-forest/ancient-forest-stream-water-owner.png",
+          "sheet": "terrain/ancient-forest/ancient-forest-stream-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "forest-floor",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "forestFloor",
+          "walk": true
+        },
+        {
+          "id": "leaf-litter",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "leafLitter",
+          "walk": true
+        },
+        {
+          "id": "stream-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "stream",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

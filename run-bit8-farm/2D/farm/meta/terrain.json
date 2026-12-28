@@ -1,0 +1,74 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "farm-pastoral",
+      "cliffs": {
+        "faceSheet": "terrain/farm-pastoral/farm-pastoral-cliffs.png",
+        "rampSheet": "terrain/farm-pastoral/farm-pastoral-ramps.png",
+        "shadowSheet": "terrain/farm-pastoral/farm-pastoral-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "farm-pastoral",
+      "layers": [
+        {
+          "material": "pasture",
+          "ownership": "terrain/farm-pastoral/farm-pastoral-pasture-owner.png",
+          "sheet": "terrain/farm-pastoral/farm-pastoral-pasture.png",
+          "variants": 4
+        },
+        {
+          "material": "dirt-path",
+          "ownership": "terrain/farm-pastoral/farm-pastoral-dirt-path-owner.png",
+          "sheet": "terrain/farm-pastoral/farm-pastoral-dirt-path.png",
+          "variants": 4
+        },
+        {
+          "material": "tilled-soil",
+          "ownership": "terrain/farm-pastoral/farm-pastoral-tilled-soil-owner.png",
+          "sheet": "terrain/farm-pastoral/farm-pastoral-tilled-soil.png",
+          "variants": 4
+        },
+        {
+          "material": "watered-soil",
+          "ownership": "terrain/farm-pastoral/farm-pastoral-watered-soil-owner.png",
+          "sheet": "terrain/farm-pastoral/farm-pastoral-watered-soil.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "pasture",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "pasture",
+          "walk": true
+        },
+        {
+          "id": "dirt-path",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "dirtPath",
+          "walk": true
+        },
+        {
+          "id": "tilled-soil",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "tilledSoil",
+          "walk": true
+        },
+        {
+          "id": "watered-soil",
+          "materialCode": 4,
+          "order": 3,
+          "ramp": "wateredSoil",
+          "walk": true
+        }
+      ]
+    }
+  ]
+}
