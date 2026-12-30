@@ -1,10 +1,10 @@
 # RUN Bit8 Castles and Strongholds
 
-Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 14 props, 3 terrain materials, 26 structure modules, 5 decals.
+Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 13 props, 3 terrain materials, 26 structure modules, 5 decals.
 
 ## Contents
 
-- **14 props** (`props/`): `torch-wall-iron`, `torch-wall-gold`, `torch-stand-iron`, `torch-stand-gold`, `battering-ram`, `catapult`, `royal-throne`, `war-banner-tall`, `weapon-rack`, `armor-stand`, `castle-table`, `candelabra`, `iron-portcullis-prop`, `stone-gargoyle`. Cells: 16x16, 16x24, 24x24, 32x16, 32x24 px. Views for each sprite: 1. 1px ink outline.
+- **13 props** (`props/`): `torch-wall-iron`, `torch-wall-gold`, `torch-stand-iron`, `torch-stand-gold`, `battering-ram`, `catapult`, `royal-throne`, `war-banner-tall`, `weapon-rack`, `armor-stand`, `castle-table`, `candelabra`, `stone-gargoyle`. Cells: 16x16, 16x24, 24x24, 32x16, 32x24 px. Views for each sprite: 1. 1px ink outline.
 - **3 terrain materials** (`terrain/`): `courtyard-stone`, `keep-flagstone`, `moat-water`. Dual-Grid Wang-16 sheets with `material-id` ownership masks, and sheets for cliff faces, cliff shadows and ramps.
 - **26 structure modules** (`structures/`): tile-exact modules with 6 states each (`site -> frame -> complete -> damaged -> ruined -> rubble`).
 - **5 decals** (`decals/`): `moss`, `blood`, `scorch`, `ash`, `remains`.

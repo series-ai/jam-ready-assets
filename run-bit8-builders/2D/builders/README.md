@@ -5,7 +5,7 @@ Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 8 animated
 ## Contents
 
 - **8 animated character and creature sprites** (`characters/`): `carpenter`, `stonemason`, `architect`, `roofer`, `ironworker`, `timber-hauler`, `sapper`, `siege-engineer`. Cells: 32x32 px. Views for each sprite: 8. 1px ink outline.
-- **8 props** (`props/`): `pulley-crane`, `mortar-mixer`, `wooden-scaffolding`, `lumber-stack`, `brick-pallet`, `wheelbarrow-loaded`, `sawhorse-plank`, `blueprint-table`. Cells: 26x21, 26x25, 27x20, 28x21, 29x22, 29x32, 36x35 px. Views for each sprite: 1. 1px ink outline.
+- **8 props** (`props/`): `pulley-crane`, `mortar-mixer`, `wooden-scaffolding`, `lumber-stack`, `brick-pallet`, `wheelbarrow-loaded`, `sawhorse-plank`, `blueprint-table`. Cells: 26x21, 26x25, 27x20, 28x21, 29x22, 29x32, 32x32 px. Views for each sprite: 1. 1px ink outline.
 
 ## Pack Layout (`run-pixel-pack/1`)
 

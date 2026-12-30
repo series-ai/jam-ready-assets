@@ -5,7 +5,7 @@ Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 2 animated
 ## Contents
 
 - **2 animated character and creature sprites** (`characters/`): `sheriff`, `outlaw`. Cells: 32x32 px. Views for each sprite: 8. 1px ink outline.
-- **10 props** (`props/`): `campfire-kettle`, `oil-lantern-post`, `windmill-tower`, `saguaro-cactus`, `hitching-rail`, `covered-wagon`, `water-trough`, `wanted-board`, `dynamite-crate`, `barrel-saloon`. Cells: 16x16, 16x24, 24x24, 24x32 px. Views for each sprite: 1. 1px ink outline.
+- **10 props** (`props/`): `campfire-kettle`, `oil-lantern-post`, `windmill-tower`, `saguaro-cactus`, `hitching-rail`, `covered-wagon`, `water-trough`, `wanted-board`, `dynamite-crate`, `barrel-saloon`. Cells: 16x16, 16x24, 24x24, 24x32, 32x24 px. Views for each sprite: 1. 1px ink outline.
 - **3 terrain materials** (`terrain/`): `frontier-dust`, `wagon-road`, `canyon-creek`. Dual-Grid Wang-16 sheets with `material-id` ownership masks, and sheets for cliff faces, cliff shadows and ramps.
 - **41 structure modules** (`structures/`): tile-exact modules with 6 states each (`site -> frame -> complete -> damaged -> ruined -> rubble`).
 - **4 decals** (`decals/`): `wagon-ruts`, `horseshoe-prints`, `tumbleweed-dust`, `wood-planks`.

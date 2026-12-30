@@ -4,7 +4,7 @@ Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 12 props, 
 
 ## Contents
 
-- **12 props** (`props/`): `weeping-willow`, `cattail-reeds`, `bog-lantern`, `witch-cauldron`, `lily-pad-cluster`, `sunken-arch`, `rotten-stump`, `hanging-cage`, `glow-shroom`, `bog-skull-post`, `driftwood-log`, `alchemy-bottles`. Cells: 16x16, 16x24, 20x16, 28x32 px. Views for each sprite: 1. 1px ink outline.
+- **12 props** (`props/`): `weeping-willow`, `cattail-reeds`, `bog-lantern`, `witch-cauldron`, `lily-pad-cluster`, `sunken-arch`, `rotten-stump`, `hanging-cage`, `glow-shroom`, `bog-skull-post`, `driftwood-log`, `alchemy-bottles`. Cells: 16x16, 16x24, 20x16, 28x32, 32x24 px. Views for each sprite: 1. 1px ink outline.
 - **3 terrain materials** (`terrain/`): `peat-mud`, `boardwalk-hummock`, `toxic-bog`. Dual-Grid Wang-16 sheets with `material-id` ownership masks, and sheets for cliff faces, cliff shadows and ramps.
 - **30 structure modules** (`structures/`): tile-exact modules with 6 states each (`site -> frame -> complete -> damaged -> ruined -> rubble`).
 - **4 decals** (`decals/`): `slime`, `scorch`, `ash`, `remains`.

@@ -4,7 +4,7 @@ Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 14 props, 
 
 ## Contents
 
-- **14 props** (`props/`): `sloop-ship`, `galleon-bow`, `rowboat`, `ship-mast-sail`, `deck-cannon`, `iron-anchor`, `cargo-crate-stack`, `rum-barrel`, `mooring-bollard`, `rope-coil`, `lighthouse-beacon`, `harbor-crane`, `fish-net-rack`, `buoy-bell`. Cells: 16x16, 16x24, 20x16, 20x20, 20x32, 24x28, 32x28, 40x32 px. Views for each sprite: 1. 1px ink outline.
+- **14 props** (`props/`): `sloop-ship`, `galleon-bow`, `rowboat`, `ship-mast-sail`, `deck-cannon`, `iron-anchor`, `cargo-crate-stack`, `rum-barrel`, `mooring-bollard`, `rope-coil`, `lighthouse-beacon`, `harbor-crane`, `fish-net-rack`, `buoy-bell`. Cells: 16x16, 16x24, 20x16, 20x20, 20x32, 24x28, 32x24, 32x28, 40x32 px. Views for each sprite: 1. 1px ink outline.
 - **3 terrain materials** (`terrain/`): `harbor-cobble`, `dock-planks`, `ocean-water`. Dual-Grid Wang-16 sheets with `material-id` ownership masks, and sheets for cliff faces, cliff shadows and ramps.
 - **31 structure modules** (`structures/`): tile-exact modules with 6 states each (`site -> frame -> complete -> damaged -> ruined -> rubble`).
 - **4 decals** (`decals/`): `algae`, `scorch`, `ash`, `remains`.

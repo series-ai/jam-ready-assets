@@ -4,7 +4,7 @@ Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 12 props, 
 
 ## Contents
 
-- **12 props** (`props/`): `moon-fountain`, `star-lantern`, `crystal-spire`, `elven-arch`, `silver-birch`, `harp-stand`, `sun-dial`, `marble-bench`, `banner-standard`, `flower-trellis`, `bird-bath`, `ward-stone`. Cells: 16x24, 16x32, 24x16, 24x24, 24x32 px. Views for each sprite: 1. 1px ink outline.
+- **12 props** (`props/`): `moon-fountain`, `star-lantern`, `crystal-spire`, `elven-arch`, `silver-birch`, `harp-stand`, `sun-dial`, `marble-bench`, `banner-standard`, `flower-trellis`, `bird-bath`, `ward-stone`. Cells: 16x24, 16x32, 24x16, 24x24, 24x32, 32x24 px. Views for each sprite: 1. 1px ink outline.
 - **3 terrain materials** (`terrain/`): `silver-glade`, `moonstone-path`, `starlight-pool`. Dual-Grid Wang-16 sheets with `material-id` ownership masks, and sheets for cliff faces, cliff shadows and ramps.
 - **33 structure modules** (`structures/`): tile-exact modules with 6 states each (`site -> frame -> complete -> damaged -> ruined -> rubble`).
 - **4 decals** (`decals/`): `fallen-golden-leaves`, `moonstone-inlay`, `petal-scatter`, `mossy-seams`.

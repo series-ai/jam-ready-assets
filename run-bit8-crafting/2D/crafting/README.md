@@ -5,7 +5,7 @@ Modular 8x8 micro-pixel asset pack (style `crisp-ink-1px`). Contents: 2 animated
 ## Contents
 
 - **2 animated character and creature sprites** (`characters/`): `blacksmith`, `alchemist`. Cells: 24x24 px. Views for each sprite: 8. 1px ink outline.
-- **26 props** (`props/`): `forge-anvil`, `smelter-furnace`, `alchemy-table`, `enchanting-altar`, `carpentry-bench`, `weaving-loom`, `cooking-hearth`, `tannery-rack`, `gem-cutter`, `sawmill-table`, `res-wood`, `res-stone`, `res-iron-ore`, `res-gold-ore`, `res-crystal`, `res-ingot`, `res-plank`, `res-cloth`, `res-leather`, `res-herb`, `res-potion-red`, `res-potion-blue`, `res-bread`, `res-meat`, `res-fish`, `res-coin-pile`. Cells: 16x16, 24x16, 24x24 px. Views for each sprite: 1. 1px ink outline.
+- **26 props** (`props/`): `forge-anvil`, `smelter-furnace`, `alchemy-table`, `enchanting-altar`, `carpentry-bench`, `weaving-loom`, `cooking-hearth`, `tannery-rack`, `gem-cutter`, `sawmill-table`, `res-wood`, `res-stone`, `res-iron-ore`, `res-gold-ore`, `res-crystal`, `res-ingot`, `res-plank`, `res-cloth`, `res-leather`, `res-herb`, `res-potion-red`, `res-potion-blue`, `res-bread`, `res-meat`, `res-fish`, `res-coin-pile`. Cells: 16x16, 24x16, 24x24, 32x24 px. Views for each sprite: 1. 1px ink outline.
 
 ## Pack Layout (`run-pixel-pack/1`)
 
