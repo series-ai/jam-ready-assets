@@ -1,0 +1,208 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "rts-accents",
+      "cliffs": {
+        "faceSheet": "terrain/rts-accents/blight-cliffs.png",
+        "rampSheet": "terrain/rts-accents/blight-ramps.png",
+        "shadowSheet": "terrain/rts-accents/blight-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "rts-accents",
+      "layers": [
+        {
+          "material": "rift-creep",
+          "ownership": "terrain/rts-accents/rift-creep-owner.png",
+          "sheet": "terrain/rts-accents/rift-creep.png",
+          "variants": 4
+        },
+        {
+          "material": "blight-ice",
+          "ownership": "terrain/rts-accents/blight-ice-owner.png",
+          "sheet": "terrain/rts-accents/blight-ice.png",
+          "variants": 4
+        },
+        {
+          "material": "cinder-scar",
+          "ownership": "terrain/rts-accents/cinder-scar-owner.png",
+          "sheet": "terrain/rts-accents/cinder-scar.png",
+          "variants": 4
+        },
+        {
+          "material": "blight-silt",
+          "ownership": "terrain/rts-accents/blight-silt-owner.png",
+          "sheet": "terrain/rts-accents/blight-silt.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "rift-creep",
+          "materialCode": 4,
+          "order": 2,
+          "ramp": "creep",
+          "walk": true
+        },
+        {
+          "id": "blight-ice",
+          "materialCode": 5,
+          "order": 2,
+          "ramp": "slate",
+          "walk": true
+        },
+        {
+          "id": "cinder-scar",
+          "materialCode": 6,
+          "order": 2,
+          "ramp": "cinder",
+          "walk": true
+        },
+        {
+          "id": "blight-silt",
+          "materialCode": 7,
+          "order": 2,
+          "ramp": "silt",
+          "walk": true
+        }
+      ],
+      "stacks": [
+        {
+          "id": "forests",
+          "layers": [
+            {
+              "material": "forest-floor",
+              "materialCode": 1,
+              "order": 0,
+              "pack": "run-bit8-forests",
+              "terrainSet": "ancient-forest"
+            },
+            {
+              "material": "leaf-litter",
+              "materialCode": 2,
+              "order": 1,
+              "pack": "run-bit8-forests",
+              "terrainSet": "ancient-forest"
+            },
+            {
+              "material": "rift-creep",
+              "materialCode": 4,
+              "order": 2,
+              "pack": "run-bit8-rts-field",
+              "terrainSet": "rts-accents"
+            },
+            {
+              "material": "stream-water",
+              "materialCode": 3,
+              "order": 3,
+              "pack": "run-bit8-forests",
+              "terrainSet": "ancient-forest"
+            }
+          ]
+        },
+        {
+          "id": "icywilderness",
+          "layers": [
+            {
+              "material": "packed-snow",
+              "materialCode": 1,
+              "order": 0,
+              "pack": "run-bit8-icywilderness",
+              "terrainSet": "icy-wilderness"
+            },
+            {
+              "material": "frosted-path",
+              "materialCode": 2,
+              "order": 1,
+              "pack": "run-bit8-icywilderness",
+              "terrainSet": "icy-wilderness"
+            },
+            {
+              "material": "blight-ice",
+              "materialCode": 5,
+              "order": 2,
+              "pack": "run-bit8-rts-field",
+              "terrainSet": "rts-accents"
+            },
+            {
+              "material": "glacial-water",
+              "materialCode": 3,
+              "order": 3,
+              "pack": "run-bit8-icywilderness",
+              "terrainSet": "icy-wilderness"
+            }
+          ]
+        },
+        {
+          "id": "hellscape",
+          "layers": [
+            {
+              "material": "obsidian-rock",
+              "materialCode": 1,
+              "order": 0,
+              "pack": "run-bit8-hellscape",
+              "terrainSet": "hellscape-wastes"
+            },
+            {
+              "material": "brimstone-ash",
+              "materialCode": 2,
+              "order": 1,
+              "pack": "run-bit8-hellscape",
+              "terrainSet": "hellscape-wastes"
+            },
+            {
+              "material": "cinder-scar",
+              "materialCode": 6,
+              "order": 2,
+              "pack": "run-bit8-rts-field",
+              "terrainSet": "rts-accents"
+            },
+            {
+              "material": "molten-lava",
+              "materialCode": 3,
+              "order": 3,
+              "pack": "run-bit8-hellscape",
+              "terrainSet": "hellscape-wastes"
+            }
+          ]
+        },
+        {
+          "id": "desolatedesert",
+          "layers": [
+            {
+              "material": "dune-sand",
+              "materialCode": 1,
+              "order": 0,
+              "pack": "run-bit8-desolatedesert",
+              "terrainSet": "desolate-desert"
+            },
+            {
+              "material": "sandstone-road",
+              "materialCode": 2,
+              "order": 1,
+              "pack": "run-bit8-desolatedesert",
+              "terrainSet": "desolate-desert"
+            },
+            {
+              "material": "blight-silt",
+              "materialCode": 7,
+              "order": 2,
+              "pack": "run-bit8-rts-field",
+              "terrainSet": "rts-accents"
+            },
+            {
+              "material": "oasis-water",
+              "materialCode": 3,
+              "order": 3,
+              "pack": "run-bit8-desolatedesert",
+              "terrainSet": "desolate-desert"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

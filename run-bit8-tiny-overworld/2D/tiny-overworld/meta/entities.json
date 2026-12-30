@@ -1,0 +1,1079 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 3,
+        "w": 10
+      },
+      "id": "ow-bridge-icon",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-bridge-icon-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-bridge-icon-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-bridge-icon-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-bridge-icon-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            9,
+            9,
+            9,
+            9
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-camp",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-camp-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-camp-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-camp-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-camp-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-castle",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-castle-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-castle-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-castle-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-castle-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-cave",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-cave-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-cave-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-cave-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-cave-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-dungeon-mouth",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-dungeon-mouth-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-dungeon-mouth-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-dungeon-mouth-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-dungeon-mouth-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-mountain-peak",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-mountain-peak-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-mountain-peak-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-mountain-peak-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-mountain-peak-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 3,
+        "w": 10
+      },
+      "id": "ow-port",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-port-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-port-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-port-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-port-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            10,
+            10,
+            10
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 4
+      },
+      "id": "ow-quest-flag",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-quest-flag-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-quest-flag-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-quest-flag-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-quest-flag-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-ruins",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-ruins-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-ruins-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-ruins-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-ruins-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 2,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            20,
+            20
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 8
+      },
+      "id": "ow-shrine",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-shrine-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-shrine-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-shrine-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-shrine-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 6
+      },
+      "id": "ow-tower",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-tower-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-tower-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-tower-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-tower-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "ow-village",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-village-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-village-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ow-village-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ow-village-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 2,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            22,
+            22
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 1,
+        "w": 6
+      },
+      "id": "token-airship",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-airship-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-airship-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/token-airship-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-airship-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 2,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            16
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 10
+      },
+      "id": "token-caravan",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-caravan-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-caravan-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/token-caravan-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-caravan-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 12
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 2,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            16,
+            16
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 6
+      },
+      "id": "token-hero-party",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-hero-party-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-hero-party-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/token-hero-party-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/token-hero-party-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

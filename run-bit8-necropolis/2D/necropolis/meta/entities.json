@@ -1,0 +1,866 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 12
+      },
+      "id": "angel-statue",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/angel-statue-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/angel-statue-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/angel-statue-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/angel-statue-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 4,
+        "w": 10
+      },
+      "id": "bone-pile",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/bone-pile-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/bone-pile-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/bone-pile-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/bone-pile-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "coffin-closed",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/coffin-closed-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/coffin-closed-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/coffin-closed-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/coffin-closed-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "coffin-open",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/coffin-open-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/coffin-open-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/coffin-open-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/coffin-open-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            5,
+            6,
+            5,
+            6
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "crypt-brazier",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/crypt-brazier-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/crypt-brazier-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/crypt-brazier-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/crypt-brazier-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 12
+      },
+      "id": "gargoyle-plinth",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/gargoyle-plinth-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/gargoyle-plinth-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/gargoyle-plinth-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/gargoyle-plinth-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "headstone",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/headstone-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/headstone-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/headstone-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/headstone-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 16
+      },
+      "id": "iron-fence",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/iron-fence-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/iron-fence-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/iron-fence-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/iron-fence-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 10
+      },
+      "id": "ritual-obelisk",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ritual-obelisk-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ritual-obelisk-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ritual-obelisk-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ritual-obelisk-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            7,
+            8,
+            7,
+            6
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 7
+      },
+      "id": "soul-lantern",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/soul-lantern-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/soul-lantern-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/soul-lantern-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/soul-lantern-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 16
+      },
+      "id": "spectral-fountain",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/spectral-fountain-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/spectral-fountain-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/spectral-fountain-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/spectral-fountain-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 12
+      },
+      "id": "withered-tree",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/withered-tree-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/withered-tree-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/withered-tree-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/withered-tree-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "silent-swamp",
+      "cliffs": {
+        "faceSheet": "terrain/silent-swamp/silent-swamp-cliffs.png",
+        "rampSheet": "terrain/silent-swamp/silent-swamp-ramps.png",
+        "shadowSheet": "terrain/silent-swamp/silent-swamp-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "silent-swamp",
+      "layers": [
+        {
+          "material": "peat-mud",
+          "ownership": "terrain/silent-swamp/silent-swamp-peat-mud-owner.png",
+          "sheet": "terrain/silent-swamp/silent-swamp-peat-mud.png",
+          "variants": 4
+        },
+        {
+          "material": "boardwalk-hummock",
+          "ownership": "terrain/silent-swamp/silent-swamp-boardwalk-hummock-owner.png",
+          "sheet": "terrain/silent-swamp/silent-swamp-boardwalk-hummock.png",
+          "variants": 4
+        },
+        {
+          "material": "toxic-bog",
+          "ownership": "terrain/silent-swamp/silent-swamp-toxic-bog-owner.png",
+          "sheet": "terrain/silent-swamp/silent-swamp-toxic-bog.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "peat-mud",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "peatMud",
+          "walk": true
+        },
+        {
+          "id": "boardwalk-hummock",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "boardwalk",
+          "walk": true
+        },
+        {
+          "id": "toxic-bog",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "toxicBog",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

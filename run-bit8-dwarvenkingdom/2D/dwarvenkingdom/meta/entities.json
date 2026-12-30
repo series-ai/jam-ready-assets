@@ -1,0 +1,866 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            8,
+            6,
+            8,
+            7
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 7
+      },
+      "id": "dwarven-lantern",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/dwarven-lantern-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/dwarven-lantern-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/dwarven-lantern-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/dwarven-lantern-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 14
+      },
+      "id": "dwarven-statue",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/dwarven-statue-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/dwarven-statue-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/dwarven-statue-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/dwarven-statue-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            5,
+            5,
+            6,
+            4
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 10
+      },
+      "id": "forge-brazier",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/forge-brazier-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/forge-brazier-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/forge-brazier-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/forge-brazier-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 17
+      },
+      "id": "gold-hoard",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/gold-hoard-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/gold-hoard-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/gold-hoard-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/gold-hoard-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 13
+      },
+      "id": "great-anvil",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/great-anvil-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/great-anvil-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/great-anvil-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/great-anvil-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 11
+      },
+      "id": "mead-keg",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/mead-keg-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/mead-keg-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/mead-keg-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/mead-keg-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 16
+      },
+      "id": "minecart-loaded",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/minecart-loaded-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/minecart-loaded-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/minecart-loaded-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/minecart-loaded-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 17
+      },
+      "id": "ore-hopper",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/ore-hopper-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ore-hopper-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/ore-hopper-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/ore-hopper-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 10
+      },
+      "id": "rune-pillar",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/rune-pillar-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/rune-pillar-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/rune-pillar-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/rune-pillar-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            8,
+            8,
+            8,
+            8
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 16
+      },
+      "id": "runic-altar",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/runic-altar-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/runic-altar-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/runic-altar-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/runic-altar-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 16
+      },
+      "id": "stone-throne",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/stone-throne-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/stone-throne-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/stone-throne-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/stone-throne-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 18
+      },
+      "id": "weapon-rack",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/weapon-rack-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/weapon-rack-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/weapon-rack-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/weapon-rack-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

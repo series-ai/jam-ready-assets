@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "elvenkingdom",
+      "cliffs": {
+        "faceSheet": "terrain/elvenkingdom/elvenkingdom-cliffs.png",
+        "rampSheet": "terrain/elvenkingdom/elvenkingdom-ramps.png",
+        "shadowSheet": "terrain/elvenkingdom/elvenkingdom-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "elvenkingdom",
+      "layers": [
+        {
+          "material": "silver-glade",
+          "ownership": "terrain/elvenkingdom/elvenkingdom-silver-glade-owner.png",
+          "sheet": "terrain/elvenkingdom/elvenkingdom-silver-glade.png",
+          "variants": 4
+        },
+        {
+          "material": "moonstone-path",
+          "ownership": "terrain/elvenkingdom/elvenkingdom-moonstone-path-owner.png",
+          "sheet": "terrain/elvenkingdom/elvenkingdom-moonstone-path.png",
+          "variants": 4
+        },
+        {
+          "material": "starlight-pool",
+          "ownership": "terrain/elvenkingdom/elvenkingdom-starlight-pool-owner.png",
+          "sheet": "terrain/elvenkingdom/elvenkingdom-starlight-pool.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "silver-glade",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "glade",
+          "walk": true
+        },
+        {
+          "id": "moonstone-path",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "path",
+          "walk": true
+        },
+        {
+          "id": "starlight-pool",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "pool",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

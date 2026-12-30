@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "sewers",
+      "cliffs": {
+        "faceSheet": "terrain/sewers/sewers-cliffs.png",
+        "rampSheet": "terrain/sewers/sewers-ramps.png",
+        "shadowSheet": "terrain/sewers/sewers-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "sewers",
+      "layers": [
+        {
+          "material": "sewer-brick",
+          "ownership": "terrain/sewers/sewers-sewer-brick-owner.png",
+          "sheet": "terrain/sewers/sewers-sewer-brick.png",
+          "variants": 4
+        },
+        {
+          "material": "mossy-walkway",
+          "ownership": "terrain/sewers/sewers-mossy-walkway-owner.png",
+          "sheet": "terrain/sewers/sewers-mossy-walkway.png",
+          "variants": 4
+        },
+        {
+          "material": "sewer-sludge",
+          "ownership": "terrain/sewers/sewers-sewer-sludge-owner.png",
+          "sheet": "terrain/sewers/sewers-sewer-sludge.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "sewer-brick",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "paving",
+          "walk": true
+        },
+        {
+          "id": "mossy-walkway",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "walkway",
+          "walk": true
+        },
+        {
+          "id": "sewer-sludge",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "sludge",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "lost-jungle",
+      "cliffs": {
+        "faceSheet": "terrain/lost-jungle/lost-jungle-cliffs.png",
+        "rampSheet": "terrain/lost-jungle/lost-jungle-ramps.png",
+        "shadowSheet": "terrain/lost-jungle/lost-jungle-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "lost-jungle",
+      "layers": [
+        {
+          "material": "jungle-floor",
+          "ownership": "terrain/lost-jungle/lost-jungle-jungle-floor-owner.png",
+          "sheet": "terrain/lost-jungle/lost-jungle-jungle-floor.png",
+          "variants": 4
+        },
+        {
+          "material": "jungle-loam",
+          "ownership": "terrain/lost-jungle/lost-jungle-jungle-loam-owner.png",
+          "sheet": "terrain/lost-jungle/lost-jungle-jungle-loam.png",
+          "variants": 4
+        },
+        {
+          "material": "temple-stone",
+          "ownership": "terrain/lost-jungle/lost-jungle-temple-stone-owner.png",
+          "sheet": "terrain/lost-jungle/lost-jungle-temple-stone.png",
+          "variants": 4
+        },
+        {
+          "material": "jungle-water",
+          "ownership": "terrain/lost-jungle/lost-jungle-jungle-water-owner.png",
+          "sheet": "terrain/lost-jungle/lost-jungle-jungle-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "jungle-floor",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "moss",
+          "walk": true
+        },
+        {
+          "id": "jungle-loam",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "loam",
+          "walk": true
+        },
+        {
+          "id": "temple-stone",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "paving",
+          "walk": true
+        },
+        {
+          "id": "jungle-water",
+          "materialCode": 4,
+          "order": 3,
+          "ramp": "river",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,685 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "rear",
+        "N": "BOUNDARY",
+        "S": "left",
+        "W": "BOUNDARY"
+      },
+      "id": "depot-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-nw"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-rear",
+        "N": "BOUNDARY",
+        "S": "roof-left",
+        "W": "BOUNDARY"
+      },
+      "id": "roof-nw",
+      "max": 1,
+      "needsDown": [
+        "support-nw"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "rear",
+        "N": "BOUNDARY",
+        "S": "hall",
+        "W": "rear"
+      },
+      "id": "depot-back",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-back"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-rear",
+        "N": "BOUNDARY",
+        "S": "roof-hall",
+        "W": "roof-rear"
+      },
+      "id": "roof-back",
+      "needsDown": [
+        "support-back"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "rear",
+        "N": "BOUNDARY",
+        "S": "hall",
+        "W": "rear"
+      },
+      "id": "depot-back-window",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-back"
+      ],
+      "weight": 48
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "right",
+        "W": "rear"
+      },
+      "id": "depot-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-ne"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "roof-right",
+        "W": "roof-rear"
+      },
+      "id": "roof-ne",
+      "max": 1,
+      "needsDown": [
+        "support-ne"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "boards",
+        "N": "left",
+        "S": "left",
+        "W": "BOUNDARY"
+      },
+      "id": "depot-w",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-w"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-boards",
+        "N": "roof-left",
+        "S": "roof-left",
+        "W": "BOUNDARY"
+      },
+      "id": "roof-w",
+      "needsDown": [
+        "support-w"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "boards",
+        "N": "hall",
+        "S": "hall",
+        "W": "boards"
+      },
+      "id": "depot-floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-floor"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-boards",
+        "N": "roof-hall",
+        "S": "roof-hall",
+        "W": "roof-boards"
+      },
+      "id": "roof-floor",
+      "needsDown": [
+        "support-floor"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "right",
+        "S": "right",
+        "W": "boards"
+      },
+      "id": "depot-e",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-e"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "roof-right",
+        "S": "roof-right",
+        "W": "roof-boards"
+      },
+      "id": "roof-e",
+      "needsDown": [
+        "support-e"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "left",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "depot-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-sw"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-west",
+        "N": "roof-left",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "roof-sw",
+      "max": 1,
+      "needsDown": [
+        "support-sw"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "depot-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-west"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-west",
+        "N": "roof-hall",
+        "S": "BOUNDARY",
+        "W": "roof-west"
+      },
+      "id": "roof-west",
+      "needsDown": [
+        "support-west"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "depot-west-window",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-west"
+      ],
+      "weight": 48
+    },
+    {
+      "faces": {
+        "E": "closed",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "depot-door-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-l"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-closed",
+        "N": "roof-hall",
+        "S": "BOUNDARY",
+        "W": "roof-west"
+      },
+      "id": "roof-l",
+      "needsDown": [
+        "support-l"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "open",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "depot-door-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-l"
+      ],
+      "weight": 8
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "closed"
+      },
+      "id": "depot-door-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-r"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-east",
+        "N": "roof-hall",
+        "S": "BOUNDARY",
+        "W": "roof-closed"
+      },
+      "id": "roof-r",
+      "needsDown": [
+        "support-r"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "open"
+      },
+      "id": "depot-door-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-r"
+      ],
+      "weight": 8
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "depot-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-east"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "roof-east",
+        "N": "roof-hall",
+        "S": "BOUNDARY",
+        "W": "roof-east"
+      },
+      "id": "roof-east",
+      "needsDown": [
+        "support-east"
+      ],
+      "offersUp": [],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "hall",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "depot-east-window",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-east"
+      ],
+      "weight": 48
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "right",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "depot-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-se"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "roof-right",
+        "S": "BOUNDARY",
+        "W": "roof-east"
+      },
+      "id": "roof-se",
+      "max": 1,
+      "needsDown": [
+        "support-se"
+      ],
+      "offersUp": [],
+      "weight": 32
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "gravel-ballast"
+      ],
+      "perTile": 0.014,
+      "prop": "coal-pile",
+      "spacingTiles": 4,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "station-platform"
+      ],
+      "perTile": 0.012,
+      "prop": "luggage-cart",
+      "spacingTiles": 4,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "gravel-ballast"
+      ],
+      "perTile": 0.005,
+      "prop": "water-tower",
+      "spacingTiles": 8,
+      "tier": "anchor"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "boards": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3b11a35a74e28420"
+    },
+    "closed": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "71aa947fad8c093f"
+    },
+    "east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "99d2192ba9ea93e5"
+    },
+    "hall": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "left": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "open": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "5f8f55f1ff93bdb1"
+    },
+    "rear": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "99d2192ba9ea93e5"
+    },
+    "right": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-boards": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "52c824c566fa2d1d"
+    },
+    "roof-closed": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "b48864da58076870"
+    },
+    "roof-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "d8caf67e8ecf6bc4"
+    },
+    "roof-hall": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-left": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-rear": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e667e4fd3f7c31ab"
+    },
+    "roof-right": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "d8caf67e8ecf6bc4"
+    },
+    "support-back": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "89cecbed5de50169"
+    },
+    "support-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "857bee97a2bbaf97"
+    },
+    "support-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "89cecbed5de50169"
+    },
+    "support-floor": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "support-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "89cecbed5de50169"
+    },
+    "support-ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "66ce94d4322f134a"
+    },
+    "support-nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "8353509e5c24e5c2"
+    },
+    "support-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "89cecbed5de50169"
+    },
+    "support-se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "66ce94d4322f134a"
+    },
+    "support-sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "8353509e5c24e5c2"
+    },
+    "support-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2e82253193fff989"
+    },
+    "support-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "89cecbed5de50169"
+    },
+    "west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "99d2192ba9ea93e5"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "depot-canonical-10x4",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

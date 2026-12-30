@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "persian-palace",
+      "cliffs": {
+        "faceSheet": "terrain/persian-palace/persian-palace-cliffs.png",
+        "rampSheet": "terrain/persian-palace/persian-palace-ramps.png",
+        "shadowSheet": "terrain/persian-palace/persian-palace-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "persian-palace",
+      "layers": [
+        {
+          "material": "palace-courtyard",
+          "ownership": "terrain/persian-palace/persian-palace-palace-courtyard-owner.png",
+          "sheet": "terrain/persian-palace/persian-palace-palace-courtyard.png",
+          "variants": 4
+        },
+        {
+          "material": "mosaic-tile",
+          "ownership": "terrain/persian-palace/persian-palace-mosaic-tile-owner.png",
+          "sheet": "terrain/persian-palace/persian-palace-mosaic-tile.png",
+          "variants": 4
+        },
+        {
+          "material": "reflecting-pool",
+          "ownership": "terrain/persian-palace/persian-palace-reflecting-pool-owner.png",
+          "sheet": "terrain/persian-palace/persian-palace-reflecting-pool.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "palace-courtyard",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "courtyard",
+          "walk": true
+        },
+        {
+          "id": "mosaic-tile",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "mosaic",
+          "walk": true
+        },
+        {
+          "id": "reflecting-pool",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "azure",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

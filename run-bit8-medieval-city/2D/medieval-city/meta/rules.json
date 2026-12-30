@@ -1,0 +1,1112 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "shop-row-n",
+        "N": "BOUNDARY",
+        "S": "shop-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "shop-corner-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-nw"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "timber-row-n",
+        "N": "BOUNDARY",
+        "S": "timber-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "timber-corner-nw",
+      "max": 1,
+      "needsDown": [
+        "shop-up-nw"
+      ],
+      "offersUp": [
+        "timber-up-nw"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "shop-row-n",
+        "N": "BOUNDARY",
+        "S": "shop-col-c",
+        "W": "shop-row-n"
+      },
+      "id": "shop-wall-n",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-n"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "timber-row-n",
+        "N": "BOUNDARY",
+        "S": "timber-col-c",
+        "W": "timber-row-n"
+      },
+      "id": "timber-wall-n",
+      "needsDown": [
+        "shop-up-n"
+      ],
+      "offersUp": [
+        "timber-up-n"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "shop-col-e",
+        "W": "shop-row-n"
+      },
+      "id": "shop-corner-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-ne"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "timber-col-e",
+        "W": "timber-row-n"
+      },
+      "id": "timber-corner-ne",
+      "max": 1,
+      "needsDown": [
+        "shop-up-ne"
+      ],
+      "offersUp": [
+        "timber-up-ne"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "shop-row-c",
+        "N": "shop-col-w",
+        "S": "shop-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "shop-wall-w",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-w"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "timber-row-c",
+        "N": "timber-col-w",
+        "S": "timber-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "timber-wall-w",
+      "needsDown": [
+        "shop-up-w"
+      ],
+      "offersUp": [
+        "timber-up-w"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "shop-row-c",
+        "N": "shop-col-c",
+        "S": "shop-col-c",
+        "W": "shop-row-c"
+      },
+      "id": "shop-floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-c"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "timber-row-c",
+        "N": "timber-col-c",
+        "S": "timber-col-c",
+        "W": "timber-row-c"
+      },
+      "id": "timber-floor",
+      "needsDown": [
+        "shop-up-c"
+      ],
+      "offersUp": [
+        "timber-up-c"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "shop-col-e",
+        "S": "shop-col-e",
+        "W": "shop-row-c"
+      },
+      "id": "shop-wall-e",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-e"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "timber-col-e",
+        "S": "timber-col-e",
+        "W": "timber-row-c"
+      },
+      "id": "timber-wall-e",
+      "needsDown": [
+        "shop-up-e"
+      ],
+      "offersUp": [
+        "timber-up-e"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "shop-row-s",
+        "N": "shop-col-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "shop-corner-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-sw"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "timber-row-s",
+        "N": "timber-col-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "timber-corner-sw",
+      "max": 1,
+      "needsDown": [
+        "shop-up-sw"
+      ],
+      "offersUp": [
+        "timber-up-sw"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "shop-row-s",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-row-s"
+      },
+      "id": "shop-wall-s",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 240
+    },
+    {
+      "faces": {
+        "E": "timber-row-s",
+        "N": "timber-col-c",
+        "S": "BOUNDARY",
+        "W": "timber-row-s"
+      },
+      "id": "timber-wall-s",
+      "needsDown": [
+        "shop-up-s"
+      ],
+      "offersUp": [
+        "timber-up-s"
+      ],
+      "weight": 240
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "shop-col-e",
+        "S": "BOUNDARY",
+        "W": "shop-row-s"
+      },
+      "id": "shop-corner-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-se"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "timber-col-e",
+        "S": "BOUNDARY",
+        "W": "timber-row-s"
+      },
+      "id": "timber-corner-se",
+      "max": 1,
+      "needsDown": [
+        "shop-up-se"
+      ],
+      "offersUp": [
+        "timber-up-se"
+      ],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "timber-row-s",
+        "N": "timber-col-c",
+        "S": "BOUNDARY",
+        "W": "timber-row-s"
+      },
+      "id": "timber-window-s",
+      "needsDown": [
+        "shop-up-s"
+      ],
+      "offersUp": [
+        "timber-up-s"
+      ],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "shop-row-c",
+        "N": "shop-col-c",
+        "S": "shop-col-c",
+        "W": "shop-row-c"
+      },
+      "id": "shop-stair",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-c"
+      ],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "shop-door-mid",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-row-s"
+      },
+      "id": "shop-door-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 60000
+    },
+    {
+      "faces": {
+        "E": "shop-door-open-mid",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-row-s"
+      },
+      "id": "shop-door-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 0.0001
+    },
+    {
+      "faces": {
+        "E": "shop-arcade-mid",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-row-s"
+      },
+      "id": "shop-arcade-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 1200
+    },
+    {
+      "faces": {
+        "E": "shop-row-s",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-door-mid"
+      },
+      "id": "shop-door-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 60000
+    },
+    {
+      "faces": {
+        "E": "shop-row-s",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-door-open-mid"
+      },
+      "id": "shop-door-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 0.0001
+    },
+    {
+      "faces": {
+        "E": "shop-row-s",
+        "N": "shop-col-c",
+        "S": "BOUNDARY",
+        "W": "shop-arcade-mid"
+      },
+      "id": "shop-arcade-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "shop-up-s"
+      ],
+      "weight": 1200
+    },
+    {
+      "faces": {
+        "E": "slate-row-n",
+        "N": "BOUNDARY",
+        "S": "slate-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "slate-roof-nw",
+      "needsDown": [
+        "shop-up-nw",
+        "timber-up-nw"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-n",
+        "N": "BOUNDARY",
+        "S": "slate-col-c",
+        "W": "slate-row-n"
+      },
+      "id": "slate-roof-n",
+      "needsDown": [
+        "shop-up-n",
+        "timber-up-n"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "slate-col-e",
+        "W": "slate-row-n"
+      },
+      "id": "slate-roof-ne",
+      "needsDown": [
+        "shop-up-ne",
+        "timber-up-ne"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-c",
+        "N": "slate-col-w",
+        "S": "slate-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "slate-roof-w",
+      "needsDown": [
+        "shop-up-w",
+        "timber-up-w"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-c",
+        "N": "slate-col-c",
+        "S": "slate-col-c",
+        "W": "slate-row-c"
+      },
+      "id": "slate-roof-c",
+      "needsDown": [
+        "shop-up-c",
+        "timber-up-c"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "slate-col-e",
+        "S": "slate-col-e",
+        "W": "slate-row-c"
+      },
+      "id": "slate-roof-e",
+      "needsDown": [
+        "shop-up-e",
+        "timber-up-e"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-s",
+        "N": "slate-col-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "slate-roof-sw",
+      "needsDown": [
+        "shop-up-sw",
+        "timber-up-sw"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-s",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "slate-row-s"
+      },
+      "id": "slate-roof-s",
+      "needsDown": [
+        "shop-up-s",
+        "timber-up-s"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "slate-col-e",
+        "S": "BOUNDARY",
+        "W": "slate-row-s"
+      },
+      "id": "slate-roof-se",
+      "needsDown": [
+        "shop-up-se",
+        "timber-up-se"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-n",
+        "N": "BOUNDARY",
+        "S": "slate-col-c",
+        "W": "slate-row-n"
+      },
+      "id": "slate-roof-chimney",
+      "max": 1,
+      "needsDown": [
+        "shop-up-n",
+        "timber-up-n"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-gable",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "slate-row-s"
+      },
+      "id": "slate-roof-dormer-l",
+      "max": 1,
+      "needsDown": [
+        "shop-up-s",
+        "timber-up-s"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "slate-row-s",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "slate-gable"
+      },
+      "id": "slate-roof-dormer-r",
+      "max": 1,
+      "needsDown": [
+        "shop-up-s",
+        "timber-up-s"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-n",
+        "N": "BOUNDARY",
+        "S": "terracotta-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "terracotta-roof-nw",
+      "needsDown": [
+        "shop-up-nw",
+        "timber-up-nw"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-n",
+        "N": "BOUNDARY",
+        "S": "terracotta-col-c",
+        "W": "terracotta-row-n"
+      },
+      "id": "terracotta-roof-n",
+      "needsDown": [
+        "shop-up-n",
+        "timber-up-n"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "terracotta-col-e",
+        "W": "terracotta-row-n"
+      },
+      "id": "terracotta-roof-ne",
+      "needsDown": [
+        "shop-up-ne",
+        "timber-up-ne"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-c",
+        "N": "terracotta-col-w",
+        "S": "terracotta-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "terracotta-roof-w",
+      "needsDown": [
+        "shop-up-w",
+        "timber-up-w"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-c",
+        "N": "terracotta-col-c",
+        "S": "terracotta-col-c",
+        "W": "terracotta-row-c"
+      },
+      "id": "terracotta-roof-c",
+      "needsDown": [
+        "shop-up-c",
+        "timber-up-c"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "terracotta-col-e",
+        "S": "terracotta-col-e",
+        "W": "terracotta-row-c"
+      },
+      "id": "terracotta-roof-e",
+      "needsDown": [
+        "shop-up-e",
+        "timber-up-e"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-s",
+        "N": "terracotta-col-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "terracotta-roof-sw",
+      "needsDown": [
+        "shop-up-sw",
+        "timber-up-sw"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-s",
+        "N": "terracotta-col-c",
+        "S": "BOUNDARY",
+        "W": "terracotta-row-s"
+      },
+      "id": "terracotta-roof-s",
+      "needsDown": [
+        "shop-up-s",
+        "timber-up-s"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "terracotta-col-e",
+        "S": "BOUNDARY",
+        "W": "terracotta-row-s"
+      },
+      "id": "terracotta-roof-se",
+      "needsDown": [
+        "shop-up-se",
+        "timber-up-se"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-n",
+        "N": "BOUNDARY",
+        "S": "terracotta-col-c",
+        "W": "terracotta-row-n"
+      },
+      "id": "terracotta-roof-chimney",
+      "max": 1,
+      "needsDown": [
+        "shop-up-n",
+        "timber-up-n"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-gable",
+        "N": "terracotta-col-c",
+        "S": "BOUNDARY",
+        "W": "terracotta-row-s"
+      },
+      "id": "terracotta-roof-dormer-l",
+      "max": 1,
+      "needsDown": [
+        "shop-up-s",
+        "timber-up-s"
+      ],
+      "offersUp": [],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "terracotta-row-s",
+        "N": "terracotta-col-c",
+        "S": "BOUNDARY",
+        "W": "terracotta-gable"
+      },
+      "id": "terracotta-roof-dormer-r",
+      "max": 1,
+      "needsDown": [
+        "shop-up-s",
+        "timber-up-s"
+      ],
+      "offersUp": [],
+      "weight": 220
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "city-cobble"
+      ],
+      "perTile": 0.012,
+      "prop": "street-lantern",
+      "spacingTiles": 6,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.75,
+      "on": [
+        "plaza-marble"
+      ],
+      "perTile": 0.015,
+      "prop": "flower-planter",
+      "spacingTiles": 5,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "city-cobble"
+      ],
+      "perTile": 0.008,
+      "prop": "barrel-cluster",
+      "spacingTiles": 7,
+      "tier": "anchor"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "shop-arcade-mid": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e377b7216b0f2cb3"
+    },
+    "shop-col-c": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "shop-col-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "shop-col-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "shop-door-mid": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "006b77917336bb53"
+    },
+    "shop-door-open-mid": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "1bc613addb1c6aaf"
+    },
+    "shop-row-c": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "2b3f94fdbe2c1705"
+    },
+    "shop-row-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8e867063c5c70a91"
+    },
+    "shop-row-s": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8e867063c5c70a91"
+    },
+    "shop-up-c": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "shop-up-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "50eb7adca5fa6720"
+    },
+    "shop-up-n": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "shop-up-ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "shop-up-nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "shop-up-s": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "shop-up-se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "shop-up-sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "shop-up-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "ac58319ac332c1b0"
+    },
+    "slate-col-c": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "slate-col-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "slate-col-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "slate-gable": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cec4b18223c4f352"
+    },
+    "slate-row-c": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "9c44d15954e54679"
+    },
+    "slate-row-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "c75c553ad70bf126"
+    },
+    "slate-row-s": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "6a7dae56b1226b1a"
+    },
+    "terracotta-col-c": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "terracotta-col-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "terracotta-col-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "terracotta-gable": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cec4b18223c4f352"
+    },
+    "terracotta-row-c": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "9ea153710be36729"
+    },
+    "terracotta-row-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "2686cc200671054c"
+    },
+    "terracotta-row-s": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "36c5f6947e172c9e"
+    },
+    "timber-col-c": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-col-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-col-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-row-c": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "83ae50e5706432f5"
+    },
+    "timber-row-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "9da11c0a38fc24e0"
+    },
+    "timber-row-s": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "9da11c0a38fc24e0"
+    },
+    "timber-up-c": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "timber-up-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "50eb7adca5fa6720"
+    },
+    "timber-up-n": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "timber-up-ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "timber-up-nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "timber-up-s": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "timber-up-se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "timber-up-sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b445aecd03701b29"
+    },
+    "timber-up-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "ac58319ac332c1b0"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "city-guildhall-canonical-10x5",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

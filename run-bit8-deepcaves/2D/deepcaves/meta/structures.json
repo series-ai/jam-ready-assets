@@ -1,0 +1,2332 @@
+{
+  "decals": [
+    {
+      "ageTicks": [
+        240,
+        600
+      ],
+      "blend": "replace",
+      "id": "spore",
+      "on": [
+        "cavern-stone",
+        "fungal-moss"
+      ],
+      "ramp": "sporeDecal"
+    },
+    {
+      "ageTicks": [
+        300,
+        900
+      ],
+      "blend": "replace",
+      "id": "seep",
+      "on": [
+        "cavern-stone",
+        "fungal-moss"
+      ],
+      "ramp": "seepDecal"
+    },
+    {
+      "ageTicks": [
+        120,
+        360
+      ],
+      "blend": "shift-ramp",
+      "id": "scorch",
+      "on": [
+        "cavern-stone",
+        "fungal-moss"
+      ],
+      "ramp": "sootDecal"
+    },
+    {
+      "ageTicks": [
+        180
+      ],
+      "blend": "replace",
+      "id": "soot",
+      "on": [
+        "cavern-stone",
+        "fungal-moss"
+      ],
+      "ramp": "sootDecal"
+    },
+    {
+      "ageTicks": [
+        300,
+        600
+      ],
+      "blend": "replace",
+      "id": "remains",
+      "on": [
+        "cavern-stone",
+        "fungal-moss"
+      ],
+      "ramp": "remainsDecal"
+    }
+  ],
+  "modules": [
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "empty",
+      "kind": "empty",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-empty",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "cavern-floor",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-cavern-floor",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-n",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-n",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-s",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-s",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-e",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-w",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "corner-nw",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-corner-nw",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "corner-ne",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-corner-ne",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "corner-sw",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-corner-sw",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "corner-se",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-corner-se",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-crystal",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-crystal",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "mine-door-closed-l",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-mine-door-closed-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "mine-door-closed-r",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-mine-door-closed-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "mine-arch-n-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-mine-arch-n-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "mine-arch-n-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-mine-arch-n-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "mine-arch-s-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-mine-arch-s-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "mine-arch-s-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-mine-arch-s-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "shaft-down",
+      "kind": "stair",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-shaft-down",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "floor-moss",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-floor-moss",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "support-pillar",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-support-pillar",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-alcove",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-alcove",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-torch",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-torch",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "wall-timber",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "deep-caves-chamber",
+      "sheet": "deep-caves-chamber-wall-timber",
+      "sortYPx": 7,
+      "steps": 2
+    }
+  ],
+  "schema": "run-pixel-pack/1",
+  "sheets": [
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-empty",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-empty-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-empty-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-empty-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-cavern-floor",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-cavern-floor-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-cavern-floor-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-cavern-floor-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-n",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-n-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-n-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-n-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-s",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-s-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-s-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-s-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-e-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-w-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-corner-nw",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-nw-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-nw-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-nw-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-corner-ne",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-ne-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-ne-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-ne-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-corner-sw",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-sw-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-sw-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-sw-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-corner-se",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-se-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-se-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-corner-se-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-crystal",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-crystal-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-crystal-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-crystal-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-mine-door-closed-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-door-closed-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-door-closed-l-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-door-closed-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-mine-door-closed-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-door-closed-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-door-closed-r-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-door-closed-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-mine-arch-n-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-n-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-n-l-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-n-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-mine-arch-n-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-n-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-n-r-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-n-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-mine-arch-s-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-s-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-s-l-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-s-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-mine-arch-s-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-s-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-s-r-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-mine-arch-s-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-shaft-down",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-shaft-down-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-shaft-down-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-shaft-down-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-floor-moss",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-floor-moss-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-floor-moss-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-floor-moss-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-support-pillar",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-support-pillar-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-support-pillar-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-support-pillar-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-alcove",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-alcove-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-alcove-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-alcove-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-torch",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-torch-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-torch-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-torch-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "deep-caves-chamber-wall-timber",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-timber-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-timber-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/deep-caves-chamber/deep-caves-chamber-wall-timber-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    }
+  ]
+}

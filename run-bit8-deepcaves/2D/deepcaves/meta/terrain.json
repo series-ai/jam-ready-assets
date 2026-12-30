@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "deep-caves",
+      "cliffs": {
+        "faceSheet": "terrain/deep-caves/deep-caves-cliffs.png",
+        "rampSheet": "terrain/deep-caves/deep-caves-ramps.png",
+        "shadowSheet": "terrain/deep-caves/deep-caves-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "deep-caves",
+      "layers": [
+        {
+          "material": "cavern-stone",
+          "ownership": "terrain/deep-caves/deep-caves-cavern-stone-owner.png",
+          "sheet": "terrain/deep-caves/deep-caves-cavern-stone.png",
+          "variants": 4
+        },
+        {
+          "material": "fungal-moss",
+          "ownership": "terrain/deep-caves/deep-caves-fungal-moss-owner.png",
+          "sheet": "terrain/deep-caves/deep-caves-fungal-moss.png",
+          "variants": 4
+        },
+        {
+          "material": "subterranean-abyss",
+          "ownership": "terrain/deep-caves/deep-caves-subterranean-abyss-owner.png",
+          "sheet": "terrain/deep-caves/deep-caves-subterranean-abyss.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "cavern-stone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "cavernStone",
+          "walk": true
+        },
+        {
+          "id": "fungal-moss",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "fungalMoss",
+          "walk": true
+        },
+        {
+          "id": "subterranean-abyss",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "abyss",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

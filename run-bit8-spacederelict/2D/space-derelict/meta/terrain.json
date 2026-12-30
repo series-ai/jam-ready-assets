@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "derelict-deck",
+      "cliffs": {
+        "faceSheet": "terrain/derelict-deck/derelict-deck-cliffs.png",
+        "rampSheet": "terrain/derelict-deck/derelict-deck-ramps.png",
+        "shadowSheet": "terrain/derelict-deck/derelict-deck-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "derelict-deck",
+      "layers": [
+        {
+          "material": "deck-grate",
+          "ownership": "terrain/derelict-deck/derelict-deck-deck-grate-owner.png",
+          "sheet": "terrain/derelict-deck/derelict-deck-deck-grate.png",
+          "variants": 4
+        },
+        {
+          "material": "corridor-tile",
+          "ownership": "terrain/derelict-deck/derelict-deck-corridor-tile-owner.png",
+          "sheet": "terrain/derelict-deck/derelict-deck-corridor-tile.png",
+          "variants": 4
+        },
+        {
+          "material": "hull-breach-void",
+          "ownership": "terrain/derelict-deck/derelict-deck-hull-breach-void-owner.png",
+          "sheet": "terrain/derelict-deck/derelict-deck-hull-breach-void.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "deck-grate",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "deckPlate",
+          "walk": true
+        },
+        {
+          "id": "corridor-tile",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "bunkerFloor",
+          "walk": true
+        },
+        {
+          "id": "hull-breach-void",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "slagAsh",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

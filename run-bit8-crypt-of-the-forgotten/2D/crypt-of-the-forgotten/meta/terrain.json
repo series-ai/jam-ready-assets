@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "crypt-of-the-forgotten",
+      "cliffs": {
+        "faceSheet": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-cliffs.png",
+        "rampSheet": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-ramps.png",
+        "shadowSheet": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "crypt-of-the-forgotten",
+      "layers": [
+        {
+          "material": "catacomb-slate",
+          "ownership": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-catacomb-slate-owner.png",
+          "sheet": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-catacomb-slate.png",
+          "variants": 4
+        },
+        {
+          "material": "ossuary-tile",
+          "ownership": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-ossuary-tile-owner.png",
+          "sheet": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-ossuary-tile.png",
+          "variants": 4
+        },
+        {
+          "material": "sunken-crypt-pool",
+          "ownership": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-sunken-crypt-pool-owner.png",
+          "sheet": "terrain/crypt-of-the-forgotten/crypt-of-the-forgotten-sunken-crypt-pool.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "catacomb-slate",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "slate",
+          "walk": true
+        },
+        {
+          "id": "ossuary-tile",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "tile",
+          "walk": true
+        },
+        {
+          "id": "sunken-crypt-pool",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "pool",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "harbor-docks",
+      "cliffs": {
+        "faceSheet": "terrain/harbor-docks/harbor-docks-cliffs.png",
+        "rampSheet": "terrain/harbor-docks/harbor-docks-ramps.png",
+        "shadowSheet": "terrain/harbor-docks/harbor-docks-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "harbor-docks",
+      "layers": [
+        {
+          "material": "harbor-cobble",
+          "ownership": "terrain/harbor-docks/harbor-docks-harbor-cobble-owner.png",
+          "sheet": "terrain/harbor-docks/harbor-docks-harbor-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "dock-planks",
+          "ownership": "terrain/harbor-docks/harbor-docks-dock-planks-owner.png",
+          "sheet": "terrain/harbor-docks/harbor-docks-dock-planks.png",
+          "variants": 4
+        },
+        {
+          "material": "ocean-water",
+          "ownership": "terrain/harbor-docks/harbor-docks-ocean-water-owner.png",
+          "sheet": "terrain/harbor-docks/harbor-docks-ocean-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "harbor-cobble",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "harborCobble",
+          "walk": true
+        },
+        {
+          "id": "dock-planks",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "dockPlanks",
+          "walk": true
+        },
+        {
+          "id": "ocean-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "oceanWater",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

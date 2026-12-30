@@ -1,0 +1,2782 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 24,
+        "y": 8
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 16,
+        "w": 48
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "frame-empty",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "hp",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "mp",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "xp",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "boss",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "boss-empty",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 12,
+        "w": 44
+      },
+      "id": "bars",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/bars/bars-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/bars/bars-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/bars/bars-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/bars/bars-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 8
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 16,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "normal",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "hover",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "pressed",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "disabled",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 12,
+        "w": 28
+      },
+      "id": "buttons",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/buttons/buttons-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/buttons/buttons-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/buttons/buttons-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/buttons/buttons-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 8
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "pointer",
+          "sockets": {
+            "hotspot": [
+              [
+                [
+                  -6,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "attack",
+          "sockets": {
+            "hotspot": [
+              [
+                [
+                  4,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "target",
+          "sockets": {
+            "hotspot": [
+              [
+                [
+                  -1,
+                  -1
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "interact",
+          "sockets": {
+            "hotspot": [
+              [
+                [
+                  -2,
+                  -6
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "talk",
+          "sockets": {
+            "hotspot": [
+              [
+                [
+                  -4,
+                  5
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "locked",
+          "sockets": {
+            "hotspot": [
+              [
+                [
+                  -1,
+                  1
+                ]
+              ]
+            ]
+          },
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 12,
+        "w": 12
+      },
+      "id": "cursors",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/cursors/cursors-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/cursors/cursors-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/cursors/cursors-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/cursors/cursors-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 16
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dawn",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "noon",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dusk",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "midnight",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 28,
+        "w": 28
+      },
+      "id": "day-night-dial",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/day-night-dial/day-night-dial-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/day-night-dial/day-night-dial-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/day-night-dial/day-night-dial-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/day-night-dial/day-night-dial-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "exclamation",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "question",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "heart",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "broken-heart",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "sweat-drop",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "anger-vein",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "sleep",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "music-note",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 8,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "skull",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 9,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "sparkle",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "coins",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 11,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "speech-dots",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "emotes",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/emotes/emotes-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/emotes/emotes-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/emotes/emotes-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/emotes/emotes-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "red-potion",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "blue-potion",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "green-potion",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "gold-coin",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "coin-bag",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ruby-gem",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "emerald-gem",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "bread",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 8,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "meat",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 9,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "apple",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "fish",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 11,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "cheese",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 12,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "scroll",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 13,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "spellbook",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "chest",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 15,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "map",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "icons-consumables-loot",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-consumables-loot/icons-consumables-loot-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-consumables-loot/icons-consumables-loot-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/icons-consumables-loot/icons-consumables-loot-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-consumables-loot/icons-consumables-loot-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "heart",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "mana-drop",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "star",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "skull",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "fire",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ice",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "lightning",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "poison",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 8,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "shield-buff",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 9,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "speed-boot",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "crown",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 11,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "compass",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 12,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "anvil",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 13,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "pickaxe",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wood-log",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 15,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "stone-ore",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "icons-skills-status",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-skills-status/icons-skills-status-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-skills-status/icons-skills-status-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/icons-skills-status/icons-skills-status-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-skills-status/icons-skills-status-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "sword",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "axe",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "bow",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "staff",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dagger",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "spear",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "shield",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "helm",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 8,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "armor",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 9,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "boots",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ring",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 11,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "amulet",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 12,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "key",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 13,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "torch",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "lantern",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 15,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "bomb",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "icons-weapons-gear",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-weapons-gear/icons-weapons-gear-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-weapons-gear/icons-weapons-gear-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/icons-weapons-gear/icons-weapons-gear-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/icons-weapons-gear/icons-weapons-gear-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 32,
+        "y": 32
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 64,
+        "w": 64
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "grid",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "grid-active",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 60,
+        "w": 60
+      },
+      "id": "inventory-grid",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/inventory-grid/inventory-grid-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/inventory-grid/inventory-grid-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/inventory-grid/inventory-grid-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/inventory-grid/inventory-grid-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "normal",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "active",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "inventory-slot",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/inventory-slot/inventory-slot-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/inventory-slot/inventory-slot-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/inventory-slot/inventory-slot-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/inventory-slot/inventory-slot-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 8
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 16,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ribbon-tag",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "sign-plate",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "corner-badge",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "quest-banner",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 12,
+        "w": 28
+      },
+      "id": "labels-tags",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/labels-tags/labels-tags-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/labels-tags/labels-tags-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/labels-tags/labels-tags-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/labels-tags/labels-tags-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 8
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wax-seal",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "tooltip-pointer",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 12,
+        "w": 12
+      },
+      "id": "panel-overlays",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/panel-overlays/panel-overlays-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/panel-overlays/panel-overlays-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/panel-overlays/panel-overlays-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/panel-overlays/panel-overlays-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 16
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dialog-frame",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "slot-panel",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "scroll-banner",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "tooltip",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 28,
+        "w": 28
+      },
+      "id": "panels",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/panels/panels-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/panels/panels-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/panels/panels-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/panels/panels-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 8
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "A",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "B",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "C",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "D",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "E",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "F",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "G",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "H",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 8,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "I",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 9,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "J",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "K",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 11,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "L",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 12,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "M",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 13,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "N",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "O",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 15,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "P",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 16,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "Q",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "R",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 18,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "S",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 19,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "T",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 20,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "U",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 21,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "V",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 22,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "W",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 23,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "X",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 24,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "Y",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 25,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "Z",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 26,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "0",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 27,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "1",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 28,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "2",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 29,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "3",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 30,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "4",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 31,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "5",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 32,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "6",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 33,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "7",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 34,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "8",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 35,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "9",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 36,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "/",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 37,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "+",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 38,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "-",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 39,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "%",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 40,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": ":",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 41,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": ".",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 42,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": ",",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 43,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "!",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 44,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "?",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 12,
+        "w": 12
+      },
+      "id": "pixel-font",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/pixel-font/pixel-font-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/pixel-font/pixel-font-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/pixel-font/pixel-font-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/pixel-font/pixel-font-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 2,
+          "loop": "loop",
+          "name": "bracket-pulse",
+          "ticks": [
+            18,
+            18
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "reticle",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "tile-highlight",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "selectors",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/selectors/selectors-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/selectors/selectors-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/selectors/selectors-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/selectors/selectors-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

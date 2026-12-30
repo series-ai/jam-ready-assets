@@ -1,0 +1,22 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [],
+  "emptyModuleId": "empty",
+  "modules": [],
+  "scatter": [],
+  "sockets": {},
+  "solver": {
+    "fallbackTemplateId": "",
+    "maxRetries": 0
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

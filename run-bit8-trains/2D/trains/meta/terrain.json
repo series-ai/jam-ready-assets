@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "trains",
+      "cliffs": {
+        "faceSheet": "terrain/trains/trains-cliffs.png",
+        "rampSheet": "terrain/trains/trains-ramps.png",
+        "shadowSheet": "terrain/trains/trains-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "trains",
+      "layers": [
+        {
+          "material": "gravel-ballast",
+          "ownership": "terrain/trains/trains-gravel-ballast-owner.png",
+          "sheet": "terrain/trains/trains-gravel-ballast.png",
+          "variants": 4
+        },
+        {
+          "material": "station-platform",
+          "ownership": "terrain/trains/trains-station-platform-owner.png",
+          "sheet": "terrain/trains/trains-station-platform.png",
+          "variants": 4
+        },
+        {
+          "material": "river-crossing",
+          "ownership": "terrain/trains/trains-river-crossing-owner.png",
+          "sheet": "terrain/trains/trains-river-crossing.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "gravel-ballast",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "ballast",
+          "walk": true
+        },
+        {
+          "id": "station-platform",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "platform",
+          "walk": true
+        },
+        {
+          "id": "river-crossing",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "river",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

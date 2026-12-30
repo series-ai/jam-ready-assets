@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "dwarvenkingdom",
+      "cliffs": {
+        "faceSheet": "terrain/dwarvenkingdom/dwarvenkingdom-cliffs.png",
+        "rampSheet": "terrain/dwarvenkingdom/dwarvenkingdom-ramps.png",
+        "shadowSheet": "terrain/dwarvenkingdom/dwarvenkingdom-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "dwarvenkingdom",
+      "layers": [
+        {
+          "material": "basalt-flagstone",
+          "ownership": "terrain/dwarvenkingdom/dwarvenkingdom-basalt-flagstone-owner.png",
+          "sheet": "terrain/dwarvenkingdom/dwarvenkingdom-basalt-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "carved-runestone",
+          "ownership": "terrain/dwarvenkingdom/dwarvenkingdom-carved-runestone-owner.png",
+          "sheet": "terrain/dwarvenkingdom/dwarvenkingdom-carved-runestone.png",
+          "variants": 4
+        },
+        {
+          "material": "forge-lava",
+          "ownership": "terrain/dwarvenkingdom/dwarvenkingdom-forge-lava-owner.png",
+          "sheet": "terrain/dwarvenkingdom/dwarvenkingdom-forge-lava.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "basalt-flagstone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "flagstone",
+          "walk": true
+        },
+        {
+          "id": "carved-runestone",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "runestone",
+          "walk": true
+        },
+        {
+          "id": "forge-lava",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "lava",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "warp-lands",
+      "cliffs": {
+        "faceSheet": "terrain/warp-lands/warp-lands-cliffs.png",
+        "rampSheet": "terrain/warp-lands/warp-lands-ramps.png",
+        "shadowSheet": "terrain/warp-lands/warp-lands-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "warp-lands",
+      "layers": [
+        {
+          "material": "astral-basalt",
+          "ownership": "terrain/warp-lands/warp-lands-astral-basalt-owner.png",
+          "sheet": "terrain/warp-lands/warp-lands-astral-basalt.png",
+          "variants": 4
+        },
+        {
+          "material": "crystal-lattice",
+          "ownership": "terrain/warp-lands/warp-lands-crystal-lattice-owner.png",
+          "sheet": "terrain/warp-lands/warp-lands-crystal-lattice.png",
+          "variants": 4
+        },
+        {
+          "material": "aether-rift",
+          "ownership": "terrain/warp-lands/warp-lands-aether-rift-owner.png",
+          "sheet": "terrain/warp-lands/warp-lands-aether-rift.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "astral-basalt",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "basalt",
+          "walk": true
+        },
+        {
+          "id": "crystal-lattice",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "lattice",
+          "walk": true
+        },
+        {
+          "id": "aether-rift",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "plasma",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

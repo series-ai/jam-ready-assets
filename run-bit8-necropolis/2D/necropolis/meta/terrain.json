@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "necropolis",
+      "cliffs": {
+        "faceSheet": "terrain/necropolis/necropolis-cliffs.png",
+        "rampSheet": "terrain/necropolis/necropolis-ramps.png",
+        "shadowSheet": "terrain/necropolis/necropolis-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "necropolis",
+      "layers": [
+        {
+          "material": "grave-turf",
+          "ownership": "terrain/necropolis/necropolis-grave-turf-owner.png",
+          "sheet": "terrain/necropolis/necropolis-grave-turf.png",
+          "variants": 4
+        },
+        {
+          "material": "crypt-cobble",
+          "ownership": "terrain/necropolis/necropolis-crypt-cobble-owner.png",
+          "sheet": "terrain/necropolis/necropolis-crypt-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "styx-water",
+          "ownership": "terrain/necropolis/necropolis-styx-water-owner.png",
+          "sheet": "terrain/necropolis/necropolis-styx-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "grave-turf",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "turf",
+          "walk": true
+        },
+        {
+          "id": "crypt-cobble",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "cobble",
+          "walk": true
+        },
+        {
+          "id": "styx-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "styx",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

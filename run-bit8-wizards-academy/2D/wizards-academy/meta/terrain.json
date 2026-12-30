@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "wizards-academy",
+      "cliffs": {
+        "faceSheet": "terrain/wizards-academy/wizards-academy-cliffs.png",
+        "rampSheet": "terrain/wizards-academy/wizards-academy-ramps.png",
+        "shadowSheet": "terrain/wizards-academy/wizards-academy-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "wizards-academy",
+      "layers": [
+        {
+          "material": "academy-slate",
+          "ownership": "terrain/wizards-academy/wizards-academy-academy-slate-owner.png",
+          "sheet": "terrain/wizards-academy/wizards-academy-academy-slate.png",
+          "variants": 4
+        },
+        {
+          "material": "star-inlay-walk",
+          "ownership": "terrain/wizards-academy/wizards-academy-star-inlay-walk-owner.png",
+          "sheet": "terrain/wizards-academy/wizards-academy-star-inlay-walk.png",
+          "variants": 4
+        },
+        {
+          "material": "mana-canal",
+          "ownership": "terrain/wizards-academy/wizards-academy-mana-canal-owner.png",
+          "sheet": "terrain/wizards-academy/wizards-academy-mana-canal.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "academy-slate",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "slate",
+          "walk": true
+        },
+        {
+          "id": "star-inlay-walk",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "inlay",
+          "walk": true
+        },
+        {
+          "id": "mana-canal",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "canal",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

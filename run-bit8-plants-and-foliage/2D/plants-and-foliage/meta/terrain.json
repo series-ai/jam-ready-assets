@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "plants-and-foliage",
+      "cliffs": {
+        "faceSheet": "terrain/plants-and-foliage/plants-and-foliage-cliffs.png",
+        "rampSheet": "terrain/plants-and-foliage/plants-and-foliage-ramps.png",
+        "shadowSheet": "terrain/plants-and-foliage/plants-and-foliage-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "plants-and-foliage",
+      "layers": [
+        {
+          "material": "botanical-meadow",
+          "ownership": "terrain/plants-and-foliage/plants-and-foliage-botanical-meadow-owner.png",
+          "sheet": "terrain/plants-and-foliage/plants-and-foliage-botanical-meadow.png",
+          "variants": 4
+        },
+        {
+          "material": "garden-loam",
+          "ownership": "terrain/plants-and-foliage/plants-and-foliage-garden-loam-owner.png",
+          "sheet": "terrain/plants-and-foliage/plants-and-foliage-garden-loam.png",
+          "variants": 4
+        },
+        {
+          "material": "spring-brook",
+          "ownership": "terrain/plants-and-foliage/plants-and-foliage-spring-brook-owner.png",
+          "sheet": "terrain/plants-and-foliage/plants-and-foliage-spring-brook.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "botanical-meadow",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "meadow",
+          "walk": true
+        },
+        {
+          "id": "garden-loam",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "loam",
+          "walk": true
+        },
+        {
+          "id": "spring-brook",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "brook",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

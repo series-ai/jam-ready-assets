@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "towers",
+      "cliffs": {
+        "faceSheet": "terrain/towers/towers-cliffs.png",
+        "rampSheet": "terrain/towers/towers-ramps.png",
+        "shadowSheet": "terrain/towers/towers-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "towers",
+      "layers": [
+        {
+          "material": "bastion-cobble",
+          "ownership": "terrain/towers/towers-bastion-cobble-owner.png",
+          "sheet": "terrain/towers/towers-bastion-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "parapet-stone",
+          "ownership": "terrain/towers/towers-parapet-stone-owner.png",
+          "sheet": "terrain/towers/towers-parapet-stone.png",
+          "variants": 4
+        },
+        {
+          "material": "keep-moat",
+          "ownership": "terrain/towers/towers-keep-moat-owner.png",
+          "sheet": "terrain/towers/towers-keep-moat.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "bastion-cobble",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "cobble",
+          "walk": true
+        },
+        {
+          "id": "parapet-stone",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "parapet",
+          "walk": true
+        },
+        {
+          "id": "keep-moat",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "moat",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

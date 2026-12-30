@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "temples-and-shrines",
+      "cliffs": {
+        "faceSheet": "terrain/temples-and-shrines/temples-and-shrines-cliffs.png",
+        "rampSheet": "terrain/temples-and-shrines/temples-and-shrines-ramps.png",
+        "shadowSheet": "terrain/temples-and-shrines/temples-and-shrines-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "temples-and-shrines",
+      "layers": [
+        {
+          "material": "sanctuary-flagstone",
+          "ownership": "terrain/temples-and-shrines/temples-and-shrines-sanctuary-flagstone-owner.png",
+          "sheet": "terrain/temples-and-shrines/temples-and-shrines-sanctuary-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "sacred-mosaic",
+          "ownership": "terrain/temples-and-shrines/temples-and-shrines-sacred-mosaic-owner.png",
+          "sheet": "terrain/temples-and-shrines/temples-and-shrines-sacred-mosaic.png",
+          "variants": 4
+        },
+        {
+          "material": "lotus-pool",
+          "ownership": "terrain/temples-and-shrines/temples-and-shrines-lotus-pool-owner.png",
+          "sheet": "terrain/temples-and-shrines/temples-and-shrines-lotus-pool.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "sanctuary-flagstone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "flagstone",
+          "walk": true
+        },
+        {
+          "id": "sacred-mosaic",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "mosaic",
+          "walk": true
+        },
+        {
+          "id": "lotus-pool",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "pool",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "modern-town",
+      "cliffs": {
+        "faceSheet": "terrain/modern-town/modern-town-cliffs.png",
+        "rampSheet": "terrain/modern-town/modern-town-ramps.png",
+        "shadowSheet": "terrain/modern-town/modern-town-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "modern-town",
+      "layers": [
+        {
+          "material": "asphalt-road",
+          "ownership": "terrain/modern-town/modern-town-asphalt-road-owner.png",
+          "sheet": "terrain/modern-town/modern-town-asphalt-road.png",
+          "variants": 4
+        },
+        {
+          "material": "sidewalk-tile",
+          "ownership": "terrain/modern-town/modern-town-sidewalk-tile-owner.png",
+          "sheet": "terrain/modern-town/modern-town-sidewalk-tile.png",
+          "variants": 4
+        },
+        {
+          "material": "park-pond",
+          "ownership": "terrain/modern-town/modern-town-park-pond-owner.png",
+          "sheet": "terrain/modern-town/modern-town-park-pond.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "asphalt-road",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "asphalt",
+          "walk": true
+        },
+        {
+          "id": "sidewalk-tile",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "slab",
+          "walk": true
+        },
+        {
+          "id": "park-pond",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "pond",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

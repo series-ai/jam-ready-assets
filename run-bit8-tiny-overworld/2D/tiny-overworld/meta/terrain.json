@@ -1,0 +1,100 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "tiny-overworld",
+      "cliffs": {
+        "faceSheet": "terrain/tiny-overworld/tiny-overworld-cliffs.png",
+        "rampSheet": "terrain/tiny-overworld/tiny-overworld-ramps.png",
+        "shadowSheet": "terrain/tiny-overworld/tiny-overworld-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "tiny-overworld",
+      "layers": [
+        {
+          "material": "ow-plains",
+          "ownership": "terrain/tiny-overworld/tiny-overworld-ow-plains-owner.png",
+          "sheet": "terrain/tiny-overworld/tiny-overworld-ow-plains.png",
+          "variants": 4
+        },
+        {
+          "material": "ow-forest",
+          "ownership": "terrain/tiny-overworld/tiny-overworld-ow-forest-owner.png",
+          "sheet": "terrain/tiny-overworld/tiny-overworld-ow-forest.png",
+          "variants": 4
+        },
+        {
+          "material": "ow-desert",
+          "ownership": "terrain/tiny-overworld/tiny-overworld-ow-desert-owner.png",
+          "sheet": "terrain/tiny-overworld/tiny-overworld-ow-desert.png",
+          "variants": 4
+        },
+        {
+          "material": "ow-snow",
+          "ownership": "terrain/tiny-overworld/tiny-overworld-ow-snow-owner.png",
+          "sheet": "terrain/tiny-overworld/tiny-overworld-ow-snow.png",
+          "variants": 4
+        },
+        {
+          "material": "ow-volcanic",
+          "ownership": "terrain/tiny-overworld/tiny-overworld-ow-volcanic-owner.png",
+          "sheet": "terrain/tiny-overworld/tiny-overworld-ow-volcanic.png",
+          "variants": 4
+        },
+        {
+          "material": "ow-ocean",
+          "ownership": "terrain/tiny-overworld/tiny-overworld-ow-ocean-owner.png",
+          "sheet": "terrain/tiny-overworld/tiny-overworld-ow-ocean.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "ow-ocean",
+          "materialCode": 1,
+          "order": 5,
+          "ramp": "ocean",
+          "walk": false
+        },
+        {
+          "id": "ow-plains",
+          "materialCode": 2,
+          "order": 0,
+          "ramp": "plains",
+          "walk": true
+        },
+        {
+          "id": "ow-forest",
+          "materialCode": 3,
+          "order": 1,
+          "ramp": "forest",
+          "walk": true
+        },
+        {
+          "id": "ow-desert",
+          "materialCode": 4,
+          "order": 2,
+          "ramp": "desert",
+          "walk": true
+        },
+        {
+          "id": "ow-snow",
+          "materialCode": 5,
+          "order": 3,
+          "ramp": "snow",
+          "walk": true
+        },
+        {
+          "id": "ow-volcanic",
+          "materialCode": 6,
+          "order": 4,
+          "ramp": "volcanic",
+          "walk": true
+        }
+      ]
+    }
+  ]
+}

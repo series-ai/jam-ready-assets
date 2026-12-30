@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "castle-stronghold",
+      "cliffs": {
+        "faceSheet": "terrain/castle-stronghold/castle-stronghold-cliffs.png",
+        "rampSheet": "terrain/castle-stronghold/castle-stronghold-ramps.png",
+        "shadowSheet": "terrain/castle-stronghold/castle-stronghold-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "castle-stronghold",
+      "layers": [
+        {
+          "material": "courtyard-stone",
+          "ownership": "terrain/castle-stronghold/castle-stronghold-courtyard-stone-owner.png",
+          "sheet": "terrain/castle-stronghold/castle-stronghold-courtyard-stone.png",
+          "variants": 4
+        },
+        {
+          "material": "keep-flagstone",
+          "ownership": "terrain/castle-stronghold/castle-stronghold-keep-flagstone-owner.png",
+          "sheet": "terrain/castle-stronghold/castle-stronghold-keep-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "moat-water",
+          "ownership": "terrain/castle-stronghold/castle-stronghold-moat-water-owner.png",
+          "sheet": "terrain/castle-stronghold/castle-stronghold-moat-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "courtyard-stone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "courtyard",
+          "walk": true
+        },
+        {
+          "id": "keep-flagstone",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "keepFlag",
+          "walk": true
+        },
+        {
+          "id": "moat-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "moat",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

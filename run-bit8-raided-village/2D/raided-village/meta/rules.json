@@ -1,0 +1,918 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "timber-rear-west",
+        "N": "BOUNDARY",
+        "S": "timber-column-w",
+        "W": "BOUNDARY"
+      },
+      "id": "hall-base-rear-w",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-rear-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-rear-west",
+        "N": "BOUNDARY",
+        "S": "thatch-column-w",
+        "W": "BOUNDARY"
+      },
+      "id": "hall-roof-rear-w",
+      "needsDown": [
+        "post-rear-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-rear-west",
+        "N": "BOUNDARY",
+        "S": "timber-column-west",
+        "W": "timber-rear-west"
+      },
+      "id": "hall-base-rear-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-rear-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-rear-west",
+        "N": "BOUNDARY",
+        "S": "thatch-column-west",
+        "W": "thatch-rear-west"
+      },
+      "id": "hall-roof-rear-west",
+      "needsDown": [
+        "post-rear-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "base-rear-joint",
+        "N": "BOUNDARY",
+        "S": "timber-column-l",
+        "W": "timber-rear-west"
+      },
+      "id": "hall-base-rear-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-rear-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-rear-joint",
+        "N": "BOUNDARY",
+        "S": "thatch-column-l",
+        "W": "thatch-rear-west"
+      },
+      "id": "hall-roof-rear-l",
+      "needsDown": [
+        "post-rear-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-rear-east",
+        "N": "BOUNDARY",
+        "S": "timber-column-r",
+        "W": "base-rear-joint"
+      },
+      "id": "hall-base-rear-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-rear-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-rear-east",
+        "N": "BOUNDARY",
+        "S": "thatch-column-r",
+        "W": "roof-rear-joint"
+      },
+      "id": "hall-roof-rear-r",
+      "needsDown": [
+        "post-rear-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-rear-east",
+        "N": "BOUNDARY",
+        "S": "timber-column-east",
+        "W": "timber-rear-east"
+      },
+      "id": "hall-base-rear-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-rear-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-rear-east",
+        "N": "BOUNDARY",
+        "S": "thatch-column-east",
+        "W": "thatch-rear-east"
+      },
+      "id": "hall-roof-rear-east",
+      "needsDown": [
+        "post-rear-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "timber-column-e",
+        "W": "timber-rear-east"
+      },
+      "id": "hall-base-rear-e",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-rear-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "thatch-column-e",
+        "W": "thatch-rear-east"
+      },
+      "id": "hall-roof-rear-e",
+      "needsDown": [
+        "post-rear-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-room-west",
+        "N": "timber-column-w",
+        "S": "timber-column-w",
+        "W": "BOUNDARY"
+      },
+      "id": "hall-base-room-w",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-room-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-room-west",
+        "N": "thatch-column-w",
+        "S": "thatch-column-w",
+        "W": "BOUNDARY"
+      },
+      "id": "hall-roof-room-w",
+      "needsDown": [
+        "post-room-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-room-west",
+        "N": "timber-column-west",
+        "S": "timber-column-west",
+        "W": "timber-room-west"
+      },
+      "id": "hall-base-room-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-room-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-room-west",
+        "N": "thatch-column-west",
+        "S": "thatch-column-west",
+        "W": "thatch-room-west"
+      },
+      "id": "hall-roof-room-west",
+      "needsDown": [
+        "post-room-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "base-room-joint",
+        "N": "timber-column-l",
+        "S": "timber-column-l",
+        "W": "timber-room-west"
+      },
+      "id": "hall-base-room-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-room-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-room-joint",
+        "N": "thatch-column-l",
+        "S": "thatch-column-l",
+        "W": "thatch-room-west"
+      },
+      "id": "hall-roof-room-l",
+      "needsDown": [
+        "post-room-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-room-east",
+        "N": "timber-column-r",
+        "S": "timber-column-r",
+        "W": "base-room-joint"
+      },
+      "id": "hall-base-room-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-room-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-room-east",
+        "N": "thatch-column-r",
+        "S": "thatch-column-r",
+        "W": "roof-room-joint"
+      },
+      "id": "hall-roof-room-r",
+      "needsDown": [
+        "post-room-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-room-east",
+        "N": "timber-column-east",
+        "S": "timber-column-east",
+        "W": "timber-room-east"
+      },
+      "id": "hall-base-room-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-room-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-room-east",
+        "N": "thatch-column-east",
+        "S": "thatch-column-east",
+        "W": "thatch-room-east"
+      },
+      "id": "hall-roof-room-east",
+      "needsDown": [
+        "post-room-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "timber-column-e",
+        "S": "timber-column-e",
+        "W": "timber-room-east"
+      },
+      "id": "hall-base-room-e",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-room-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "thatch-column-e",
+        "S": "thatch-column-e",
+        "W": "thatch-room-east"
+      },
+      "id": "hall-roof-room-e",
+      "needsDown": [
+        "post-room-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-front-west",
+        "N": "timber-column-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "hall-base-front-w",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-front-west",
+        "N": "thatch-column-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "hall-roof-front-w",
+      "needsDown": [
+        "post-front-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-front-west",
+        "N": "timber-column-west",
+        "S": "BOUNDARY",
+        "W": "timber-front-west"
+      },
+      "id": "hall-base-front-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-front-west",
+        "N": "thatch-column-west",
+        "S": "BOUNDARY",
+        "W": "thatch-front-west"
+      },
+      "id": "hall-roof-front-west",
+      "needsDown": [
+        "post-front-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "base-front-joint",
+        "N": "timber-column-l",
+        "S": "BOUNDARY",
+        "W": "timber-front-west"
+      },
+      "id": "charred-door-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-joint",
+        "N": "thatch-column-l",
+        "S": "BOUNDARY",
+        "W": "thatch-front-west"
+      },
+      "id": "hall-roof-front-l",
+      "needsDown": [
+        "post-front-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-front-east",
+        "N": "timber-column-r",
+        "S": "BOUNDARY",
+        "W": "base-front-joint"
+      },
+      "id": "charred-door-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-front-east",
+        "N": "thatch-column-r",
+        "S": "BOUNDARY",
+        "W": "roof-front-joint"
+      },
+      "id": "hall-roof-front-r",
+      "needsDown": [
+        "post-front-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "timber-front-east",
+        "N": "timber-column-east",
+        "S": "BOUNDARY",
+        "W": "timber-front-east"
+      },
+      "id": "hall-base-front-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "thatch-front-east",
+        "N": "thatch-column-east",
+        "S": "BOUNDARY",
+        "W": "thatch-front-east"
+      },
+      "id": "hall-roof-front-east",
+      "needsDown": [
+        "post-front-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "timber-column-e",
+        "S": "BOUNDARY",
+        "W": "timber-front-east"
+      },
+      "id": "hall-base-front-e",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "thatch-column-e",
+        "S": "BOUNDARY",
+        "W": "thatch-front-east"
+      },
+      "id": "hall-roof-front-e",
+      "needsDown": [
+        "post-front-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "open-front-joint",
+        "N": "timber-column-l",
+        "S": "BOUNDARY",
+        "W": "timber-front-west"
+      },
+      "id": "charred-door-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-l"
+      ],
+      "weight": 16
+    },
+    {
+      "faces": {
+        "E": "timber-front-east",
+        "N": "timber-column-r",
+        "S": "BOUNDARY",
+        "W": "open-front-joint"
+      },
+      "id": "charred-door-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "post-front-r"
+      ],
+      "weight": 16
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "scorched-earth"
+      ],
+      "perTile": 0.006,
+      "prop": "burning-wagon",
+      "spacingTiles": 9,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "scorched-earth"
+      ],
+      "perTile": 0.022,
+      "prop": "charred-tree-stump",
+      "spacingTiles": 4,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "scorched-earth",
+        "ash-cobble"
+      ],
+      "perTile": 0.012,
+      "prop": "smoldering-rubble-fire",
+      "spacingTiles": 6,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "ash-cobble"
+      ],
+      "perTile": 0.01,
+      "prop": "ember-barrel",
+      "spacingTiles": 6,
+      "tier": "medium"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "base-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "bd41c46d24672ee9"
+    },
+    "base-rear-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f5211170a3c55208"
+    },
+    "base-room-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "5ae99bcdbfbe1c45"
+    },
+    "open-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "aabcb17f2b0bc763"
+    },
+    "post-front-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "36a470372b4dd2fd"
+    },
+    "post-front-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-front-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-front-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-front-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "84d8848a759778ce"
+    },
+    "post-front-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-rear-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "36a470372b4dd2fd"
+    },
+    "post-rear-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-rear-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-rear-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-rear-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "84d8848a759778ce"
+    },
+    "post-rear-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "fda1d7e5908ce091"
+    },
+    "post-room-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "205aff9928304257"
+    },
+    "post-room-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "post-room-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "post-room-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "post-room-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9d24906cc7329efc"
+    },
+    "post-room-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "roof-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "7138c11843c7bf4e"
+    },
+    "roof-rear-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "fe52a89efd2148b6"
+    },
+    "roof-room-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f187f6b947607999"
+    },
+    "thatch-column-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "thatch-column-east": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "thatch-column-l": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "thatch-column-r": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "thatch-column-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "thatch-column-west": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "thatch-front-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "95ee2e69498717d9"
+    },
+    "thatch-front-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "0d7dfbd45793387a"
+    },
+    "thatch-rear-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "7b1f8633fdba8dc1"
+    },
+    "thatch-rear-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "fe52a89efd2148b6"
+    },
+    "thatch-room-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "c0e9cf69eaa0f969"
+    },
+    "thatch-room-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f187f6b947607999"
+    },
+    "timber-column-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-column-east": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-column-l": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-column-r": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-column-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-column-west": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "timber-front-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f5211170a3c55208"
+    },
+    "timber-front-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f5211170a3c55208"
+    },
+    "timber-rear-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f5211170a3c55208"
+    },
+    "timber-rear-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f5211170a3c55208"
+    },
+    "timber-room-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "5ae99bcdbfbe1c45"
+    },
+    "timber-room-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "5ae99bcdbfbe1c45"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "charred-hall-8x4",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

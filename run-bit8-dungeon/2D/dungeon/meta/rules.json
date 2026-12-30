@@ -1,0 +1,558 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "UP_AIR"
+      ],
+      "offersUp": [
+        "UP_AIR"
+      ],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [],
+      "weight": 450
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "INT_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "wall-n",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_N"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "wall-s",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "WALL_E_V",
+        "S": "WALL_E_V",
+        "W": "INT_EW"
+      },
+      "id": "wall-e",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_E"
+      ],
+      "offersUp": [
+        "UP_WALL_E"
+      ],
+      "weight": 600
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "WALL_W_V",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "wall-w",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_W"
+      ],
+      "offersUp": [
+        "UP_WALL_W"
+      ],
+      "weight": 600
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "corner-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND",
+        "UP_CORNER_NW"
+      ],
+      "offersUp": [
+        "UP_CORNER_NW"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "WALL_E_V",
+        "W": "WALL_N_H"
+      },
+      "id": "corner-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND",
+        "UP_CORNER_NE"
+      ],
+      "offersUp": [
+        "UP_CORNER_NE"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "WALL_W_V",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "corner-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND",
+        "UP_CORNER_SW"
+      ],
+      "offersUp": [
+        "UP_CORNER_SW"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "WALL_E_V",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "corner-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND",
+        "UP_CORNER_SE"
+      ],
+      "offersUp": [
+        "UP_CORNER_SE"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "INT_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "wall-bars",
+      "max": 3,
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_N"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 120
+    },
+    {
+      "faces": {
+        "E": "DOOR_N_CLOSED_MID",
+        "N": "BOUNDARY",
+        "S": "DOOR_CLEAR_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "door-iron-closed-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 0.0001
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "DOOR_CLEAR_NS",
+        "W": "DOOR_N_CLOSED_MID"
+      },
+      "id": "door-iron-closed-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 0.0001
+    },
+    {
+      "faces": {
+        "E": "DOOR_N_OPEN_MID",
+        "N": "BOUNDARY",
+        "S": "DOOR_CLEAR_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "door-iron-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 6000
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "DOOR_CLEAR_NS",
+        "W": "DOOR_N_OPEN_MID"
+      },
+      "id": "door-iron-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 6000
+    },
+    {
+      "faces": {
+        "E": "DOOR_S_OPEN_MID",
+        "N": "DOOR_CLEAR_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "archway-s-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 6000
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "DOOR_CLEAR_NS",
+        "S": "BOUNDARY",
+        "W": "DOOR_S_OPEN_MID"
+      },
+      "id": "archway-s-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 6000
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "stairs-down",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [],
+      "weight": 25
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "stairs-up",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [],
+      "weight": 25
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "pillar",
+      "max": 2,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [],
+      "weight": 30
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "INT_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "wall-grate",
+      "max": 2,
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_N"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 90
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "INT_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "wall-sconce",
+      "max": 3,
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_N"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 220
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "FLOOR_ENTRY_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [],
+      "weight": 450
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "FLOOR_ENTRY_NS",
+        "W": "INT_EW"
+      },
+      "id": "floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [],
+      "weight": 450
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 0.375,
+      "on": [
+        "flagstone",
+        "mossy-stone"
+      ],
+      "perTile": 0.03,
+      "prop": "rubble-pile",
+      "spacingTiles": 3,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.25,
+      "on": [
+        "flagstone"
+      ],
+      "perTile": 0.04,
+      "prop": "bone-pile",
+      "spacingTiles": 2.5,
+      "tier": "micro"
+    }
+  ],
+  "sockets": {
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "DOOR_CLEAR_NS": {
+      "axis": "NS",
+      "mate": "FLOOR_ENTRY_NS"
+    },
+    "DOOR_N_CLOSED_MID": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "7c7b353c5c0fc1fc"
+    },
+    "DOOR_N_OPEN_MID": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "d11c57155d413575"
+    },
+    "DOOR_S_OPEN_MID": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "d11c57155d413575"
+    },
+    "FLOOR_ENTRY_NS": {
+      "axis": "NS",
+      "mate": "DOOR_CLEAR_NS"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "INT_EW": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8eaf38c5b91a4549"
+    },
+    "INT_NS": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "UP_AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "UP_CORNER_NE": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "156d3f2d1593c999"
+    },
+    "UP_CORNER_NW": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "156d3f2d1593c999"
+    },
+    "UP_CORNER_SE": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "156d3f2d1593c999"
+    },
+    "UP_CORNER_SW": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "156d3f2d1593c999"
+    },
+    "UP_WALL_E": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "4936d2ee5b9f183e"
+    },
+    "UP_WALL_N": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "156d3f2d1593c999"
+    },
+    "UP_WALL_S": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "156d3f2d1593c999"
+    },
+    "UP_WALL_W": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "45c91de403eabd26"
+    },
+    "WALL_E_V": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "WALL_N_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "c9329b1287bad34e"
+    },
+    "WALL_S_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "c9329b1287bad34e"
+    },
+    "WALL_W_V": {
+      "axis": "NS",
+      "mate": "self"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "dungeon-keep-canonical-7x5",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

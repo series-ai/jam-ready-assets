@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "nightmare-realm",
+      "cliffs": {
+        "faceSheet": "terrain/nightmare-realm/nightmare-realm-cliffs.png",
+        "rampSheet": "terrain/nightmare-realm/nightmare-realm-ramps.png",
+        "shadowSheet": "terrain/nightmare-realm/nightmare-realm-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "nightmare-realm",
+      "layers": [
+        {
+          "material": "nightmare-ash",
+          "ownership": "terrain/nightmare-realm/nightmare-realm-nightmare-ash-owner.png",
+          "sheet": "terrain/nightmare-realm/nightmare-realm-nightmare-ash.png",
+          "variants": 4
+        },
+        {
+          "material": "ribbed-causeway",
+          "ownership": "terrain/nightmare-realm/nightmare-realm-ribbed-causeway-owner.png",
+          "sheet": "terrain/nightmare-realm/nightmare-realm-ribbed-causeway.png",
+          "variants": 4
+        },
+        {
+          "material": "void-ichor",
+          "ownership": "terrain/nightmare-realm/nightmare-realm-void-ichor-owner.png",
+          "sheet": "terrain/nightmare-realm/nightmare-realm-void-ichor.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "nightmare-ash",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "ash",
+          "walk": true
+        },
+        {
+          "id": "ribbed-causeway",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "rib",
+          "walk": true
+        },
+        {
+          "id": "void-ichor",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "ichor",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

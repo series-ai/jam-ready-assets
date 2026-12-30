@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "lost-civilization",
+      "cliffs": {
+        "faceSheet": "terrain/lost-civilization/lost-civilization-cliffs.png",
+        "rampSheet": "terrain/lost-civilization/lost-civilization-ramps.png",
+        "shadowSheet": "terrain/lost-civilization/lost-civilization-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "lost-civilization",
+      "layers": [
+        {
+          "material": "sunken-travertine",
+          "ownership": "terrain/lost-civilization/lost-civilization-sunken-travertine-owner.png",
+          "sheet": "terrain/lost-civilization/lost-civilization-sunken-travertine.png",
+          "variants": 4
+        },
+        {
+          "material": "inlaid-terrace",
+          "ownership": "terrain/lost-civilization/lost-civilization-inlaid-terrace-owner.png",
+          "sheet": "terrain/lost-civilization/lost-civilization-inlaid-terrace.png",
+          "variants": 4
+        },
+        {
+          "material": "aqueduct-basin",
+          "ownership": "terrain/lost-civilization/lost-civilization-aqueduct-basin-owner.png",
+          "sheet": "terrain/lost-civilization/lost-civilization-aqueduct-basin.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "sunken-travertine",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "travertine",
+          "walk": true
+        },
+        {
+          "id": "inlaid-terrace",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "terrace",
+          "walk": true
+        },
+        {
+          "id": "aqueduct-basin",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "azure",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

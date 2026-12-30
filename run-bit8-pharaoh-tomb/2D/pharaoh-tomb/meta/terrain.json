@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "pharaoh-tomb",
+      "cliffs": {
+        "faceSheet": "terrain/pharaoh-tomb/pharaoh-tomb-cliffs.png",
+        "rampSheet": "terrain/pharaoh-tomb/pharaoh-tomb-ramps.png",
+        "shadowSheet": "terrain/pharaoh-tomb/pharaoh-tomb-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "pharaoh-tomb",
+      "layers": [
+        {
+          "material": "tomb-sandstone",
+          "ownership": "terrain/pharaoh-tomb/pharaoh-tomb-tomb-sandstone-owner.png",
+          "sheet": "terrain/pharaoh-tomb/pharaoh-tomb-tomb-sandstone.png",
+          "variants": 4
+        },
+        {
+          "material": "hieroglyph-tile",
+          "ownership": "terrain/pharaoh-tomb/pharaoh-tomb-hieroglyph-tile-owner.png",
+          "sheet": "terrain/pharaoh-tomb/pharaoh-tomb-hieroglyph-tile.png",
+          "variants": 4
+        },
+        {
+          "material": "sacred-canal",
+          "ownership": "terrain/pharaoh-tomb/pharaoh-tomb-sacred-canal-owner.png",
+          "sheet": "terrain/pharaoh-tomb/pharaoh-tomb-sacred-canal.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "tomb-sandstone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "sandstone",
+          "walk": true
+        },
+        {
+          "id": "hieroglyph-tile",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "hieroglyph",
+          "walk": true
+        },
+        {
+          "id": "sacred-canal",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "canal",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

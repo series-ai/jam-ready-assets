@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "orc-kingdom",
+      "cliffs": {
+        "faceSheet": "terrain/orc-kingdom/orc-kingdom-cliffs.png",
+        "rampSheet": "terrain/orc-kingdom/orc-kingdom-ramps.png",
+        "shadowSheet": "terrain/orc-kingdom/orc-kingdom-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "orc-kingdom",
+      "layers": [
+        {
+          "material": "red-steppe",
+          "ownership": "terrain/orc-kingdom/orc-kingdom-red-steppe-owner.png",
+          "sheet": "terrain/orc-kingdom/orc-kingdom-red-steppe.png",
+          "variants": 4
+        },
+        {
+          "material": "trampled-mud",
+          "ownership": "terrain/orc-kingdom/orc-kingdom-trampled-mud-owner.png",
+          "sheet": "terrain/orc-kingdom/orc-kingdom-trampled-mud.png",
+          "variants": 4
+        },
+        {
+          "material": "tar-pit",
+          "ownership": "terrain/orc-kingdom/orc-kingdom-tar-pit-owner.png",
+          "sheet": "terrain/orc-kingdom/orc-kingdom-tar-pit.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "red-steppe",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "steppe",
+          "walk": true
+        },
+        {
+          "id": "trampled-mud",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "mud",
+          "walk": true
+        },
+        {
+          "id": "tar-pit",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "tar",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1382 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "UP_AIR"
+      ],
+      "offersUp": [
+        "UP_AIR"
+      ],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_FLOOR"
+      ],
+      "weight": 450
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "floor-upper",
+      "needsDown": [
+        "UP_FLOOR",
+        "UP_STAIR"
+      ],
+      "offersUp": [
+        "UP_FLOOR"
+      ],
+      "weight": 450
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "INT_EW"
+      },
+      "id": "stair",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_STAIR"
+      ],
+      "weight": 6000
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "corner-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND",
+        "UP_CORNER_NW"
+      ],
+      "offersUp": [
+        "UP_CORNER_NW"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "WALL_E_V",
+        "W": "WALL_N_H"
+      },
+      "id": "corner-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND",
+        "UP_CORNER_NE"
+      ],
+      "offersUp": [
+        "UP_CORNER_NE"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "WALL_W_V",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "corner-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_CORNER_SW"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "WALL_E_V",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "corner-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_CORNER_SE"
+      ],
+      "weight": 350
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "INT_NS",
+        "W": "WALL_N_H"
+      },
+      "id": "wall-n",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_N"
+      ],
+      "offersUp": [
+        "UP_WALL_N"
+      ],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "WALL_W_V",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "wall-w",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_W"
+      ],
+      "offersUp": [
+        "UP_WALL_W"
+      ],
+      "weight": 600
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "WALL_E_V",
+        "S": "WALL_E_V",
+        "W": "INT_EW"
+      },
+      "id": "wall-e",
+      "needsDown": [
+        "GROUND",
+        "UP_WALL_E"
+      ],
+      "offersUp": [
+        "UP_WALL_E"
+      ],
+      "weight": 600
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "wall-s",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "door-s",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 6000
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "window-s",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 550
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "facade-s",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_WALL_S"
+      ],
+      "weight": 200
+    },
+    {
+      "faces": {
+        "E": "ROOF_N_H",
+        "N": "BOUNDARY",
+        "S": "ROOF_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "roof-nw",
+      "needsDown": [
+        "UP_CORNER_NW",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "ROOF_N_H",
+        "N": "BOUNDARY",
+        "S": "ROOF_C_V",
+        "W": "ROOF_N_H"
+      },
+      "id": "roof-n",
+      "needsDown": [
+        "UP_WALL_N",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "ROOF_E_V",
+        "W": "ROOF_N_H"
+      },
+      "id": "roof-ne",
+      "needsDown": [
+        "UP_CORNER_NE",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "ROOF_C_H",
+        "N": "ROOF_W_V",
+        "S": "ROOF_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "roof-w",
+      "needsDown": [
+        "UP_WALL_W",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "ROOF_C_H",
+        "N": "ROOF_C_V",
+        "S": "ROOF_C_V",
+        "W": "ROOF_C_H"
+      },
+      "id": "roof-c",
+      "needsDown": [
+        "UP_FLOOR",
+        "UP_STAIR",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 600
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "ROOF_E_V",
+        "S": "ROOF_E_V",
+        "W": "ROOF_C_H"
+      },
+      "id": "roof-e",
+      "needsDown": [
+        "UP_WALL_E",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "ROOF_S_H",
+        "N": "ROOF_W_V",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "roof-sw",
+      "needsDown": [
+        "UP_CORNER_SW",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "ROOF_S_H",
+        "N": "ROOF_C_V",
+        "S": "BOUNDARY",
+        "W": "ROOF_S_H"
+      },
+      "id": "roof-s",
+      "needsDown": [
+        "UP_WALL_S",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 500
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "ROOF_E_V",
+        "S": "BOUNDARY",
+        "W": "ROOF_S_H"
+      },
+      "id": "roof-se",
+      "needsDown": [
+        "UP_CORNER_SE",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 400
+    },
+    {
+      "faces": {
+        "E": "ROOF_C_H",
+        "N": "ROOF_C_V",
+        "S": "ROOF_C_V",
+        "W": "ROOF_C_H"
+      },
+      "id": "dormer",
+      "max": 1,
+      "needsDown": [
+        "UP_FLOOR",
+        "UP_STAIR",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 250
+    },
+    {
+      "faces": {
+        "E": "ROOF_N_H",
+        "N": "BOUNDARY",
+        "S": "ROOF_C_V",
+        "W": "ROOF_N_H"
+      },
+      "id": "chimney",
+      "max": 1,
+      "needsDown": [
+        "UP_WALL_N",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 300
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "merlon",
+      "needsDown": [
+        "UP_CORNER_NW",
+        "UP_CORNER_NE",
+        "UP_CORNER_SW",
+        "UP_CORNER_SE",
+        "UP_WALL_N",
+        "UP_WALL_W",
+        "UP_WALL_E",
+        "UP_WALL_S",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "deck",
+      "needsDown": [
+        "UP_FLOOR",
+        "UP_STAIR",
+        "UP_CORNER_NW",
+        "UP_CORNER_NE",
+        "UP_CORNER_SW",
+        "UP_CORNER_SE",
+        "UP_WALL_N",
+        "UP_WALL_W",
+        "UP_WALL_E",
+        "UP_WALL_S",
+        "UP_G_RUN",
+        "UP_G_PART",
+        "UP_G_TEE_E",
+        "UP_G_TEE_W",
+        "UP_G_STRIP",
+        "UP_G_END_W"
+      ],
+      "offersUp": [],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "PARTITION_V",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "tee-n",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "WALL_W_V",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "tee-e",
+      "needsDown": [
+        "UP_G_TEE_E"
+      ],
+      "offersUp": [
+        "UP_G_TEE_E"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "WALL_N_H",
+        "N": "BOUNDARY",
+        "S": "PARTITION_V",
+        "W": "WALL_N_H"
+      },
+      "id": "tee-s",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "WALL_E_V",
+        "S": "WALL_E_V",
+        "W": "PARTITION_H"
+      },
+      "id": "tee-w",
+      "needsDown": [
+        "UP_G_TEE_W"
+      ],
+      "offersUp": [
+        "UP_G_TEE_W"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "PARTITION_V",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "cross",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "PARTITION_V",
+        "S": "INT_NS",
+        "W": "BOUNDARY"
+      },
+      "id": "end-n",
+      "needsDown": [
+        "UP_G_STRIP"
+      ],
+      "offersUp": [
+        "UP_G_STRIP"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "BOUNDARY"
+      },
+      "id": "end-e",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "PARTITION_V",
+        "W": "BOUNDARY"
+      },
+      "id": "end-s",
+      "needsDown": [
+        "UP_G_STRIP"
+      ],
+      "offersUp": [
+        "UP_G_STRIP"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "PARTITION_H"
+      },
+      "id": "end-w",
+      "needsDown": [
+        "UP_G_STRIP"
+      ],
+      "offersUp": [
+        "UP_G_STRIP"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "BOUNDARY"
+      },
+      "id": "pillar",
+      "needsDown": [
+        "UP_G_STRIP"
+      ],
+      "offersUp": [
+        "UP_G_STRIP"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "PARTITION_H"
+      },
+      "id": "int-ew",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "PARTITION_V",
+        "S": "PARTITION_V",
+        "W": "BOUNDARY"
+      },
+      "id": "int-ns",
+      "needsDown": [
+        "UP_G_STRIP"
+      ],
+      "offersUp": [
+        "UP_G_STRIP"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "PARTITION_V",
+        "S": "INT_NS",
+        "W": "BOUNDARY"
+      },
+      "id": "int-tee-n",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "INT_NS",
+        "S": "PARTITION_V",
+        "W": "PARTITION_H"
+      },
+      "id": "int-tee-s",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "PARTITION_V",
+        "S": "PARTITION_V",
+        "W": "BOUNDARY"
+      },
+      "id": "int-tee-e",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "INT_EW",
+        "N": "PARTITION_V",
+        "S": "WALL_W_V",
+        "W": "BOUNDARY"
+      },
+      "id": "int-tee-w",
+      "needsDown": [
+        "UP_G_END_W"
+      ],
+      "offersUp": [
+        "UP_G_END_W"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "PARTITION_V",
+        "S": "PARTITION_V",
+        "W": "BOUNDARY"
+      },
+      "id": "int-cross",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "PARTITION_H",
+        "N": "INT_NS",
+        "S": "INT_NS",
+        "W": "PARTITION_H"
+      },
+      "id": "int-door-open",
+      "needsDown": [
+        "UP_G_PART"
+      ],
+      "offersUp": [
+        "UP_G_PART"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "RUN_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "RUN_S_H"
+      },
+      "id": "wall-s-p1",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "RUN_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "RUN_S_H"
+      },
+      "id": "wall-s-p2",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "RUN_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "RUN_S_H"
+      },
+      "id": "wall-s-p3",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "door-closed",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "door-open",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "DOOR_DBL_CLOSED_M",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "door-dbl-closed-l",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "DOOR_DBL_CLOSED_M"
+      },
+      "id": "door-dbl-closed-r",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "DOOR_DBL_OPEN_M",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "WALL_S_H"
+      },
+      "id": "door-dbl-open-l",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "WALL_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "DOOR_DBL_OPEN_M"
+      },
+      "id": "door-dbl-open-r",
+      "needsDown": [
+        "UP_G_RUN"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "wall-s-upper",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "wall-s-upper-p1",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "wall-s-upper-p2",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "wall-s-upper-p3",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "WALL_W_V",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "corner-sw-upper",
+      "needsDown": [
+        "UP_G_TEE_E",
+        "UP_CORNER_SW"
+      ],
+      "offersUp": [
+        "UP_G_TEE_E",
+        "UP_CORNER_SW"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "WALL_E_V",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "corner-se-upper",
+      "needsDown": [
+        "UP_G_TEE_W",
+        "UP_CORNER_SE"
+      ],
+      "offersUp": [
+        "UP_G_TEE_W",
+        "UP_CORNER_SE"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "window-s-upper",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "INT_NS",
+        "S": "BOUNDARY",
+        "W": "UPPER_S_H"
+      },
+      "id": "facade-s-upper",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "UPPER_S_H",
+        "N": "PARTITION_V",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "tee-n-upper",
+      "needsDown": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "offersUp": [
+        "UP_G_RUN",
+        "UP_WALL_S"
+      ],
+      "weight": 1
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 0.375,
+      "on": [
+        "meadow",
+        "loam"
+      ],
+      "perTile": 0.035,
+      "prop": "boulder",
+      "spacingTiles": 3,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 0.25,
+      "on": [
+        "meadow",
+        "loam"
+      ],
+      "perTile": 0.05,
+      "prop": "stump",
+      "spacingTiles": 2.25,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.25,
+      "on": [
+        "meadow"
+      ],
+      "perTile": 0.12,
+      "prop": "wildflower-bush",
+      "spacingTiles": 1.5,
+      "tier": "micro"
+    }
+  ],
+  "sockets": {
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "DOOR_DBL_CLOSED_M": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "0b222f7e7af997ec"
+    },
+    "DOOR_DBL_OPEN_M": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "102c8f2ab0376608"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "INT_EW": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "b7d5cfd5fe0c6dad"
+    },
+    "INT_NS": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "PARTITION_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cce37062b5167dca"
+    },
+    "PARTITION_V": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "ROOF_C_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "940d2da5caecde4d"
+    },
+    "ROOF_C_V": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "ROOF_E_V": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "ROOF_N_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cc9ad8c057b03c6c"
+    },
+    "ROOF_S_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "467ef6fd97ecdb49"
+    },
+    "ROOF_W_V": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "RUN_S_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "1641736b5979caeb"
+    },
+    "UPPER_S_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "7dcc933316e407bf"
+    },
+    "UP_AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "UP_CORNER_NE": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "911e705118e9fc55"
+    },
+    "UP_CORNER_NW": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c34b08d9f492435d"
+    },
+    "UP_CORNER_SE": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "911e705118e9fc55"
+    },
+    "UP_CORNER_SW": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c34b08d9f492435d"
+    },
+    "UP_FLOOR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "UP_G_END_W": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "97a7a646d2a56eac"
+    },
+    "UP_G_PART": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "951e769d013ad2a9"
+    },
+    "UP_G_RUN": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "951e769d013ad2a9"
+    },
+    "UP_G_STRIP": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "27732182242c0c08"
+    },
+    "UP_G_TEE_E": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c34b08d9f492435d"
+    },
+    "UP_G_TEE_W": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "911e705118e9fc55"
+    },
+    "UP_STAIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "UP_WALL_E": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "ad7a3a98eb5ae524"
+    },
+    "UP_WALL_N": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "951e769d013ad2a9"
+    },
+    "UP_WALL_S": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "951e769d013ad2a9"
+    },
+    "UP_WALL_W": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "97a7a646d2a56eac"
+    },
+    "WALL_E_V": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "WALL_N_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "1641736b5979caeb"
+    },
+    "WALL_S_H": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "1641736b5979caeb"
+    },
+    "WALL_W_V": {
+      "axis": "NS",
+      "mate": "self"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "timber-cottage-canonical-5x4-crown",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}
