@@ -1,0 +1,4257 @@
+{
+  "decals": [
+    {
+      "blend": "replace",
+      "id": "lotus-inlay",
+      "on": [
+        "sanctuary-flagstone",
+        "sacred-mosaic"
+      ],
+      "ramp": "verdigris"
+    },
+    {
+      "blend": "replace",
+      "id": "sun-medallion",
+      "on": [
+        "sanctuary-flagstone",
+        "sacred-mosaic"
+      ],
+      "ramp": "seal"
+    },
+    {
+      "blend": "replace",
+      "id": "scattered-petals",
+      "on": [
+        "sanctuary-flagstone",
+        "sacred-mosaic"
+      ],
+      "ramp": "petal"
+    },
+    {
+      "blend": "replace",
+      "id": "braided-knot",
+      "on": [
+        "sacred-mosaic"
+      ],
+      "ramp": "verdigris"
+    }
+  ],
+  "modules": [
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "empty",
+      "kind": "empty",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-empty",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-back-w",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-back-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-back-w",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-back-w",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-back-west",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-back-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-back-west",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-back-west",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-back-l",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-back-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-back-l",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-back-l",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-back-r",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-back-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-back-r",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-back-r",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-back-east",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-back-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-back-east",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-back-east",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-back-e",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-back-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-back-e",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-back-e",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-hall-w",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-hall-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-hall-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-hall-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-hall-west",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-hall-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-hall-l",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-hall-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-hall-l",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-hall-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-hall-r",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-hall-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-hall-r",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-hall-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-hall-east",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-hall-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-hall-e",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-hall-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-hall-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-hall-e",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-front-w",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-front-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-front-w",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-front-w",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-front-west",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-front-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-front-west",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-front-west",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-door-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-door-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-front-l",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-front-l",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-door-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-door-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-front-r",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-front-r",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-front-east",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-front-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-front-east",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-front-east",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-base-front-e",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-base-front-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-roof-front-e",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-roof-front-e",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-door-open-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-door-open-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-door-open-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-door-open-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-column-front-west",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-column-front-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-column-back-west",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-column-back-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-inlay-hall-west",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-inlay-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-ridge-hall-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-ridge-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-column-front-east",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-column-front-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-column-back-east",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-column-back-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-inlay-hall-east",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-inlay-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sanctuary-ridge-hall-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-sanctuary",
+      "sheet": "sun-sanctuary-sanctuary-ridge-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    }
+  ],
+  "schema": "run-pixel-pack/1",
+  "sheets": [
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-empty",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-empty-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-empty-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-back-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-back-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-back-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-back-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-back-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-back-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-back-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-back-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-back-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-back-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-back-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-back-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-back-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-back-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-hall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-hall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-hall-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-hall-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-hall-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-hall-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-hall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-hall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-hall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-hall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-door-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-front-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-door-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-front-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-base-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-base-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-roof-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-roof-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-door-open-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-open-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-open-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-door-open-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-open-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-door-open-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-column-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-column-back-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-back-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-back-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-inlay-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-inlay-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-inlay-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-ridge-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-ridge-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-ridge-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-column-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-column-back-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-back-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-column-back-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-inlay-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-inlay-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-inlay-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-sanctuary-sanctuary-ridge-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-ridge-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-sanctuary/sun-sanctuary-sanctuary-ridge-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    }
+  ]
+}

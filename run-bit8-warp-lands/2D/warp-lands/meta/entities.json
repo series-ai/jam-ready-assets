@@ -1,0 +1,1037 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 16,
+        "y": 27
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 6,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            10,
+            9,
+            10,
+            10,
+            9,
+            10
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 12,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "strike"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            8,
+            5,
+            4,
+            8
+          ]
+        },
+        {
+          "block": {
+            "col": 16,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            4,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 19,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            8,
+            20
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "rift-hound",
+      "marginPx": 2,
+      "remains": {
+        "decal": "phase-wake"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/rift-hound/rift-hound-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/rift-hound/rift-hound-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/rift-hound/rift-hound-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/rift-hound/rift-hound-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 27
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 6,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            10,
+            9,
+            10,
+            10,
+            9,
+            10
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "events": [],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 12,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "strike"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            8,
+            5,
+            4,
+            8
+          ]
+        },
+        {
+          "block": {
+            "col": 16,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            4,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 19,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            8,
+            20
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "warp-weaver",
+      "marginPx": 2,
+      "remains": {
+        "decal": "prism-dust"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/warp-weaver/warp-weaver-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/warp-weaver/warp-weaver-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/warp-weaver/warp-weaver-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/warp-weaver/warp-weaver-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            6,
+            6,
+            6,
+            6
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 11
+      },
+      "id": "astral-anomaly",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/astral-anomaly-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/astral-anomaly-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/astral-anomaly-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/astral-anomaly-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 16
+      },
+      "id": "broken-astrolabe",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/broken-astrolabe-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/broken-astrolabe-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/broken-astrolabe-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/broken-astrolabe-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 11
+      },
+      "id": "crystal-obelisk",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/crystal-obelisk-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/crystal-obelisk-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/crystal-obelisk-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/crystal-obelisk-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 17
+      },
+      "id": "dimensional-anchor",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/dimensional-anchor-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/dimensional-anchor-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/dimensional-anchor-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/dimensional-anchor-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 13
+      },
+      "id": "floating-shard-cluster",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/floating-shard-cluster-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/floating-shard-cluster-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/floating-shard-cluster-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/floating-shard-cluster-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 19
+      },
+      "id": "gravity-well-ring",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/gravity-well-ring-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/gravity-well-ring-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/gravity-well-ring-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/gravity-well-ring-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            5,
+            6,
+            5,
+            7
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 11
+      },
+      "id": "phase-brazier",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/phase-brazier-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/phase-brazier-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/phase-brazier-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/phase-brazier-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 17
+      },
+      "id": "rift-crystal-tree",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/rift-crystal-tree-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/rift-crystal-tree-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/rift-crystal-tree-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/rift-crystal-tree-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            8,
+            7,
+            8,
+            7
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 5,
+        "w": 13
+      },
+      "id": "warp-pylon",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/warp-pylon-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/warp-pylon-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/warp-pylon-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/warp-pylon-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 5,
+        "w": 18
+      },
+      "id": "warped-arch",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/warped-arch-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/warped-arch-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/warped-arch-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/warped-arch-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

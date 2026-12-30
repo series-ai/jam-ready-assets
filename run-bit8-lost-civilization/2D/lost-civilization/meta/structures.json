@@ -1,0 +1,3365 @@
+{
+  "decals": [
+    {
+      "blend": "replace",
+      "id": "sun-seal",
+      "on": [
+        "sunken-travertine",
+        "inlaid-terrace"
+      ],
+      "ramp": "gilt"
+    },
+    {
+      "blend": "replace",
+      "id": "ivy-runner",
+      "on": [
+        "sunken-travertine",
+        "inlaid-terrace"
+      ],
+      "ramp": "sprout"
+    },
+    {
+      "blend": "replace",
+      "id": "amphora-shards",
+      "on": [
+        "sunken-travertine",
+        "inlaid-terrace"
+      ],
+      "ramp": "sherd"
+    },
+    {
+      "blend": "replace",
+      "id": "aqueduct-key",
+      "on": [
+        "inlaid-terrace"
+      ],
+      "ramp": "tessera"
+    }
+  ],
+  "modules": [
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "empty",
+      "kind": "empty",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-archive",
+      "sheet": "sun-archive-empty",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-back-w",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-back-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-back-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-back-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-back-middle",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-back-middle",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-back-middle",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-back-middle",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-back-middle-aged",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-back-middle-aged",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-back-middle-aged",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-back-middle-aged",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-back-e",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-back-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-back-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-back-e",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-hall-w",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-hall-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-hall-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-hall-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-hall-middle",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-hall-middle",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-hall-middle",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-hall-middle",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-hall-middle-aged",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-hall-middle-aged",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-hall-middle-aged",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-hall-middle-aged",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-hall-e",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-hall-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-hall-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-hall-e",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-front-w",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-front-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-front-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-front-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "slope-front-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-slope-front-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-front-west",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-front-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-front-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-front-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-front-west-aged",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-front-west-aged",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "slope-front-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-slope-front-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sun-gate-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-sun-gate-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-front-l",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-front-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sun-gate-open-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-sun-gate-open-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sun-gate-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-sun-gate-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-front-r",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-front-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "sun-gate-open-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-sun-gate-open-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-front-east",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-front-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-front-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-front-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-front-east-aged",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-front-east-aged",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "slope-front-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-slope-front-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "archive-front-e",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "sun-archive",
+      "sheet": "sun-archive-archive-front-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "roof-front-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-roof-front-e",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "slope-front-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "sun-archive",
+      "sheet": "sun-archive-slope-front-e",
+      "sortYPx": 7,
+      "steps": 0
+    }
+  ],
+  "schema": "run-pixel-pack/1",
+  "sheets": [
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-empty",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-empty-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-empty-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-back-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-back-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-back-middle",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-middle-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-middle-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-back-middle",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-middle-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-middle-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-back-middle-aged",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-middle-aged-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-middle-aged-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-back-middle-aged",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-middle-aged-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-middle-aged-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-back-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-back-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-back-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-back-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-hall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-hall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-hall-middle",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-middle-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-middle-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-hall-middle",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-middle-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-middle-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-hall-middle-aged",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-middle-aged-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-middle-aged-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-hall-middle-aged",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-middle-aged-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-middle-aged-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-hall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-hall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-hall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-hall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-slope-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-front-west-aged",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-west-aged-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-west-aged-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-slope-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-sun-gate-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-front-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-sun-gate-open-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-open-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-open-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-sun-gate-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-front-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-sun-gate-open-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-open-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-sun-gate-open-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-front-east-aged",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-east-aged-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-east-aged-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-slope-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-archive-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-archive-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-roof-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-roof-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "sun-archive-slope-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/sun-archive/sun-archive-slope-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    }
+  ]
+}

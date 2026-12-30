@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "fae-depths",
+      "cliffs": {
+        "faceSheet": "terrain/fae-depths/fae-depths-cliffs.png",
+        "rampSheet": "terrain/fae-depths/fae-depths-ramps.png",
+        "shadowSheet": "terrain/fae-depths/fae-depths-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "fae-depths",
+      "layers": [
+        {
+          "material": "fae-moss",
+          "ownership": "terrain/fae-depths/fae-depths-fae-moss-owner.png",
+          "sheet": "terrain/fae-depths/fae-depths-fae-moss.png",
+          "variants": 4
+        },
+        {
+          "material": "luminous-cobble",
+          "ownership": "terrain/fae-depths/fae-depths-luminous-cobble-owner.png",
+          "sheet": "terrain/fae-depths/fae-depths-luminous-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "glimmer-pool",
+          "ownership": "terrain/fae-depths/fae-depths-glimmer-pool-owner.png",
+          "sheet": "terrain/fae-depths/fae-depths-glimmer-pool.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "fae-moss",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "moss",
+          "walk": true
+        },
+        {
+          "id": "luminous-cobble",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "cobble",
+          "walk": true
+        },
+        {
+          "id": "glimmer-pool",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "pool",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

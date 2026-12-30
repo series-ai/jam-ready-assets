@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "raided-village",
+      "cliffs": {
+        "faceSheet": "terrain/raided-village/raided-village-cliffs.png",
+        "rampSheet": "terrain/raided-village/raided-village-ramps.png",
+        "shadowSheet": "terrain/raided-village/raided-village-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "raided-village",
+      "layers": [
+        {
+          "material": "scorched-earth",
+          "ownership": "terrain/raided-village/raided-village-scorched-earth-owner.png",
+          "sheet": "terrain/raided-village/raided-village-scorched-earth.png",
+          "variants": 4
+        },
+        {
+          "material": "ash-cobble",
+          "ownership": "terrain/raided-village/raided-village-ash-cobble-owner.png",
+          "sheet": "terrain/raided-village/raided-village-ash-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "soot-creek",
+          "ownership": "terrain/raided-village/raided-village-soot-creek-owner.png",
+          "sheet": "terrain/raided-village/raided-village-soot-creek.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "scorched-earth",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "earth",
+          "walk": true
+        },
+        {
+          "id": "ash-cobble",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "cobble",
+          "walk": true
+        },
+        {
+          "id": "soot-creek",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "creek",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

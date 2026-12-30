@@ -1,0 +1,3904 @@
+{
+  "decals": [
+    {
+      "blend": "replace",
+      "id": "rook-inlay",
+      "on": [
+        "bastion-cobble",
+        "parapet-stone"
+      ],
+      "ramp": "inlay"
+    },
+    {
+      "ageTicks": [
+        360,
+        720
+      ],
+      "blend": "replace",
+      "id": "shot-crater",
+      "on": [
+        "bastion-cobble",
+        "parapet-stone"
+      ],
+      "ramp": "scorch"
+    },
+    {
+      "blend": "replace",
+      "id": "cart-ruts",
+      "on": [
+        "bastion-cobble"
+      ],
+      "ramp": "scorch"
+    },
+    {
+      "blend": "replace",
+      "id": "sentry-compass",
+      "on": [
+        "parapet-stone"
+      ],
+      "ramp": "inlay"
+    }
+  ],
+  "modules": [
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "empty",
+      "kind": "empty",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-empty",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-back-w",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-back-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-back-w",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-back-w",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-back-west",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-back-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-back-west",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-back-west",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-back-l",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-back-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-back-l",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-back-l",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-back-r",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-back-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-back-r",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-back-r",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-back-east",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-back-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-back-east",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-back-east",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-back-e",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-back-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-back-e",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-back-e",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-hall-w",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-hall-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-hall-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-hall-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-hall-west",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-hall-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-hall-l",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-hall-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-hall-l",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-hall-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-hall-r",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-hall-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-hall-r",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-hall-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-hall-east",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-hall-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-hall-e",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-hall-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-hall-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-hall-e",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-front-w",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-front-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-front-w",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-front-w",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-front-west",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-front-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-front-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-front-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-gate-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-gate-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-front-l",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-front-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-gate-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-gate-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-front-r",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-front-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-front-east",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-front-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-front-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-front-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-keep-front-e",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-keep-front-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-crown-front-e",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-crown-front-e",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-gate-open-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-gate-open-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-gate-open-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-gate-open-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-standard-front-west",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-standard-front-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-hatch-hall-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-hatch-hall-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-standard-front-east",
+      "kind": "facade",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-standard-front-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "tower-hatch-hall-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "watch-bastion",
+      "sheet": "watch-bastion-tower-hatch-hall-east",
+      "sortYPx": 7,
+      "steps": 0
+    }
+  ],
+  "schema": "run-pixel-pack/1",
+  "sheets": [
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-empty",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-empty-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-empty-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-back-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-back-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-back-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-back-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-back-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-back-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-back-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-back-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-back-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-back-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-back-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-back-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-back-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-back-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-hall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-hall-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-hall-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-hall-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-hall-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-hall-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-hall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-hall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-hall-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-hall-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-front-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-gate-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-front-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-gate-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-front-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-keep-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-keep-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-crown-front-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-crown-front-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-gate-open-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-open-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-open-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-gate-open-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-open-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-gate-open-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-standard-front-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-standard-front-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-standard-front-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-hatch-hall-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-hatch-hall-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-hatch-hall-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-standard-front-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-standard-front-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-standard-front-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "watch-bastion-tower-hatch-hall-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-hatch-hall-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/watch-bastion/watch-bastion-tower-hatch-hall-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    }
+  ]
+}

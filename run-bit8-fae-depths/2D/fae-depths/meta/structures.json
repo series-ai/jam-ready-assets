@@ -1,0 +1,2835 @@
+{
+  "decals": [
+    {
+      "ageTicks": [
+        180,
+        420
+      ],
+      "blend": "replace",
+      "id": "glowing-spore-rings",
+      "on": [
+        "fae-moss",
+        "luminous-cobble"
+      ],
+      "ramp": "spores"
+    },
+    {
+      "blend": "replace",
+      "id": "crystal-shards",
+      "on": [
+        "fae-moss",
+        "luminous-cobble"
+      ],
+      "ramp": "shards"
+    },
+    {
+      "ageTicks": [
+        300,
+        600
+      ],
+      "blend": "replace",
+      "id": "fallen-petals",
+      "on": [
+        "fae-moss",
+        "luminous-cobble"
+      ],
+      "ramp": "petals"
+    },
+    {
+      "blend": "replace",
+      "id": "mossy-cracks",
+      "on": [
+        "luminous-cobble"
+      ],
+      "ramp": "cracks"
+    }
+  ],
+  "modules": [
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "empty",
+      "kind": "empty",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-empty",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-nw",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-nw",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-nw",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-nw",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-north",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-north",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-north",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-north",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-spine-north-l",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-spine-north-l",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-spine-north-r",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-spine-north-r",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-ne",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-ne",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-ne",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-ne",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-w",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-w",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-w",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-w",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-floor",
+      "kind": "floor",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-floor",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-floor",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-floor",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-spine-floor-l",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-spine-floor-l",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-spine-floor-r",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-spine-floor-r",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-e",
+      "kind": "wall",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-e",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-e",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-e",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-sw",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-sw",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-sw",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-sw",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-west",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-west",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-west",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-west",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-door-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-door-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-l",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-l",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-door-open-l",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-door-open-l",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-door-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-door-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-r",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-r",
+      "sortYPx": 7,
+      "steps": 1
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-door-open-r",
+      "kind": "door",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-door-open-r",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-east",
+      "kind": "window",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-east",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-east",
+      "kind": "roof",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "horizontal",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-east",
+      "sortYPx": 7,
+      "steps": 0
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-se",
+      "kind": "corner",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": true,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": true,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-dither",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-se",
+      "sortYPx": 7,
+      "steps": 2
+    },
+    {
+      "cells": {
+        "d": 1,
+        "w": 1
+      },
+      "id": "fae-roof-se",
+      "kind": "canopy",
+      "lifecycle": [
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 0,
+          "name": "site"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 1,
+          "name": "frame"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 0,
+          "frame": 2,
+          "name": "complete"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 1,
+          "frame": 3,
+          "name": "damaged"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 2,
+          "frame": 4,
+          "name": "ruined"
+        },
+        {
+          "blocksMove": false,
+          "blocksSight": false,
+          "damageRank": 3,
+          "frame": 5,
+          "name": "rubble"
+        }
+      ],
+      "plane": "vertical",
+      "reveal": "cutaway-hide",
+      "set": "fae-pavilion",
+      "sheet": "fae-pavilion-fae-roof-se",
+      "sortYPx": 7,
+      "steps": 1
+    }
+  ],
+  "schema": "run-pixel-pack/1",
+  "sheets": [
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-empty",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-empty-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-empty-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-nw",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-nw-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-nw-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-nw",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-nw-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-nw-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-north",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-north-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-north-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-north",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-north-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-north-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-spine-north-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-north-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-north-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-spine-north-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-north-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-north-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-ne",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-ne-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-ne-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-ne",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-ne-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-ne-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-w",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-w-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-w-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-floor",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-floor-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-floor-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-floor",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-floor-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-floor-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-spine-floor-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-floor-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-floor-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-spine-floor-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-floor-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-spine-floor-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-e",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-e-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-e-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-sw",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-sw-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-sw-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-sw",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-sw-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-sw-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-west",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-west-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-west-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-door-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-door-open-l",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-open-l-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-open-l-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-door-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-door-open-r",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-open-r-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-door-open-r-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 7
+      },
+      "cell": {
+        "h": 8,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-east",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-east-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-east-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 23
+      },
+      "cell": {
+        "h": 24,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-se",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-se-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-se-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 0,
+        "y": 15
+      },
+      "cell": {
+        "h": 16,
+        "w": 8
+      },
+      "frames": 6,
+      "id": "fae-pavilion-fae-roof-se",
+      "marginPx": 0,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-se-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "structures/fae-pavilion/fae-pavilion-fae-roof-se-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        }
+      ]
+    }
+  ]
+}

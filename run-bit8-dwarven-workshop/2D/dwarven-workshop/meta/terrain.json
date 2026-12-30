@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "dwarven-workshop",
+      "cliffs": {
+        "faceSheet": "terrain/dwarven-workshop/dwarven-workshop-cliffs.png",
+        "rampSheet": "terrain/dwarven-workshop/dwarven-workshop-ramps.png",
+        "shadowSheet": "terrain/dwarven-workshop/dwarven-workshop-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "dwarven-workshop",
+      "layers": [
+        {
+          "material": "foundry-flagstone",
+          "ownership": "terrain/dwarven-workshop/dwarven-workshop-foundry-flagstone-owner.png",
+          "sheet": "terrain/dwarven-workshop/dwarven-workshop-foundry-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "brass-grate-floor",
+          "ownership": "terrain/dwarven-workshop/dwarven-workshop-brass-grate-floor-owner.png",
+          "sheet": "terrain/dwarven-workshop/dwarven-workshop-brass-grate-floor.png",
+          "variants": 4
+        },
+        {
+          "material": "quench-channel",
+          "ownership": "terrain/dwarven-workshop/dwarven-workshop-quench-channel-owner.png",
+          "sheet": "terrain/dwarven-workshop/dwarven-workshop-quench-channel.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "foundry-flagstone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "flagstone",
+          "walk": true
+        },
+        {
+          "id": "brass-grate-floor",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "grate",
+          "walk": true
+        },
+        {
+          "id": "quench-channel",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "channel",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "back",
+        "N": "BOUNDARY",
+        "S": "left",
+        "W": "BOUNDARY"
+      },
+      "id": "palisade-nw-plain",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-nw"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-back",
+        "N": "BOUNDARY",
+        "S": "crown-left",
+        "W": "BOUNDARY"
+      },
+      "id": "crown-nw",
+      "max": 1,
+      "needsDown": [
+        "cap-nw"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "back",
+        "N": "BOUNDARY",
+        "S": "inside",
+        "W": "back"
+      },
+      "id": "palisade-n-plain",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-n"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-back",
+        "N": "BOUNDARY",
+        "S": "crown-inside",
+        "W": "crown-back"
+      },
+      "id": "crown-n",
+      "needsDown": [
+        "cap-n"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "back",
+        "N": "BOUNDARY",
+        "S": "inside",
+        "W": "back"
+      },
+      "id": "palisade-n-window",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-n"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "back",
+        "N": "BOUNDARY",
+        "S": "inside",
+        "W": "back"
+      },
+      "id": "palisade-n-banner",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-n"
+      ],
+      "weight": 12
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "right",
+        "W": "back"
+      },
+      "id": "palisade-ne-plain",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-ne"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "crown-right",
+        "W": "crown-back"
+      },
+      "id": "crown-ne",
+      "max": 1,
+      "needsDown": [
+        "cap-ne"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "floor",
+        "N": "left",
+        "S": "left",
+        "W": "BOUNDARY"
+      },
+      "id": "palisade-w-plain",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-floor",
+        "N": "crown-left",
+        "S": "crown-left",
+        "W": "BOUNDARY"
+      },
+      "id": "crown-w",
+      "needsDown": [
+        "cap-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "floor",
+        "N": "inside",
+        "S": "inside",
+        "W": "floor"
+      },
+      "id": "soot-floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-c"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-floor",
+        "N": "crown-inside",
+        "S": "crown-inside",
+        "W": "crown-floor"
+      },
+      "id": "crown-c",
+      "needsDown": [
+        "cap-c"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "right",
+        "S": "right",
+        "W": "floor"
+      },
+      "id": "palisade-e-plain",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "crown-right",
+        "S": "crown-right",
+        "W": "crown-floor"
+      },
+      "id": "crown-e",
+      "needsDown": [
+        "cap-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "left",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "palisade-sw-plain",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-sw"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-west",
+        "N": "crown-left",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "crown-sw",
+      "max": 1,
+      "needsDown": [
+        "cap-sw"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "palisade-west-plain",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-west",
+        "N": "crown-inside",
+        "S": "BOUNDARY",
+        "W": "crown-west"
+      },
+      "id": "crown-west",
+      "needsDown": [
+        "cap-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "palisade-west-window",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-west"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "west",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "palisade-west-banner",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-west"
+      ],
+      "weight": 12
+    },
+    {
+      "faces": {
+        "E": "closed",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "war-gate-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-gate-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-closed",
+        "N": "crown-inside",
+        "S": "BOUNDARY",
+        "W": "crown-west"
+      },
+      "id": "crown-gate-l",
+      "max": 1,
+      "needsDown": [
+        "cap-gate-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "open",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "west"
+      },
+      "id": "war-gate-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-gate-l"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "closed"
+      },
+      "id": "war-gate-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-gate-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-east",
+        "N": "crown-inside",
+        "S": "BOUNDARY",
+        "W": "crown-closed"
+      },
+      "id": "crown-gate-r",
+      "max": 1,
+      "needsDown": [
+        "cap-gate-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "open"
+      },
+      "id": "war-gate-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-gate-r"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "palisade-east-plain",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "crown-east",
+        "N": "crown-inside",
+        "S": "BOUNDARY",
+        "W": "crown-east"
+      },
+      "id": "crown-east",
+      "needsDown": [
+        "cap-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "palisade-east-window",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-east"
+      ],
+      "weight": 32
+    },
+    {
+      "faces": {
+        "E": "east",
+        "N": "inside",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "palisade-east-banner",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-east"
+      ],
+      "weight": 12
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "right",
+        "S": "BOUNDARY",
+        "W": "east"
+      },
+      "id": "palisade-se-plain",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "cap-se"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "crown-right",
+        "S": "BOUNDARY",
+        "W": "crown-east"
+      },
+      "id": "crown-se",
+      "max": 1,
+      "needsDown": [
+        "cap-se"
+      ],
+      "offersUp": [],
+      "weight": 64
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "red-steppe"
+      ],
+      "perTile": 0.01,
+      "prop": "hide-tent",
+      "spacingTiles": 7,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "red-steppe"
+      ],
+      "perTile": 0.015,
+      "prop": "banner-pike",
+      "spacingTiles": 5,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "trampled-mud"
+      ],
+      "perTile": 0.01,
+      "prop": "skull-brazier",
+      "spacingTiles": 6,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "red-steppe",
+        "trampled-mud"
+      ],
+      "perTile": 0.012,
+      "prop": "weapon-pile",
+      "spacingTiles": 4,
+      "tier": "micro"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "back": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e38ffd9d04f96065"
+    },
+    "cap-c": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "cap-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "8f7d66c22361c116"
+    },
+    "cap-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "58c83e0be7662831"
+    },
+    "cap-gate-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "a6a181ed0ea6e6a1"
+    },
+    "cap-gate-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "37e587c58918e339"
+    },
+    "cap-n": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "58c83e0be7662831"
+    },
+    "cap-ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c3b3ad2cc2cbbb76"
+    },
+    "cap-nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "351ee8fecbd2afba"
+    },
+    "cap-se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c3b3ad2cc2cbbb76"
+    },
+    "cap-sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "351ee8fecbd2afba"
+    },
+    "cap-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "f3ce39feb23fb3c0"
+    },
+    "cap-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "58c83e0be7662831"
+    },
+    "closed": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "664c9f7af2a4dfd2"
+    },
+    "crown-back": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ecb4ec1f39810335"
+    },
+    "crown-closed": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "952f70ff1d12bb97"
+    },
+    "crown-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "0c72739bed7b68e5"
+    },
+    "crown-floor": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "10321c4eefb0f966"
+    },
+    "crown-inside": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "crown-left": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "crown-right": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "crown-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "0c72739bed7b68e5"
+    },
+    "east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e38ffd9d04f96065"
+    },
+    "floor": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8a950d4211372420"
+    },
+    "inside": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "left": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "open": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3ce94f7b09889fcf"
+    },
+    "right": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e38ffd9d04f96065"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "war-hall-canonical-6x4",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

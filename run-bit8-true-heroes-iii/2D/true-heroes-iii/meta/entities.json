@@ -1,0 +1,1565 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "smash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "artificer",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/artificer/artificer-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/artificer/artificer-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/artificer/artificer-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/artificer/artificer-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "assassin",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/assassin/assassin-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/assassin/assassin-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/assassin/assassin-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/assassin/assassin-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "chop"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "beastmaster",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/beastmaster/beastmaster-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/beastmaster/beastmaster-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/beastmaster/beastmaster-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/beastmaster/beastmaster-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "cast"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "chronomancer",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/chronomancer/chronomancer-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/chronomancer/chronomancer-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/chronomancer/chronomancer-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/chronomancer/chronomancer-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "shoot"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "musketeer",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/musketeer/musketeer-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/musketeer/musketeer-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/musketeer/musketeer-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/musketeer/musketeer-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "pirate",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/pirate/pirate-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/pirate/pirate-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/pirate/pirate-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/pirate/pirate-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "slash"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "samurai",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/samurai/samurai-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/samurai/samurai-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/samurai/samurai-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/samurai/samurai-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "cast"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "shaman",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/shaman/shaman-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/shaman/shaman-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/shaman/shaman-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/shaman/shaman-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "thrust"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 6
+      },
+      "id": "swashbuckler",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/swashbuckler/swashbuckler-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/swashbuckler/swashbuckler-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/swashbuckler/swashbuckler-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/swashbuckler/swashbuckler-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 24
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            25,
+            9,
+            4,
+            16
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "thrust"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            7,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            5,
+            6,
+            7,
+            24
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "valkyrie",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/valkyrie/valkyrie-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/valkyrie/valkyrie-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/valkyrie/valkyrie-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/valkyrie/valkyrie-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

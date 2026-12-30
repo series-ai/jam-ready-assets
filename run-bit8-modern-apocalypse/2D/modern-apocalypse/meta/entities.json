@@ -1,0 +1,1042 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 16,
+        "y": 27
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            19,
+            13,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "strike"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            9,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            4,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            8,
+            20
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "raider",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash-print"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/raider/raider-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/raider/raider-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/raider/raider-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/raider/raider-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 27
+      },
+      "archetype": "actor",
+      "cell": {
+        "h": 32,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            19,
+            13,
+            16,
+            12
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 0,
+              "name": "footstep"
+            },
+            {
+              "frame": 3,
+              "name": "footstep"
+            }
+          ],
+          "frames": 6,
+          "loop": "loop",
+          "name": "walk",
+          "stridePx256": 2048,
+          "ticks": [
+            6,
+            5,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "events": [
+            {
+              "frame": 1,
+              "name": "strike"
+            }
+          ],
+          "frames": 4,
+          "loop": "once",
+          "name": "attack",
+          "ticks": [
+            9,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "block": {
+            "col": 14,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 3,
+          "loop": "once",
+          "name": "hit",
+          "ticks": [
+            4,
+            4,
+            7
+          ]
+        },
+        {
+          "block": {
+            "col": 17,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "hold",
+          "name": "death",
+          "ticks": [
+            6,
+            7,
+            8,
+            20
+          ]
+        }
+      ],
+      "dirs": "d8",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "survivor",
+      "marginPx": 2,
+      "remains": {
+        "decal": "ash-print"
+      },
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "characters/survivor/survivor-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/survivor/survivor-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "characters/survivor/survivor-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "characters/survivor/survivor-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 2,
+        "w": 23
+      },
+      "id": "barbed-wire-fence",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/barbed-wire-fence-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/barbed-wire-fence-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/barbed-wire-fence-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/barbed-wire-fence-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            6,
+            4,
+            6,
+            5
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 9
+      },
+      "id": "burn-barrel",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/burn-barrel-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/burn-barrel-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/burn-barrel-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/burn-barrel-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 24
+      },
+      "id": "collapsed-billboard",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/collapsed-billboard-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/collapsed-billboard-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/collapsed-billboard-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/collapsed-billboard-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 5,
+        "y": 29
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 32,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            38,
+            4,
+            7,
+            5
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 5
+      },
+      "id": "flicker-streetlight",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/flicker-streetlight-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/flicker-streetlight-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/flicker-streetlight-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/flicker-streetlight-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 4,
+          "loop": "loop",
+          "name": "idle",
+          "ticks": [
+            7,
+            6,
+            7,
+            6
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "hazard-beacon",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/hazard-beacon-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/hazard-beacon-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/hazard-beacon-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/hazard-beacon-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 4,
+        "w": 8
+      },
+      "id": "roadblock-cone",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/roadblock-cone-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/roadblock-cone-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/roadblock-cone-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/roadblock-cone-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 13
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 16,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 22
+      },
+      "id": "sandbag-barricade",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/sandbag-barricade-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/sandbag-barricade-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/sandbag-barricade-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/sandbag-barricade-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 7,
+        "w": 15
+      },
+      "id": "supply-crate-rust",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/supply-crate-rust-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/supply-crate-rust-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/supply-crate-rust-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/supply-crate-rust-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 8,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 16
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 6,
+        "w": 10
+      },
+      "id": "water-drum-rain",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/water-drum-rain-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/water-drum-rain-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/water-drum-rain-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/water-drum-rain-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 16,
+        "y": 21
+      },
+      "archetype": "prop",
+      "cell": {
+        "h": 24,
+        "w": 32
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "idle",
+          "ticks": [
+            60
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": true,
+        "h": 8,
+        "w": 26
+      },
+      "id": "wrecked-sedan",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "props/wrecked-sedan-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/wrecked-sedan-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "props/wrecked-sedan-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "props/wrecked-sedan-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

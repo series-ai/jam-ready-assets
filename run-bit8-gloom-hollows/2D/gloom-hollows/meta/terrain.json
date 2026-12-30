@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "gloom-hollows",
+      "cliffs": {
+        "faceSheet": "terrain/gloom-hollows/gloom-hollows-cliffs.png",
+        "rampSheet": "terrain/gloom-hollows/gloom-hollows-ramps.png",
+        "shadowSheet": "terrain/gloom-hollows/gloom-hollows-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "gloom-hollows",
+      "layers": [
+        {
+          "material": "hollow-peat",
+          "ownership": "terrain/gloom-hollows/gloom-hollows-hollow-peat-owner.png",
+          "sheet": "terrain/gloom-hollows/gloom-hollows-hollow-peat.png",
+          "variants": 4
+        },
+        {
+          "material": "root-trail",
+          "ownership": "terrain/gloom-hollows/gloom-hollows-root-trail-owner.png",
+          "sheet": "terrain/gloom-hollows/gloom-hollows-root-trail.png",
+          "variants": 4
+        },
+        {
+          "material": "mist-mire",
+          "ownership": "terrain/gloom-hollows/gloom-hollows-mist-mire-owner.png",
+          "sheet": "terrain/gloom-hollows/gloom-hollows-mist-mire.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "hollow-peat",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "peat",
+          "walk": true
+        },
+        {
+          "id": "root-trail",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "root",
+          "walk": true
+        },
+        {
+          "id": "mist-mire",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "mire",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

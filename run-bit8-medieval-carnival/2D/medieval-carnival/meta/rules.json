@@ -1,0 +1,917 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "stall-back-west",
+        "N": "BOUNDARY",
+        "S": "stall-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "tent-stall-back-w",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-back-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-back-west",
+        "N": "BOUNDARY",
+        "S": "roof-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "tent-roof-back-w",
+      "needsDown": [
+        "pole-back-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-back-west",
+        "N": "BOUNDARY",
+        "S": "stall-ns-west",
+        "W": "stall-back-west"
+      },
+      "id": "tent-stall-back-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-back-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-back-west",
+        "N": "BOUNDARY",
+        "S": "roof-ns-west",
+        "W": "roof-back-west"
+      },
+      "id": "tent-roof-back-west",
+      "needsDown": [
+        "pole-back-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-back-joint",
+        "N": "BOUNDARY",
+        "S": "stall-ns-l",
+        "W": "stall-back-west"
+      },
+      "id": "tent-stall-back-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-back-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-back-joint",
+        "N": "BOUNDARY",
+        "S": "roof-ns-l",
+        "W": "roof-back-west"
+      },
+      "id": "tent-roof-back-l",
+      "needsDown": [
+        "pole-back-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-back-east",
+        "N": "BOUNDARY",
+        "S": "stall-ns-r",
+        "W": "stall-back-joint"
+      },
+      "id": "tent-stall-back-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-back-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-back-east",
+        "N": "BOUNDARY",
+        "S": "roof-ns-r",
+        "W": "roof-back-joint"
+      },
+      "id": "tent-roof-back-r",
+      "needsDown": [
+        "pole-back-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-back-east",
+        "N": "BOUNDARY",
+        "S": "stall-ns-east",
+        "W": "stall-back-east"
+      },
+      "id": "tent-stall-back-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-back-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-back-east",
+        "N": "BOUNDARY",
+        "S": "roof-ns-east",
+        "W": "roof-back-east"
+      },
+      "id": "tent-roof-back-east",
+      "needsDown": [
+        "pole-back-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "stall-ns-e",
+        "W": "stall-back-east"
+      },
+      "id": "tent-stall-back-e",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-back-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "roof-ns-e",
+        "W": "roof-back-east"
+      },
+      "id": "tent-roof-back-e",
+      "needsDown": [
+        "pole-back-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-hall-west",
+        "N": "stall-ns-w",
+        "S": "stall-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "tent-stall-hall-w",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-hall-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-hall-west",
+        "N": "roof-ns-w",
+        "S": "roof-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "tent-roof-hall-w",
+      "needsDown": [
+        "pole-hall-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-hall-west",
+        "N": "stall-ns-west",
+        "S": "stall-ns-west",
+        "W": "stall-hall-west"
+      },
+      "id": "tent-stall-hall-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-hall-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-hall-west",
+        "N": "roof-ns-west",
+        "S": "roof-ns-west",
+        "W": "roof-hall-west"
+      },
+      "id": "tent-roof-hall-west",
+      "needsDown": [
+        "pole-hall-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-hall-joint",
+        "N": "stall-ns-l",
+        "S": "stall-ns-l",
+        "W": "stall-hall-west"
+      },
+      "id": "tent-stall-hall-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-hall-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-hall-joint",
+        "N": "roof-ns-l",
+        "S": "roof-ns-l",
+        "W": "roof-hall-west"
+      },
+      "id": "tent-roof-hall-l",
+      "needsDown": [
+        "pole-hall-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-hall-east",
+        "N": "stall-ns-r",
+        "S": "stall-ns-r",
+        "W": "stall-hall-joint"
+      },
+      "id": "tent-stall-hall-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-hall-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-hall-east",
+        "N": "roof-ns-r",
+        "S": "roof-ns-r",
+        "W": "roof-hall-joint"
+      },
+      "id": "tent-roof-hall-r",
+      "needsDown": [
+        "pole-hall-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-hall-east",
+        "N": "stall-ns-east",
+        "S": "stall-ns-east",
+        "W": "stall-hall-east"
+      },
+      "id": "tent-stall-hall-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-hall-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-hall-east",
+        "N": "roof-ns-east",
+        "S": "roof-ns-east",
+        "W": "roof-hall-east"
+      },
+      "id": "tent-roof-hall-east",
+      "needsDown": [
+        "pole-hall-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "stall-ns-e",
+        "S": "stall-ns-e",
+        "W": "stall-hall-east"
+      },
+      "id": "tent-stall-hall-e",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-hall-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "roof-ns-e",
+        "S": "roof-ns-e",
+        "W": "roof-hall-east"
+      },
+      "id": "tent-roof-hall-e",
+      "needsDown": [
+        "pole-hall-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-front-west",
+        "N": "stall-ns-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "tent-stall-front-w",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-west",
+        "N": "roof-ns-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "tent-roof-front-w",
+      "needsDown": [
+        "pole-front-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-front-west",
+        "N": "stall-ns-west",
+        "S": "BOUNDARY",
+        "W": "stall-front-west"
+      },
+      "id": "tent-stall-front-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-west",
+        "N": "roof-ns-west",
+        "S": "BOUNDARY",
+        "W": "roof-front-west"
+      },
+      "id": "tent-roof-front-west",
+      "needsDown": [
+        "pole-front-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-front-joint",
+        "N": "stall-ns-l",
+        "S": "BOUNDARY",
+        "W": "stall-front-west"
+      },
+      "id": "tent-flap-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-joint",
+        "N": "roof-ns-l",
+        "S": "BOUNDARY",
+        "W": "roof-front-west"
+      },
+      "id": "tent-roof-front-l",
+      "needsDown": [
+        "pole-front-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-front-east",
+        "N": "stall-ns-r",
+        "S": "BOUNDARY",
+        "W": "stall-front-joint"
+      },
+      "id": "tent-flap-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-east",
+        "N": "roof-ns-r",
+        "S": "BOUNDARY",
+        "W": "roof-front-joint"
+      },
+      "id": "tent-roof-front-r",
+      "needsDown": [
+        "pole-front-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-front-east",
+        "N": "stall-ns-east",
+        "S": "BOUNDARY",
+        "W": "stall-front-east"
+      },
+      "id": "tent-stall-front-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-east",
+        "N": "roof-ns-east",
+        "S": "BOUNDARY",
+        "W": "roof-front-east"
+      },
+      "id": "tent-roof-front-east",
+      "needsDown": [
+        "pole-front-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "stall-ns-e",
+        "S": "BOUNDARY",
+        "W": "stall-front-east"
+      },
+      "id": "tent-stall-front-e",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "roof-ns-e",
+        "S": "BOUNDARY",
+        "W": "roof-front-east"
+      },
+      "id": "tent-roof-front-e",
+      "needsDown": [
+        "pole-front-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "stall-front-open",
+        "N": "stall-ns-l",
+        "S": "BOUNDARY",
+        "W": "stall-front-west"
+      },
+      "id": "tent-flap-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-l"
+      ],
+      "weight": 18
+    },
+    {
+      "faces": {
+        "E": "stall-front-east",
+        "N": "stall-ns-r",
+        "S": "BOUNDARY",
+        "W": "stall-front-open"
+      },
+      "id": "tent-flap-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "pole-front-r"
+      ],
+      "weight": 18
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "fairground-turf"
+      ],
+      "perTile": 0.007,
+      "prop": "ribbon-maypole",
+      "spacingTiles": 9,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "fairground-turf"
+      ],
+      "perTile": 0.01,
+      "prop": "prize-booth",
+      "spacingTiles": 7,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "fairground-turf"
+      ],
+      "perTile": 0.015,
+      "prop": "target-archery",
+      "spacingTiles": 5,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "sawdust-midway"
+      ],
+      "perTile": 0.012,
+      "prop": "fortune-lantern",
+      "spacingTiles": 5,
+      "tier": "medium"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "pole-back-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "553d08b415ac9890"
+    },
+    "pole-back-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "f2c9775dbd8531d9"
+    },
+    "pole-back-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "f2c9775dbd8531d9"
+    },
+    "pole-back-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "f2c9775dbd8531d9"
+    },
+    "pole-back-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "11c7650cc7785e54"
+    },
+    "pole-back-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "f2c9775dbd8531d9"
+    },
+    "pole-front-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "24f6f7c2b8d4cb88"
+    },
+    "pole-front-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "24f6f7c2b8d4cb88"
+    },
+    "pole-front-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "24f6f7c2b8d4cb88"
+    },
+    "pole-front-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "24f6f7c2b8d4cb88"
+    },
+    "pole-front-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "24f6f7c2b8d4cb88"
+    },
+    "pole-front-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "24f6f7c2b8d4cb88"
+    },
+    "pole-hall-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "5c81acb33c1370db"
+    },
+    "pole-hall-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "pole-hall-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "pole-hall-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "pole-hall-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "027253ad0b4c4de7"
+    },
+    "pole-hall-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "roof-back-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "758c667eec915a5a"
+    },
+    "roof-back-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e64b485cfeb7f822"
+    },
+    "roof-back-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "758c667eec915a5a"
+    },
+    "roof-front-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "2e059e028929d118"
+    },
+    "roof-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "d66e5822645f2856"
+    },
+    "roof-front-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cbd56ac4639045cc"
+    },
+    "roof-hall-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "a740f3a583bd75e9"
+    },
+    "roof-hall-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "83aa80c59ffd7cb1"
+    },
+    "roof-hall-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "d7c8b1b5c26083e9"
+    },
+    "roof-ns-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-ns-east": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-ns-l": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-ns-r": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-ns-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-ns-west": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "stall-back-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f7569cdeb7dae85a"
+    },
+    "stall-back-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f7569cdeb7dae85a"
+    },
+    "stall-back-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f7569cdeb7dae85a"
+    },
+    "stall-front-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "fe4e714064df0934"
+    },
+    "stall-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "afd14f98a48c5d66"
+    },
+    "stall-front-open": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "fe5c9780bde44fae"
+    },
+    "stall-front-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "fe4e714064df0934"
+    },
+    "stall-hall-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "af64b1f61af6eb60"
+    },
+    "stall-hall-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "af64b1f61af6eb60"
+    },
+    "stall-hall-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "af64b1f61af6eb60"
+    },
+    "stall-ns-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "stall-ns-east": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "stall-ns-l": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "stall-ns-r": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "stall-ns-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "stall-ns-west": {
+      "axis": "NS",
+      "mate": "self"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "pavilion-6x3",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

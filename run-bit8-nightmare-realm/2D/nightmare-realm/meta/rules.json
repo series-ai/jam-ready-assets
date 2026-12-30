@@ -1,0 +1,917 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "wall-apse-west",
+        "N": "BOUNDARY",
+        "S": "wall-aisle-w",
+        "W": "BOUNDARY"
+      },
+      "id": "cathedral-wall-apse-w",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-apse-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-apse-west",
+        "N": "BOUNDARY",
+        "S": "roof-aisle-w",
+        "W": "BOUNDARY"
+      },
+      "id": "cathedral-roof-apse-w",
+      "needsDown": [
+        "rib-apse-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-apse-west",
+        "N": "BOUNDARY",
+        "S": "wall-aisle-west",
+        "W": "wall-apse-west"
+      },
+      "id": "cathedral-wall-apse-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-apse-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-apse-west",
+        "N": "BOUNDARY",
+        "S": "roof-aisle-west",
+        "W": "roof-apse-west"
+      },
+      "id": "cathedral-roof-apse-west",
+      "needsDown": [
+        "rib-apse-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-apse-joint",
+        "N": "BOUNDARY",
+        "S": "wall-aisle-l",
+        "W": "wall-apse-west"
+      },
+      "id": "cathedral-wall-apse-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-apse-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-apse-joint",
+        "N": "BOUNDARY",
+        "S": "roof-aisle-l",
+        "W": "roof-apse-west"
+      },
+      "id": "cathedral-roof-apse-l",
+      "needsDown": [
+        "rib-apse-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-apse-east",
+        "N": "BOUNDARY",
+        "S": "wall-aisle-r",
+        "W": "wall-apse-joint"
+      },
+      "id": "cathedral-wall-apse-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-apse-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-apse-east",
+        "N": "BOUNDARY",
+        "S": "roof-aisle-r",
+        "W": "roof-apse-joint"
+      },
+      "id": "cathedral-roof-apse-r",
+      "needsDown": [
+        "rib-apse-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-apse-east",
+        "N": "BOUNDARY",
+        "S": "wall-aisle-east",
+        "W": "wall-apse-east"
+      },
+      "id": "cathedral-wall-apse-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-apse-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-apse-east",
+        "N": "BOUNDARY",
+        "S": "roof-aisle-east",
+        "W": "roof-apse-east"
+      },
+      "id": "cathedral-roof-apse-east",
+      "needsDown": [
+        "rib-apse-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "wall-aisle-e",
+        "W": "wall-apse-east"
+      },
+      "id": "cathedral-wall-apse-e",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-apse-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "roof-aisle-e",
+        "W": "roof-apse-east"
+      },
+      "id": "cathedral-roof-apse-e",
+      "needsDown": [
+        "rib-apse-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-nave-west",
+        "N": "wall-aisle-w",
+        "S": "wall-aisle-w",
+        "W": "BOUNDARY"
+      },
+      "id": "cathedral-wall-nave-w",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-nave-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-nave-west",
+        "N": "roof-aisle-w",
+        "S": "roof-aisle-w",
+        "W": "BOUNDARY"
+      },
+      "id": "cathedral-roof-nave-w",
+      "needsDown": [
+        "rib-nave-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-nave-west",
+        "N": "wall-aisle-west",
+        "S": "wall-aisle-west",
+        "W": "wall-nave-west"
+      },
+      "id": "cathedral-wall-nave-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-nave-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-nave-west",
+        "N": "roof-aisle-west",
+        "S": "roof-aisle-west",
+        "W": "roof-nave-west"
+      },
+      "id": "cathedral-roof-nave-west",
+      "needsDown": [
+        "rib-nave-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-nave-joint",
+        "N": "wall-aisle-l",
+        "S": "wall-aisle-l",
+        "W": "wall-nave-west"
+      },
+      "id": "cathedral-wall-nave-l",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-nave-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-nave-joint",
+        "N": "roof-aisle-l",
+        "S": "roof-aisle-l",
+        "W": "roof-nave-west"
+      },
+      "id": "cathedral-roof-nave-l",
+      "needsDown": [
+        "rib-nave-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-nave-east",
+        "N": "wall-aisle-r",
+        "S": "wall-aisle-r",
+        "W": "wall-nave-joint"
+      },
+      "id": "cathedral-wall-nave-r",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-nave-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-nave-east",
+        "N": "roof-aisle-r",
+        "S": "roof-aisle-r",
+        "W": "roof-nave-joint"
+      },
+      "id": "cathedral-roof-nave-r",
+      "needsDown": [
+        "rib-nave-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-nave-east",
+        "N": "wall-aisle-east",
+        "S": "wall-aisle-east",
+        "W": "wall-nave-east"
+      },
+      "id": "cathedral-wall-nave-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-nave-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-nave-east",
+        "N": "roof-aisle-east",
+        "S": "roof-aisle-east",
+        "W": "roof-nave-east"
+      },
+      "id": "cathedral-roof-nave-east",
+      "needsDown": [
+        "rib-nave-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "wall-aisle-e",
+        "S": "wall-aisle-e",
+        "W": "wall-nave-east"
+      },
+      "id": "cathedral-wall-nave-e",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-nave-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "roof-aisle-e",
+        "S": "roof-aisle-e",
+        "W": "roof-nave-east"
+      },
+      "id": "cathedral-roof-nave-e",
+      "needsDown": [
+        "rib-nave-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-front-west",
+        "N": "wall-aisle-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "cathedral-wall-front-w",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-w"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-west",
+        "N": "roof-aisle-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "cathedral-roof-front-w",
+      "needsDown": [
+        "rib-front-w"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-front-west",
+        "N": "wall-aisle-west",
+        "S": "BOUNDARY",
+        "W": "wall-front-west"
+      },
+      "id": "cathedral-wall-front-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-west"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-west",
+        "N": "roof-aisle-west",
+        "S": "BOUNDARY",
+        "W": "roof-front-west"
+      },
+      "id": "cathedral-roof-front-west",
+      "needsDown": [
+        "rib-front-west"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-front-joint",
+        "N": "wall-aisle-l",
+        "S": "BOUNDARY",
+        "W": "wall-front-west"
+      },
+      "id": "maw-door-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-l"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-joint",
+        "N": "roof-aisle-l",
+        "S": "BOUNDARY",
+        "W": "roof-front-west"
+      },
+      "id": "cathedral-roof-front-l",
+      "needsDown": [
+        "rib-front-l"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-front-east",
+        "N": "wall-aisle-r",
+        "S": "BOUNDARY",
+        "W": "wall-front-joint"
+      },
+      "id": "maw-door-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-r"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-east",
+        "N": "roof-aisle-r",
+        "S": "BOUNDARY",
+        "W": "roof-front-joint"
+      },
+      "id": "cathedral-roof-front-r",
+      "needsDown": [
+        "rib-front-r"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "wall-front-east",
+        "N": "wall-aisle-east",
+        "S": "BOUNDARY",
+        "W": "wall-front-east"
+      },
+      "id": "cathedral-wall-front-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-east"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "roof-front-east",
+        "N": "roof-aisle-east",
+        "S": "BOUNDARY",
+        "W": "roof-front-east"
+      },
+      "id": "cathedral-roof-front-east",
+      "needsDown": [
+        "rib-front-east"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "wall-aisle-e",
+        "S": "BOUNDARY",
+        "W": "wall-front-east"
+      },
+      "id": "cathedral-wall-front-e",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-e"
+      ],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "roof-aisle-e",
+        "S": "BOUNDARY",
+        "W": "roof-front-east"
+      },
+      "id": "cathedral-roof-front-e",
+      "needsDown": [
+        "rib-front-e"
+      ],
+      "offersUp": [],
+      "weight": 64
+    },
+    {
+      "faces": {
+        "E": "open-front-joint",
+        "N": "wall-aisle-l",
+        "S": "BOUNDARY",
+        "W": "wall-front-west"
+      },
+      "id": "maw-door-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-l"
+      ],
+      "weight": 16
+    },
+    {
+      "faces": {
+        "E": "wall-front-east",
+        "N": "wall-aisle-r",
+        "S": "BOUNDARY",
+        "W": "open-front-joint"
+      },
+      "id": "maw-door-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "rib-front-r"
+      ],
+      "weight": 16
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "ribbed-causeway"
+      ],
+      "perTile": 0.01,
+      "prop": "watching-eye-pillar",
+      "spacingTiles": 8,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "nightmare-ash"
+      ],
+      "perTile": 0.014,
+      "prop": "twisted-spire-tree",
+      "spacingTiles": 6,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "nightmare-ash"
+      ],
+      "perTile": 0.022,
+      "prop": "tentacle-cluster",
+      "spacingTiles": 4,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "nightmare-ash"
+      ],
+      "perTile": 0.009,
+      "prop": "shattered-clock",
+      "spacingTiles": 4,
+      "tier": "micro"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "open-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "27efc5a324fc464b"
+    },
+    "rib-apse-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-apse-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-apse-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-apse-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-apse-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-apse-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-front-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "d8ac1986fe7edc22"
+    },
+    "rib-front-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-front-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "3d3b9d3d7924016d"
+    },
+    "rib-front-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "687543cdc9aad531"
+    },
+    "rib-front-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "d2418c5cecbc25ce"
+    },
+    "rib-front-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2b1e7585f7482e09"
+    },
+    "rib-nave-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "92751dc62173b7be"
+    },
+    "rib-nave-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "rib-nave-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "rib-nave-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "rib-nave-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "6d9a86d23d290cea"
+    },
+    "rib-nave-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "roof-aisle-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-aisle-east": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-aisle-l": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-aisle-r": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-aisle-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-aisle-west": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "roof-apse-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3567d73b856f31eb"
+    },
+    "roof-apse-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3567d73b856f31eb"
+    },
+    "roof-apse-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3567d73b856f31eb"
+    },
+    "roof-front-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3e3df7e3c8efde31"
+    },
+    "roof-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "4c7e125580c1045d"
+    },
+    "roof-front-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "3e3df7e3c8efde31"
+    },
+    "roof-nave-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f0eb73eeaa2a0290"
+    },
+    "roof-nave-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f0eb73eeaa2a0290"
+    },
+    "roof-nave-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f0eb73eeaa2a0290"
+    },
+    "wall-aisle-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "wall-aisle-east": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "wall-aisle-l": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "wall-aisle-r": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "wall-aisle-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "wall-aisle-west": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "wall-apse-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ed456a9d490480cb"
+    },
+    "wall-apse-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ed456a9d490480cb"
+    },
+    "wall-apse-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ed456a9d490480cb"
+    },
+    "wall-front-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ed456a9d490480cb"
+    },
+    "wall-front-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "2fb1e32bf4264c09"
+    },
+    "wall-front-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ed456a9d490480cb"
+    },
+    "wall-nave-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cd70339d10ce6289"
+    },
+    "wall-nave-joint": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cd70339d10ce6289"
+    },
+    "wall-nave-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "cd70339d10ce6289"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "nightmare-cathedral-6x4",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

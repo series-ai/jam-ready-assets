@@ -1,0 +1,1409 @@
+{
+  "entities": [
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "sunlit-meadow",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "castle-stone",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "starry-night",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "tavern-hearth",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "forest-canopy",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "crimson-banner",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-backdrops",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-backdrops/portrait-backdrops-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-backdrops/portrait-backdrops-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-backdrops/portrait-backdrops-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-backdrops/portrait-backdrops-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "plate-armor",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "leather-tunic",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wizard-robe",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "royal-cloak",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ranger-hood",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "pirate-coat",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "peasant-shirt",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dark-paladin",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-bodies",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-bodies/portrait-bodies-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-bodies/portrait-bodies-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-bodies/portrait-bodies-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "heroic",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "fierce",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "cheerful",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wise",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "scarred",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "arcane-glow",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "eyepatch",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "spectacles",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-eyes",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-eyes/portrait-eyes-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-eyes/portrait-eyes-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-eyes/portrait-eyes-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "gold-royal",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "iron-knight",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wood-tavern",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "arcane-crystal",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "crimson-noble",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "weathered-scroll",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-frames",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-frames/portrait-frames-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-frames/portrait-frames-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-frames/portrait-frames-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-frames/portrait-frames-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "short-cropped",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "long-flowing",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "braided",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "spiky",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "bob-cut",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ponytail",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "curly-mane",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "mohawk",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-hair",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-hair/portrait-hair-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-hair/portrait-hair-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-hair/portrait-hair-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "knight-helm",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wizard-hat",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "gold-crown",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ranger-hood-top",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "pirate-tricorn",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "horned-helm",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "feathered-cap",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "laurel-wreath",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-headgear",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-headgear/portrait-headgear-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-headgear/portrait-headgear-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-headgear/portrait-headgear-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "human-warm",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "human-fair",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "human-deep",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "elf-pointed",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dwarf-broad",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "orc-tusked",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "undead-pale",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "beastkin-cat",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-heads",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-heads/portrait-heads-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-heads/portrait-heads-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-heads/portrait-heads-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "smile",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "stoic",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "smirk",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "battle-shout",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "short-beard",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "wizard-beard",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "handlebar-moustache",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "bandana-mask",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-mouths-beards",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-mouths-beards/portrait-mouths-beards-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-mouths-beards/portrait-mouths-beards-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-mouths-beards/portrait-mouths-beards-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "archetype": "fx",
+      "cell": {
+        "h": 24,
+        "w": 24
+      },
+      "clips": [
+        {
+          "block": {
+            "col": 0,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "knight",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 1,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "mage",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 2,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "ranger",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 3,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "rogue",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 4,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "cleric",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 5,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "dwarf-smith",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 6,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "elf-archer",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 7,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "orc-warlord",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 8,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "pirate-captain",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 9,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "king",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 10,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "lich",
+          "ticks": [
+            1
+          ]
+        },
+        {
+          "block": {
+            "col": 11,
+            "page": 0,
+            "row": 0
+          },
+          "frames": 1,
+          "loop": "hold",
+          "name": "merchant",
+          "ticks": [
+            1
+          ]
+        }
+      ],
+      "dirs": "d1",
+      "footprintPx": {
+        "blocks": false,
+        "h": 20,
+        "w": 20
+      },
+      "id": "portrait-presets",
+      "marginPx": 2,
+      "tracks": [
+        {
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-presets/portrait-presets-base.png"
+          ],
+          "role": "base",
+          "subPhase": 8
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-presets/portrait-presets-outline.png"
+          ],
+          "role": "outline",
+          "subPhase": 4
+        },
+        {
+          "derived": true,
+          "encoding": "coverage-bitmask",
+          "pages": [
+            "ui/portrait-presets/portrait-presets-shadow.png"
+          ],
+          "role": "shadow",
+          "subPhase": 6
+        },
+        {
+          "derived": true,
+          "encoding": "palette-index",
+          "pages": [
+            "ui/portrait-presets/portrait-presets-emissive.png"
+          ],
+          "role": "emissive",
+          "subPhase": 12
+        }
+      ]
+    }
+  ],
+  "schema": "run-pixel-pack/1"
+}

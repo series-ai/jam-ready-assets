@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "mountain-stronghold",
+      "cliffs": {
+        "faceSheet": "terrain/mountain-stronghold/mountain-stronghold-cliffs.png",
+        "rampSheet": "terrain/mountain-stronghold/mountain-stronghold-ramps.png",
+        "shadowSheet": "terrain/mountain-stronghold/mountain-stronghold-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "mountain-stronghold",
+      "layers": [
+        {
+          "material": "alpine-granite",
+          "ownership": "terrain/mountain-stronghold/mountain-stronghold-alpine-granite-owner.png",
+          "sheet": "terrain/mountain-stronghold/mountain-stronghold-alpine-granite.png",
+          "variants": 4
+        },
+        {
+          "material": "fortress-flagstone",
+          "ownership": "terrain/mountain-stronghold/mountain-stronghold-fortress-flagstone-owner.png",
+          "sheet": "terrain/mountain-stronghold/mountain-stronghold-fortress-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "glacial-moat",
+          "ownership": "terrain/mountain-stronghold/mountain-stronghold-glacial-moat-owner.png",
+          "sheet": "terrain/mountain-stronghold/mountain-stronghold-glacial-moat.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "alpine-granite",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "granite",
+          "walk": true
+        },
+        {
+          "id": "fortress-flagstone",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "flagstone",
+          "walk": true
+        },
+        {
+          "id": "glacial-moat",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "moat",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "wild-west-town",
+      "cliffs": {
+        "faceSheet": "terrain/wild-west-town/wild-west-town-cliffs.png",
+        "rampSheet": "terrain/wild-west-town/wild-west-town-ramps.png",
+        "shadowSheet": "terrain/wild-west-town/wild-west-town-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "wild-west-town",
+      "layers": [
+        {
+          "material": "frontier-dust",
+          "ownership": "terrain/wild-west-town/wild-west-town-frontier-dust-owner.png",
+          "sheet": "terrain/wild-west-town/wild-west-town-frontier-dust.png",
+          "variants": 4
+        },
+        {
+          "material": "wagon-road",
+          "ownership": "terrain/wild-west-town/wild-west-town-wagon-road-owner.png",
+          "sheet": "terrain/wild-west-town/wild-west-town-wagon-road.png",
+          "variants": 4
+        },
+        {
+          "material": "canyon-creek",
+          "ownership": "terrain/wild-west-town/wild-west-town-canyon-creek-owner.png",
+          "sheet": "terrain/wild-west-town/wild-west-town-canyon-creek.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "frontier-dust",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "dust",
+          "walk": true
+        },
+        {
+          "id": "wagon-road",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "clay",
+          "walk": true
+        },
+        {
+          "id": "canyon-creek",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "creek",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

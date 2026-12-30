@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "modern-apocalypse",
+      "cliffs": {
+        "faceSheet": "terrain/modern-apocalypse/modern-apocalypse-cliffs.png",
+        "rampSheet": "terrain/modern-apocalypse/modern-apocalypse-ramps.png",
+        "shadowSheet": "terrain/modern-apocalypse/modern-apocalypse-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "modern-apocalypse",
+      "layers": [
+        {
+          "material": "cracked-asphalt",
+          "ownership": "terrain/modern-apocalypse/modern-apocalypse-cracked-asphalt-owner.png",
+          "sheet": "terrain/modern-apocalypse/modern-apocalypse-cracked-asphalt.png",
+          "variants": 4
+        },
+        {
+          "material": "rubble-concrete",
+          "ownership": "terrain/modern-apocalypse/modern-apocalypse-rubble-concrete-owner.png",
+          "sheet": "terrain/modern-apocalypse/modern-apocalypse-rubble-concrete.png",
+          "variants": 4
+        },
+        {
+          "material": "toxic-puddle",
+          "ownership": "terrain/modern-apocalypse/modern-apocalypse-toxic-puddle-owner.png",
+          "sheet": "terrain/modern-apocalypse/modern-apocalypse-toxic-puddle.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "cracked-asphalt",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "asphalt",
+          "walk": true
+        },
+        {
+          "id": "rubble-concrete",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "rubble",
+          "walk": true
+        },
+        {
+          "id": "toxic-puddle",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "sludge",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

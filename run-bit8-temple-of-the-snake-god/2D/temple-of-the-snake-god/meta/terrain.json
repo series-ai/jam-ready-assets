@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "temple-of-the-snake-god",
+      "cliffs": {
+        "faceSheet": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-cliffs.png",
+        "rampSheet": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-ramps.png",
+        "shadowSheet": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "temple-of-the-snake-god",
+      "layers": [
+        {
+          "material": "temple-flagstone",
+          "ownership": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-temple-flagstone-owner.png",
+          "sheet": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-temple-flagstone.png",
+          "variants": 4
+        },
+        {
+          "material": "serpent-mosaic",
+          "ownership": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-serpent-mosaic-owner.png",
+          "sheet": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-serpent-mosaic.png",
+          "variants": 4
+        },
+        {
+          "material": "venom-basin",
+          "ownership": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-venom-basin-owner.png",
+          "sheet": "terrain/temple-of-the-snake-god/temple-of-the-snake-god-venom-basin.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "temple-flagstone",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "flagstone",
+          "walk": true
+        },
+        {
+          "id": "serpent-mosaic",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "mosaic",
+          "walk": true
+        },
+        {
+          "id": "venom-basin",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "venom",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

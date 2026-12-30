@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "medieval-city",
+      "cliffs": {
+        "faceSheet": "terrain/medieval-city/medieval-city-cliffs.png",
+        "rampSheet": "terrain/medieval-city/medieval-city-ramps.png",
+        "shadowSheet": "terrain/medieval-city/medieval-city-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "medieval-city",
+      "layers": [
+        {
+          "material": "city-cobble",
+          "ownership": "terrain/medieval-city/medieval-city-city-cobble-owner.png",
+          "sheet": "terrain/medieval-city/medieval-city-city-cobble.png",
+          "variants": 4
+        },
+        {
+          "material": "plaza-marble",
+          "ownership": "terrain/medieval-city/medieval-city-plaza-marble-owner.png",
+          "sheet": "terrain/medieval-city/medieval-city-plaza-marble.png",
+          "variants": 4
+        },
+        {
+          "material": "canal-water",
+          "ownership": "terrain/medieval-city/medieval-city-canal-water-owner.png",
+          "sheet": "terrain/medieval-city/medieval-city-canal-water.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "city-cobble",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "cobble",
+          "walk": true
+        },
+        {
+          "id": "plaza-marble",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "plaza",
+          "walk": true
+        },
+        {
+          "id": "canal-water",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "canal",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

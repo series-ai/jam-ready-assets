@@ -108,12 +108,9 @@
       },
       "id": "wall-fortress-n",
       "needsDown": [
-        "GROUND",
-        "UP_WALL_N"
+        "GROUND"
       ],
-      "offersUp": [
-        "UP_WALL_N"
-      ],
+      "offersUp": [],
       "weight": 500
     },
     {
@@ -177,12 +174,9 @@
       "id": "corner-nw",
       "max": 1,
       "needsDown": [
-        "GROUND",
-        "UP_CORNER_NW"
+        "GROUND"
       ],
-      "offersUp": [
-        "UP_CORNER_NW"
-      ],
+      "offersUp": [],
       "weight": 350
     },
     {
@@ -195,12 +189,9 @@
       "id": "corner-ne",
       "max": 1,
       "needsDown": [
-        "GROUND",
-        "UP_CORNER_NE"
+        "GROUND"
       ],
-      "offersUp": [
-        "UP_CORNER_NE"
-      ],
+      "offersUp": [],
       "weight": 350
     },
     {
@@ -248,12 +239,9 @@
       },
       "id": "battlement-n",
       "needsDown": [
-        "GROUND",
-        "UP_WALL_N"
+        "GROUND"
       ],
-      "offersUp": [
-        "UP_WALL_N"
-      ],
+      "offersUp": [],
       "weight": 260
     },
     {
@@ -402,12 +390,9 @@
       "id": "throne-arch-n",
       "max": 1,
       "needsDown": [
-        "GROUND",
-        "UP_WALL_N"
+        "GROUND"
       ],
-      "offersUp": [
-        "UP_WALL_N"
-      ],
+      "offersUp": [],
       "weight": 1500
     },
     {
@@ -420,12 +405,9 @@
       "id": "throne-arch-n-r",
       "max": 1,
       "needsDown": [
-        "GROUND",
-        "UP_WALL_N"
+        "GROUND"
       ],
-      "offersUp": [
-        "UP_WALL_N"
-      ],
+      "offersUp": [],
       "weight": 1500
     },
     {
@@ -479,12 +461,12 @@
     "DOOR_S_CLOSED_MID": {
       "axis": "EW",
       "mate": "self",
-      "profile": "0b07cba415d51812"
+      "profile": "32b4998942032963"
     },
     "DOOR_S_OPEN_MID": {
       "axis": "EW",
       "mate": "self",
-      "profile": "47561aba6d22cdd4"
+      "profile": "b6cce9bb4766d941"
     },
     "GROUND": {
       "axis": "UD",
@@ -498,7 +480,7 @@
     "INT_EW": {
       "axis": "EW",
       "mate": "self",
-      "profile": "c519dded85a06a99"
+      "profile": "9909aaa5634af2f9"
     },
     "INT_NS": {
       "axis": "NS",
@@ -516,22 +498,12 @@
     "THRONE_MID": {
       "axis": "EW",
       "mate": "self",
-      "profile": "a843d5ae5d2d1be8"
+      "profile": "47c3d59898742006"
     },
     "UP_AIR": {
       "axis": "UD",
       "mate": "self",
       "profile": "9be1716543e0ecf9"
-    },
-    "UP_CORNER_NE": {
-      "axis": "UD",
-      "mate": "self",
-      "profile": "8697905daaf120e9"
-    },
-    "UP_CORNER_NW": {
-      "axis": "UD",
-      "mate": "self",
-      "profile": "8697905daaf120e9"
     },
     "UP_CORNER_SE": {
       "axis": "UD",
@@ -547,11 +519,6 @@
       "axis": "UD",
       "mate": "self",
       "profile": "d12f0e9ae6c5de22"
-    },
-    "UP_WALL_N": {
-      "axis": "UD",
-      "mate": "self",
-      "profile": "8697905daaf120e9"
     },
     "UP_WALL_S": {
       "axis": "UD",
@@ -570,12 +537,12 @@
     "WALL_N_H": {
       "axis": "EW",
       "mate": "self",
-      "profile": "bbb227c578c04017"
+      "profile": "170291e03d7b25c6"
     },
     "WALL_S_H": {
       "axis": "EW",
       "mate": "self",
-      "profile": "bbb227c578c04017"
+      "profile": "d4deb07469fa4342"
     },
     "WALL_W_V": {
       "axis": "NS",

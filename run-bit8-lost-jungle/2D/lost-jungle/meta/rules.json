@@ -1,0 +1,591 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "TEMPLE_EW_n",
+        "N": "BOUNDARY",
+        "S": "TEMPLE_NS_w",
+        "W": "BOUNDARY"
+      },
+      "id": "temple-wall-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_nw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TERRACE_EW_n",
+        "N": "BOUNDARY",
+        "S": "TERRACE_NS_w",
+        "W": "BOUNDARY"
+      },
+      "id": "terrace-nw",
+      "max": 1,
+      "needsDown": [
+        "UP_nw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TEMPLE_EW_n",
+        "N": "BOUNDARY",
+        "S": "TEMPLE_NS_m",
+        "W": "TEMPLE_EW_n"
+      },
+      "id": "temple-wall-nm",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_nm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TERRACE_EW_n",
+        "N": "BOUNDARY",
+        "S": "TERRACE_NS_m",
+        "W": "TERRACE_EW_n"
+      },
+      "id": "terrace-nm",
+      "needsDown": [
+        "UP_nm"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "TEMPLE_NS_e",
+        "W": "TEMPLE_EW_n"
+      },
+      "id": "temple-wall-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_ne"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "TERRACE_NS_e",
+        "W": "TERRACE_EW_n"
+      },
+      "id": "terrace-ne",
+      "max": 1,
+      "needsDown": [
+        "UP_ne"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TEMPLE_EW_m",
+        "N": "TEMPLE_NS_w",
+        "S": "TEMPLE_NS_w",
+        "W": "BOUNDARY"
+      },
+      "id": "temple-wall-mw",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_mw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TERRACE_EW_m",
+        "N": "TERRACE_NS_w",
+        "S": "TERRACE_NS_w",
+        "W": "BOUNDARY"
+      },
+      "id": "terrace-mw",
+      "needsDown": [
+        "UP_mw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TEMPLE_EW_m",
+        "N": "TEMPLE_NS_m",
+        "S": "TEMPLE_NS_m",
+        "W": "TEMPLE_EW_m"
+      },
+      "id": "temple-floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_mm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TERRACE_EW_m",
+        "N": "TERRACE_NS_m",
+        "S": "TERRACE_NS_m",
+        "W": "TERRACE_EW_m"
+      },
+      "id": "terrace-mm",
+      "needsDown": [
+        "UP_mm"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "TEMPLE_NS_e",
+        "S": "TEMPLE_NS_e",
+        "W": "TEMPLE_EW_m"
+      },
+      "id": "temple-wall-me",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_me"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "TERRACE_NS_e",
+        "S": "TERRACE_NS_e",
+        "W": "TERRACE_EW_m"
+      },
+      "id": "terrace-me",
+      "needsDown": [
+        "UP_me"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "WEST_WING",
+        "N": "TEMPLE_NS_w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "temple-wall-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TERRACE_EW_s",
+        "N": "TERRACE_NS_w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "terrace-sw",
+      "max": 1,
+      "needsDown": [
+        "UP_sw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "WEST_WING",
+        "N": "TEMPLE_NS_m",
+        "S": "BOUNDARY",
+        "W": "WEST_WING"
+      },
+      "id": "temple-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "EAST_WING",
+        "N": "TEMPLE_NS_m",
+        "S": "BOUNDARY",
+        "W": "EAST_WING"
+      },
+      "id": "temple-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "TERRACE_EW_s",
+        "N": "TERRACE_NS_m",
+        "S": "BOUNDARY",
+        "W": "TERRACE_EW_s"
+      },
+      "id": "terrace-sm",
+      "needsDown": [
+        "UP_sm"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "TEMPLE_NS_e",
+        "S": "BOUNDARY",
+        "W": "EAST_WING"
+      },
+      "id": "temple-wall-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_se"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "TERRACE_NS_e",
+        "S": "BOUNDARY",
+        "W": "TERRACE_EW_s"
+      },
+      "id": "terrace-se",
+      "max": 1,
+      "needsDown": [
+        "UP_se"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "CLOSED_MID",
+        "N": "TEMPLE_NS_m",
+        "S": "BOUNDARY",
+        "W": "WEST_WING"
+      },
+      "id": "temple-door-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "EAST_WING",
+        "N": "TEMPLE_NS_m",
+        "S": "BOUNDARY",
+        "W": "CLOSED_MID"
+      },
+      "id": "temple-door-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "OPEN_MID",
+        "N": "TEMPLE_NS_m",
+        "S": "BOUNDARY",
+        "W": "WEST_WING"
+      },
+      "id": "temple-door-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sm"
+      ],
+      "weight": 1
+    },
+    {
+      "faces": {
+        "E": "EAST_WING",
+        "N": "TEMPLE_NS_m",
+        "S": "BOUNDARY",
+        "W": "OPEN_MID"
+      },
+      "id": "temple-door-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "UP_sm"
+      ],
+      "weight": 1
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "jungle-floor"
+      ],
+      "perTile": 0.02,
+      "prop": "jungle-palm",
+      "spacingTiles": 6,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "jungle-floor"
+      ],
+      "perTile": 0.04,
+      "prop": "giant-fern",
+      "spacingTiles": 4,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "jungle-floor",
+        "jungle-loam"
+      ],
+      "perTile": 0.05,
+      "prop": "tropical-bloom",
+      "spacingTiles": 2,
+      "tier": "micro"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "jungle-loam"
+      ],
+      "perTile": 0.02,
+      "prop": "poison-plant",
+      "spacingTiles": 4,
+      "tier": "micro"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "temple-stone"
+      ],
+      "perTile": 0.015,
+      "prop": "broken-pillar",
+      "spacingTiles": 5,
+      "tier": "medium"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "CLOSED_MID": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "9af8de5928749349"
+    },
+    "EAST_WING": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "49dc82cec520ffd0"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "OPEN_MID": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8d3da4fa8a521170"
+    },
+    "TEMPLE_EW_m": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "f0f8041d2360ceb9"
+    },
+    "TEMPLE_EW_n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "49dc82cec520ffd0"
+    },
+    "TEMPLE_NS_e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "TEMPLE_NS_m": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "TEMPLE_NS_w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "TERRACE_EW_m": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "5ae99bcdbfbe1c45"
+    },
+    "TERRACE_EW_n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "fa2f2080569cfaf4"
+    },
+    "TERRACE_EW_s": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "a90ae1eb5cd621e1"
+    },
+    "TERRACE_NS_e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "TERRACE_NS_m": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "TERRACE_NS_w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "UP_me": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "812efdb083305fa4"
+    },
+    "UP_mm": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "UP_mw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "4fb523208cf19cd0"
+    },
+    "UP_ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b84a8430f91b85ee"
+    },
+    "UP_nm": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b53936564becb096"
+    },
+    "UP_nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "5484e2b8734003c2"
+    },
+    "UP_se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "11fef0736bc45be5"
+    },
+    "UP_sm": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b53936564becb096"
+    },
+    "UP_sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "5f1c12b5dec85ea7"
+    },
+    "WEST_WING": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "49dc82cec520ffd0"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "jungle-temple-canonical-6x4",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

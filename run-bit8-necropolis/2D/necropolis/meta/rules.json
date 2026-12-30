@@ -1,0 +1,650 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "crypt-row-n",
+        "N": "BOUNDARY",
+        "S": "crypt-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "crypt-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-nw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-row-n",
+        "N": "BOUNDARY",
+        "S": "slate-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "crypt-roof-nw",
+      "max": 1,
+      "needsDown": [
+        "up-nw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "crypt-row-n",
+        "N": "BOUNDARY",
+        "S": "crypt-col-c",
+        "W": "crypt-row-n"
+      },
+      "id": "crypt-n",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-n"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-row-n",
+        "N": "BOUNDARY",
+        "S": "slate-col-c",
+        "W": "slate-row-n"
+      },
+      "id": "crypt-roof-n",
+      "needsDown": [
+        "up-n"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "crypt-col-e",
+        "W": "crypt-row-n"
+      },
+      "id": "crypt-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-ne"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "slate-col-e",
+        "W": "slate-row-n"
+      },
+      "id": "crypt-roof-ne",
+      "max": 1,
+      "needsDown": [
+        "up-ne"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "crypt-row-c",
+        "N": "crypt-col-w",
+        "S": "crypt-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "crypt-w",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-w"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-row-c",
+        "N": "slate-col-w",
+        "S": "slate-col-w",
+        "W": "BOUNDARY"
+      },
+      "id": "crypt-roof-w",
+      "needsDown": [
+        "up-w"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "crypt-row-c",
+        "N": "crypt-col-c",
+        "S": "crypt-col-c",
+        "W": "crypt-row-c"
+      },
+      "id": "crypt-floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-floor"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-row-c",
+        "N": "slate-col-c",
+        "S": "slate-col-c",
+        "W": "slate-row-c"
+      },
+      "id": "crypt-roof-floor",
+      "needsDown": [
+        "up-floor"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "crypt-col-e",
+        "S": "crypt-col-e",
+        "W": "crypt-row-c"
+      },
+      "id": "crypt-e",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-e"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "slate-col-e",
+        "S": "slate-col-e",
+        "W": "slate-row-c"
+      },
+      "id": "crypt-roof-e",
+      "needsDown": [
+        "up-e"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "crypt-west",
+        "N": "crypt-col-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "crypt-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-sw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-west",
+        "N": "slate-col-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "crypt-roof-sw",
+      "max": 1,
+      "needsDown": [
+        "up-sw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "crypt-west",
+        "N": "crypt-col-c",
+        "S": "BOUNDARY",
+        "W": "crypt-west"
+      },
+      "id": "crypt-west",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-west"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-west",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "slate-west"
+      },
+      "id": "crypt-roof-west",
+      "needsDown": [
+        "up-west"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "ground-mid",
+        "N": "crypt-col-c",
+        "S": "BOUNDARY",
+        "W": "crypt-west"
+      },
+      "id": "crypt-door-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-l"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "roof-mid",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "slate-west"
+      },
+      "id": "crypt-gable-l",
+      "max": 1,
+      "needsDown": [
+        "up-l"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "open-mid",
+        "N": "crypt-col-c",
+        "S": "BOUNDARY",
+        "W": "crypt-west"
+      },
+      "id": "crypt-door-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-l"
+      ],
+      "weight": 10
+    },
+    {
+      "faces": {
+        "E": "crypt-east",
+        "N": "crypt-col-c",
+        "S": "BOUNDARY",
+        "W": "ground-mid"
+      },
+      "id": "crypt-door-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-r"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-east",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "roof-mid"
+      },
+      "id": "crypt-gable-r",
+      "max": 1,
+      "needsDown": [
+        "up-r"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "crypt-east",
+        "N": "crypt-col-c",
+        "S": "BOUNDARY",
+        "W": "open-mid"
+      },
+      "id": "crypt-door-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-r"
+      ],
+      "weight": 10
+    },
+    {
+      "faces": {
+        "E": "crypt-east",
+        "N": "crypt-col-c",
+        "S": "BOUNDARY",
+        "W": "crypt-east"
+      },
+      "id": "crypt-east",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-east"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "slate-east",
+        "N": "slate-col-c",
+        "S": "BOUNDARY",
+        "W": "slate-east"
+      },
+      "id": "crypt-roof-east",
+      "needsDown": [
+        "up-east"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "crypt-col-e",
+        "S": "BOUNDARY",
+        "W": "crypt-east"
+      },
+      "id": "crypt-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "up-se"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "slate-col-e",
+        "S": "BOUNDARY",
+        "W": "slate-east"
+      },
+      "id": "crypt-roof-se",
+      "max": 1,
+      "needsDown": [
+        "up-se"
+      ],
+      "offersUp": [],
+      "weight": 100
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "grave-turf"
+      ],
+      "perTile": 0.012,
+      "prop": "withered-tree",
+      "spacingTiles": 6,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "grave-turf"
+      ],
+      "perTile": 0.06,
+      "prop": "headstone",
+      "spacingTiles": 2,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "crypt-cobble"
+      ],
+      "perTile": 0.012,
+      "prop": "soul-lantern",
+      "spacingTiles": 5,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "grave-turf",
+        "crypt-cobble"
+      ],
+      "perTile": 0.02,
+      "prop": "bone-pile",
+      "spacingTiles": 3,
+      "tier": "micro"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "crypt-col-c": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "crypt-col-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "crypt-col-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "crypt-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "96699350199f3c34"
+    },
+    "crypt-row-c": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "7dd82e3dd28733a9"
+    },
+    "crypt-row-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "96699350199f3c34"
+    },
+    "crypt-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "96699350199f3c34"
+    },
+    "ground-mid": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "31ee6d4b799802ed"
+    },
+    "open-mid": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "66f101322075fe2a"
+    },
+    "roof-mid": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "969c66bb1f9ab93f"
+    },
+    "slate-col-c": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "slate-col-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "slate-col-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "slate-east": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "41bae60962d5bec5"
+    },
+    "slate-row-c": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "ceea9d5675c4ba2e"
+    },
+    "slate-row-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "508143db98ad723d"
+    },
+    "slate-west": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "41bae60962d5bec5"
+    },
+    "up-e": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c071fd18bfefb882"
+    },
+    "up-east": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "e52967613d4404fb"
+    },
+    "up-floor": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "up-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "12deaad32a575e41"
+    },
+    "up-n": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "e52967613d4404fb"
+    },
+    "up-ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "e4aa0489076260d9"
+    },
+    "up-nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2313312aefa907a6"
+    },
+    "up-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "588ddd8ba3a07b15"
+    },
+    "up-se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "e4aa0489076260d9"
+    },
+    "up-sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "2313312aefa907a6"
+    },
+    "up-w": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "723d136db74fb887"
+    },
+    "up-west": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "e52967613d4404fb"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "gothic-crypt-canonical-6x4",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "run-pixel-pack/1",
+  "terrain": [
+    {
+      "biome": "medieval-carnival",
+      "cliffs": {
+        "faceSheet": "terrain/medieval-carnival/medieval-carnival-cliffs.png",
+        "rampSheet": "terrain/medieval-carnival/medieval-carnival-ramps.png",
+        "shadowSheet": "terrain/medieval-carnival/medieval-carnival-cliff-shadow.png",
+        "steps": [
+          1,
+          2
+        ]
+      },
+      "id": "medieval-carnival",
+      "layers": [
+        {
+          "material": "fairground-turf",
+          "ownership": "terrain/medieval-carnival/medieval-carnival-fairground-turf-owner.png",
+          "sheet": "terrain/medieval-carnival/medieval-carnival-fairground-turf.png",
+          "variants": 4
+        },
+        {
+          "material": "sawdust-midway",
+          "ownership": "terrain/medieval-carnival/medieval-carnival-sawdust-midway-owner.png",
+          "sheet": "terrain/medieval-carnival/medieval-carnival-sawdust-midway.png",
+          "variants": 4
+        },
+        {
+          "material": "festival-pond",
+          "ownership": "terrain/medieval-carnival/medieval-carnival-festival-pond-owner.png",
+          "sheet": "terrain/medieval-carnival/medieval-carnival-festival-pond.png",
+          "variants": 4
+        }
+      ],
+      "materials": [
+        {
+          "id": "fairground-turf",
+          "materialCode": 1,
+          "order": 0,
+          "ramp": "turf",
+          "walk": true
+        },
+        {
+          "id": "sawdust-midway",
+          "materialCode": 2,
+          "order": 1,
+          "ramp": "sawdust",
+          "walk": true
+        },
+        {
+          "id": "festival-pond",
+          "materialCode": 3,
+          "order": 2,
+          "ramp": "pond",
+          "walk": false
+        }
+      ]
+    }
+  ]
+}

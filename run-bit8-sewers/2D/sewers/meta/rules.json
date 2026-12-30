@@ -1,0 +1,654 @@
+{
+  "boundarySocket": "BOUNDARY",
+  "checks": [
+    {
+      "kind": "door-reachable"
+    },
+    {
+      "kind": "stairs-connect"
+    },
+    {
+      "kind": "supported"
+    }
+  ],
+  "emptyModuleId": "empty",
+  "modules": [
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "empty",
+      "needsDown": [
+        "AIR"
+      ],
+      "offersUp": [
+        "AIR"
+      ],
+      "weight": 0.01
+    },
+    {
+      "faces": {
+        "E": "chamber-ew-n",
+        "N": "BOUNDARY",
+        "S": "chamber-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "chamber-nw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-nw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-n",
+        "N": "BOUNDARY",
+        "S": "vault-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "vault-nw",
+      "max": 1,
+      "needsDown": [
+        "support-nw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "chamber-ew-n",
+        "N": "BOUNDARY",
+        "S": "chamber-ns-m",
+        "W": "chamber-ew-n"
+      },
+      "id": "chamber-nm",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-nm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-n",
+        "N": "BOUNDARY",
+        "S": "vault-ns-m",
+        "W": "vault-ew-n"
+      },
+      "id": "vault-nm",
+      "needsDown": [
+        "support-nm"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "chamber-ns-e",
+        "W": "chamber-ew-n"
+      },
+      "id": "chamber-ne",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-ne"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "BOUNDARY",
+        "S": "vault-ns-e",
+        "W": "vault-ew-n"
+      },
+      "id": "vault-ne",
+      "max": 1,
+      "needsDown": [
+        "support-ne"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "chamber-ew-m",
+        "N": "chamber-ns-w",
+        "S": "chamber-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "chamber-mw",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-mw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-m",
+        "N": "vault-ns-w",
+        "S": "vault-ns-w",
+        "W": "BOUNDARY"
+      },
+      "id": "vault-mw",
+      "needsDown": [
+        "support-mw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "chamber-ew-m",
+        "N": "chamber-ns-m",
+        "S": "chamber-ns-m",
+        "W": "chamber-ew-m"
+      },
+      "id": "vault-floor",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-mm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-m",
+        "N": "vault-ns-m",
+        "S": "vault-ns-m",
+        "W": "vault-ew-m"
+      },
+      "id": "vault-mm",
+      "needsDown": [
+        "support-mm"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "chamber-ns-e",
+        "S": "chamber-ns-e",
+        "W": "chamber-ew-m"
+      },
+      "id": "chamber-me",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-me"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "vault-ns-e",
+        "S": "vault-ns-e",
+        "W": "vault-ew-m"
+      },
+      "id": "vault-me",
+      "needsDown": [
+        "support-me"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "west-bank",
+        "N": "chamber-ns-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "chamber-sw",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-sw"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-s",
+        "N": "vault-ns-w",
+        "S": "BOUNDARY",
+        "W": "BOUNDARY"
+      },
+      "id": "vault-sw",
+      "max": 1,
+      "needsDown": [
+        "support-sw"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "west-bank",
+        "N": "chamber-ns-m",
+        "S": "BOUNDARY",
+        "W": "west-bank"
+      },
+      "id": "west-bank",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-sm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "east-bank",
+        "N": "chamber-ns-m",
+        "S": "BOUNDARY",
+        "W": "east-bank"
+      },
+      "id": "east-bank",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-sm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-s",
+        "N": "vault-ns-m",
+        "S": "BOUNDARY",
+        "W": "vault-ew-s"
+      },
+      "id": "vault-sm",
+      "needsDown": [
+        "support-sm"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "chamber-ns-e",
+        "S": "BOUNDARY",
+        "W": "east-bank"
+      },
+      "id": "chamber-se",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-se"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "BOUNDARY",
+        "N": "vault-ns-e",
+        "S": "BOUNDARY",
+        "W": "vault-ew-s"
+      },
+      "id": "vault-se",
+      "max": 1,
+      "needsDown": [
+        "support-se"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "chamber-ew-n",
+        "N": "BOUNDARY",
+        "S": "chamber-ns-m",
+        "W": "chamber-ew-n"
+      },
+      "id": "drain-outlet",
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "support-nm"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "vault-ew-m",
+        "N": "vault-ns-m",
+        "S": "vault-ns-m",
+        "W": "vault-ew-m"
+      },
+      "id": "vault-vent",
+      "needsDown": [
+        "support-mm"
+      ],
+      "offersUp": [],
+      "weight": 15
+    },
+    {
+      "faces": {
+        "E": "closed-centre",
+        "N": "chamber-ns-m",
+        "S": "BOUNDARY",
+        "W": "west-bank"
+      },
+      "id": "sluice-gate-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "arch-l"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "open-centre",
+        "N": "chamber-ns-m",
+        "S": "BOUNDARY",
+        "W": "west-bank"
+      },
+      "id": "sluice-gate-open-l",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "arch-l"
+      ],
+      "weight": 20
+    },
+    {
+      "faces": {
+        "E": "arch-centre",
+        "N": "vault-ns-m",
+        "S": "BOUNDARY",
+        "W": "vault-ew-s"
+      },
+      "id": "vault-arch-l",
+      "needsDown": [
+        "arch-l"
+      ],
+      "offersUp": [],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "east-bank",
+        "N": "chamber-ns-m",
+        "S": "BOUNDARY",
+        "W": "closed-centre"
+      },
+      "id": "sluice-gate-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "arch-r"
+      ],
+      "weight": 100
+    },
+    {
+      "faces": {
+        "E": "east-bank",
+        "N": "chamber-ns-m",
+        "S": "BOUNDARY",
+        "W": "open-centre"
+      },
+      "id": "sluice-gate-open-r",
+      "max": 1,
+      "needsDown": [
+        "GROUND"
+      ],
+      "offersUp": [
+        "arch-r"
+      ],
+      "weight": 20
+    },
+    {
+      "faces": {
+        "E": "vault-ew-s",
+        "N": "vault-ns-m",
+        "S": "BOUNDARY",
+        "W": "arch-centre"
+      },
+      "id": "vault-arch-r",
+      "needsDown": [
+        "arch-r"
+      ],
+      "offersUp": [],
+      "weight": 100
+    }
+  ],
+  "scatter": [
+    {
+      "marginTiles": 1,
+      "on": [
+        "sewer-brick"
+      ],
+      "perTile": 0.008,
+      "prop": "rusty-cage",
+      "spacingTiles": 7,
+      "tier": "anchor"
+    },
+    {
+      "marginTiles": 1,
+      "on": [
+        "sewer-brick"
+      ],
+      "perTile": 0.02,
+      "prop": "slime-barrel",
+      "spacingTiles": 4,
+      "tier": "medium"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "mossy-walkway"
+      ],
+      "perTile": 0.02,
+      "prop": "trash-heap",
+      "spacingTiles": 4,
+      "tier": "micro"
+    },
+    {
+      "marginTiles": 0.5,
+      "on": [
+        "sewer-brick",
+        "mossy-walkway"
+      ],
+      "perTile": 0.04,
+      "prop": "drain-grate",
+      "spacingTiles": 3,
+      "tier": "micro"
+    }
+  ],
+  "sockets": {
+    "AIR": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "9be1716543e0ecf9"
+    },
+    "BOUNDARY": {
+      "axis": "EW",
+      "mate": "self"
+    },
+    "GROUND": {
+      "axis": "UD",
+      "mate": "self"
+    },
+    "arch-centre": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "e1e5e6f84056ea02"
+    },
+    "arch-l": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "40911677bc047aed"
+    },
+    "arch-r": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "7e7b29fbec23cf7d"
+    },
+    "chamber-ew-m": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "b7d5cfd5fe0c6dad"
+    },
+    "chamber-ew-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8fa942c4ba764fec"
+    },
+    "chamber-ns-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "chamber-ns-m": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "chamber-ns-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "closed-centre": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "abbd8a9f4f7dfc1f"
+    },
+    "east-bank": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8fa942c4ba764fec"
+    },
+    "open-centre": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "4b2a5640b7c1dcec"
+    },
+    "support-me": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "3f71497cfad6975e"
+    },
+    "support-mm": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "86deba6dbe895319"
+    },
+    "support-mw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "b88cd611b566f113"
+    },
+    "support-ne": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c37027f3d8404d9d"
+    },
+    "support-nm": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "8697905daaf120e9"
+    },
+    "support-nw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "7a0d87fb718e76bd"
+    },
+    "support-se": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "c37027f3d8404d9d"
+    },
+    "support-sm": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "8697905daaf120e9"
+    },
+    "support-sw": {
+      "axis": "UD",
+      "mate": "self",
+      "profile": "7a0d87fb718e76bd"
+    },
+    "vault-ew-m": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "95a3c34c1deef536"
+    },
+    "vault-ew-n": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "683f44d321505f93"
+    },
+    "vault-ew-s": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "13876468f0689bb6"
+    },
+    "vault-ns-e": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "vault-ns-m": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "vault-ns-w": {
+      "axis": "NS",
+      "mate": "self"
+    },
+    "west-bank": {
+      "axis": "EW",
+      "mate": "self",
+      "profile": "8fa942c4ba764fec"
+    }
+  },
+  "solver": {
+    "fallbackTemplateId": "sewer-chamber-canonical-6x5",
+    "maxRetries": 64
+  },
+  "wang": {
+    "bits": {
+      "NE": 2,
+      "NW": 1,
+      "SE": 8,
+      "SW": 4
+    },
+    "layerRule": "vertex-order-at-or-above",
+    "maxVertexDeltaElevZ": 1
+  }
+}
